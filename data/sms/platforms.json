@@ -2781,15 +2781,15 @@
       "category": "foreign",
       "caps": [],
       "kind": null,
-      "status": "active",
-      "statusLabel": null,
+      "status": "warning",
+      "statusLabel": "访问异常",
       "summary": "160+ 国 600+ 应用，统一 8 credits/条，失败自动退",
       "highlights": [
         "160+ 国家 / 600+ 应用",
         "统一 8 credits/条",
         "失败自动退 credits"
       ],
-      "note": "一次性号码约 15 分钟有效；无长租、无中国大陆号、不支持 Telegram；Stripe 支付",
+      "note": "当前域名无法解析，可能已停用或地区受限；勿充值；一次性号码约 15 分钟有效，无长租、无中国大陆号、不支持 Telegram",
       "url": "https://sms-act.net/"
     },
     {
