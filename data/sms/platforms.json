@@ -1,0 +1,2754 @@
+{
+  "meta": {
+    "priceCheckedAt": "2026-12-28",
+    "sourceNote": "来源为官网/公开资料（每卡附链接），2026-12-28 核查；国内多家官网价需登录、URL 未核到的已标注。"
+  },
+  "platforms": [
+    {
+      "id": "5sim",
+      "name": "5SIM",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "150-180国，价格/库存/送达率透明",
+      "highlights": [
+        "美国 Google约$0.38 / Telegram约$0.65",
+        "美国 WhatsApp $0.85–1.92（低价档成功率可为0）"
+      ],
+      "note": "无长租，号活5-30分钟；无码自动退余额；支付宝未核到",
+      "url": "https://dev-frontend2.5sim.net/docs",
+      "productUrl": "https://5sim.net/"
+    },
+    {
+      "id": "grizzlysms",
+      "name": "GrizzlySMS",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "180+国2300+服务，分real SIM/virtual档",
+      "highlights": [
+        "美国 Google $0.53（real SIM档）",
+        "最低充值$3"
+      ],
+      "note": "不公布成功率；已注册须20分钟内截图申诉",
+      "url": "https://grizzlysms.com/"
+    },
+    {
+      "id": "sms-man",
+      "name": "SMS-Man",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "200+国，支付宝微信（待实测）",
+      "highlights": [
+        {
+          "text": "美国 Telegram $0.25–0.32 / WhatsApp $1.25–1.55 / Google $0.40",
+          "url": "https://sms-man.com/"
+        },
+        {
+          "text": "租号24小时–90天",
+          "url": "https://sms-man.com/rent"
+        }
+      ],
+      "note": "余额用过一次即不可退；价目不公开",
+      "url": "https://sms-man.com/rent",
+      "productUrl": "https://sms-man.com/"
+    },
+    {
+      "id": "smsbower",
+      "name": "SMSBower",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "700+服务，多供应商等级档",
+      "highlights": [
+        "美国 Telegram $0.53 / WhatsApp $1.06 / Google $0.10（最低档快照）"
+      ],
+      "note": "无长租；3个月未购买可能收维护费；多域名防仿站",
+      "url": "https://smsbower.app/faq",
+      "productUrl": "https://smsbower.app/"
+    },
+    {
+      "id": "herosms",
+      "name": "HeroSMS",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "SMS-Activate继任者，180+国",
+      "highlights": [
+        "美国 Telegram $0.32起",
+        "Full rent长租，忠诚折扣最高约40%"
+      ],
+      "note": "支付以加密为主；提现收5%费；不宜大额囤余额",
+      "url": "https://hero-sms.com/rules",
+      "productUrl": "https://hero-sms.com/"
+    },
+    {
+      "id": "tiger-sms",
+      "name": "Tiger SMS",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "支付宝微信PayPal，库存价公开",
+      "highlights": [
+        {
+          "text": "美国 Telegram $0.27 / Google $0.075",
+          "url": "https://tiger-sms.com/services/telegram"
+        },
+        {
+          "text": "美国 WhatsApp普通/VIP $2.00，virt档$0.40",
+          "url": "https://tiger-sms.com/services/whatsapp"
+        }
+      ],
+      "note": "virt档风控更高；无长租；无码20分钟自动退",
+      "url": "https://tiger-sms.com/services/telegram"
+    },
+    {
+      "id": "vak-sms",
+      "name": "VAK-SMS",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "偏俄/CIS支付，非CIS不友好",
+      "highlights": [
+        "美国 Telegram $0.35起 / Google $0.17起",
+        "最低充值约$5（第三方）"
+      ],
+      "note": "提现扣10%+；超一年未登录余额可能清零",
+      "url": "https://vak-sms.com/"
+    },
+    {
+      "id": "pvapins",
+      "name": "PVAPins",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "宣称200+国8000+服务，价格透明度差",
+      "highlights": [
+        "美国 Telegram $0.54–5.18 / WhatsApp $0.66–3.65",
+        "租赁1/3/7/30天"
+      ],
+      "note": "宣称non-VoIP但不保证筛选；结账前复核价",
+      "url": "https://pvapins.com/"
+    },
+    {
+      "id": "smscode",
+      "name": "SMSCode",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "起价极低，无信用卡只能加密",
+      "highlights": [
+        "Telegram $0.15–0.35 / WhatsApp $0.20–0.45（博客区间）",
+        "最低充值$0.50"
+      ],
+      "note": "有短信送达即计费；平台较新",
+      "url": "https://smscode.gg/pricing"
+    },
+    {
+      "id": "smspool",
+      "name": "SMSPool",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "主打非VoIP实体SIM，可看成功率",
+      "highlights": [
+        "美国 WhatsApp $1.56 / Telegram $0.60–0.90 / Google $0.48",
+        "美国长租28天$18，英国360天$55",
+        "最低充值约$3，有银联"
+      ],
+      "note": "无PayPal支付宝未核到；未消费14天可原路退",
+      "url": "https://www.smspool.net/"
+    },
+    {
+      "id": "onlinesim",
+      "name": "OnlineSim",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌长租，支持支付宝，美国号最贵",
+      "highlights": [
+        "美国 Telegram $4.80 / WhatsApp $5.50 / Google $2.47",
+        "租号$1.73/天起可续租"
+      ],
+      "note": "只在收到短信时扣费；长期无活动账户可能删号余额作废",
+      "url": "https://onlinesim.io/price-list"
+    },
+    {
+      "id": "juicysms",
+      "name": "JuicySMS",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "仅美英荷菲4国，宣称真实移动号",
+      "highlights": [
+        "美国 Telegram $2.10 / WhatsApp $2.63 / Google $1.58",
+        "英/荷月租€15/月起，最低充值€10"
+      ],
+      "note": "支持Alipay；窗口约10分钟；美国号不能月租",
+      "url": "https://juicysms.com/faq",
+      "productUrl": "https://juicysms.com/"
+    },
+    {
+      "id": "textverified",
+      "name": "TextVerified",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "仅美国非VoIP，可选区号，含语音码",
+      "highlights": [
+        "WhatsApp $1.50 / Telegram $0.75 / Google $0.75",
+        "长租30天示例 Google$3 / WhatsApp$4.80",
+        "全服务租号30天$10，1年$96"
+      ],
+      "note": "卡+加密，无支付宝；收不到码不扣费",
+      "url": "https://www.textverified.com/"
+    },
+    {
+      "id": "smspva",
+      "name": "SMSPVA",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌2013起，租号$0.20/天起",
+      "highlights": [
+        "单次$0.05起，美国约$0.65起",
+        "租号按天/周/月，最长保证90天"
+      ],
+      "note": "实体与虚拟都有须选对档；退款个案",
+      "url": "https://docs.smspva.com/en/docs/rental/data-by-provider/",
+      "productUrl": "https://smspva.com/"
+    },
+    {
+      "id": "sms-activate",
+      "name": "SMS-Activate",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "discontinued",
+      "statusLabel": "停运",
+      "summary": "2025-12-22永久关闭，仿冒站多",
+      "highlights": [
+        "余额提现已过期，无追回渠道"
+      ],
+      "note": "自称SMS-Activate的现行站都是诈骗（官方警告）",
+      "url": "https://hero-sms.com/rules",
+      "productUrl": "https://sms-activate.io/"
+    },
+    {
+      "id": "daisysms",
+      "name": "DaisySMS",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "discontinued",
+      "statusLabel": "停运",
+      "summary": "2026-03-26停运，勿充值",
+      "highlights": [
+        "原美国非VoIP号约$0.50–1.50量级"
+      ],
+      "note": "关站后余额基本无从追回",
+      "url": "https://daisysms.com"
+    },
+    {
+      "id": "smshub",
+      "name": "SMSHUB",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "discontinued",
+      "statusLabel": "停运",
+      "summary": "经典版2025年底关停",
+      "highlights": [
+        "提现截止2026-01-28已过"
+      ],
+      "note": "同名smshub.dev是另一家月租服务",
+      "url": "https://hero-sms.com/rules",
+      "productUrl": "https://smshub.org/"
+    },
+    {
+      "id": "cn-1611f769",
+      "name": "千川/白鲸接码",
+      "category": "domestic",
+      "caps": [
+        "alipay"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "海外号覆盖中文平台里最多",
+      "highlights": [
+        "约¥0.19/条起，最高档¥50/条",
+        "微信/支付宝"
+      ],
+      "note": "价格区间极宽，低价多回收号；官网URL未核到",
+      "url": "https://www.kuajing168.cn/44687.html"
+    },
+    {
+      "id": "e-eomsg",
+      "name": "E码云 eomsg",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "国内大厂应用覆盖稳，阶梯价",
+      "highlights": [
+        "小额约¥1.00/条，充2000+约¥0.20/条",
+        "最低约¥15起，USDT支付"
+      ],
+      "note": "小额单价贵；支付宝微信未核到",
+      "url": "https://linux.do/t/topic/218913",
+      "productUrl": "https://eomsg.com/"
+    },
+    {
+      "id": "d1",
+      "name": "D1接码",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "国内¥0.2–0.8/条分档透明",
+      "highlights": [
+        "国内约¥0.2–0.8/条"
+      ],
+      "note": "公开资料少，支付/API未核到",
+      "url": "https://jie-ma.cn/"
+    },
+    {
+      "id": "cn-cbce89bc",
+      "name": "云上接码",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "充1000赠400，高频摊成本",
+      "highlights": [
+        "充值赠送，赠额不适用所有渠道"
+      ],
+      "note": "海外覆盖弱，规则复杂",
+      "url": "https://www.facebook.com/reel/1183331494079683/"
+    },
+    {
+      "id": "cn-fba78006",
+      "name": "椰子接码",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "国内口碑较好，门槛低",
+      "highlights": [
+        "国内¥0.5–1.5/条，虚卡约¥0.1",
+        "最低约¥5，支付宝微信"
+      ],
+      "note": "邮箱注册无需实名（第三方）；对接号可能加价",
+      "url": "https://jie-ma.cn/"
+    },
+    {
+      "id": "cn-3e5af3ca",
+      "name": "四方接码",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "实卡，国内+15多国",
+      "highlights": [
+        "国内¥0.3–1.2/条"
+      ],
+      "note": "比椰子便宜；公开资料少",
+      "url": "https://jie-ma.cn/"
+    },
+    {
+      "id": "cn-0c37de98",
+      "name": "天启接码",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "号段丰富，可按运营商筛",
+      "highlights": [
+        "虚拟约¥0.3–0.4/条，实卡约¥1/条（2024记录）"
+      ],
+      "note": "有权要求实名，部分仅企业；现价未核到",
+      "url": "https://tqapi.com/agreement/legal",
+      "productUrl": "https://tqapi.com/"
+    },
+    {
+      "id": "uoomsg",
+      "name": "小白/疾驰/Uoomsg",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "2026社区在推，公开价目未核到",
+      "highlights": [
+        "价格未核到"
+      ],
+      "note": "Uoomsg称实卡+虚拟+API；下单前核官网",
+      "url": "https://juejin.cn/post/7706732586618667046",
+      "productUrl": "https://uoomsg.com/"
+    },
+    {
+      "id": "cn-5c5255c8",
+      "name": "小鸟接码",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "国内电商5-15秒，便宜",
+      "highlights": [
+        "付费约¥0.1–0.8/条"
+      ],
+      "note": "号码循环复用，长期绑定易风控",
+      "url": "https://www.kuajing168.cn/44117.html"
+    },
+    {
+      "id": "cn-282f2ea8",
+      "name": "极速码",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌卡商挂机分成模式",
+      "highlights": [
+        "项目价未核到，宣称8000项目"
+      ],
+      "note": "API+Windows客户端+卡商端",
+      "url": "http://www.paidiu.com/SiteFiles/1/267295.html"
+    },
+    {
+      "id": "cn-3f5b9cee",
+      "name": "超级云短信",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开共享号128国",
+      "highlights": [
+        "免费，短信他人可见"
+      ],
+      "note": "官网禁止政务/银行/金融用途；隐私风险最高",
+      "url": "https://www.qianzhifang.com/tools/super-sms"
+    },
+    {
+      "id": "cn-bb7a6091",
+      "name": "淘码/柠檬/蜂窝等",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "查无",
+      "summary": "未核到可信现行官网，搜索多SEO仿站",
+      "highlights": [
+        "勿按仿站价格充值"
+      ],
+      "note": "飞码/爱码为历史客户端；.garden/.surf价格页批量生成不可信",
+      "url": "https://jie-ma.cn/"
+    },
+    {
+      "id": "quackr",
+      "name": "Quackr",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开+付费私有号一体",
+      "highlights": [
+        "免费30国公开号$0",
+        "美国私有号$15.99/月，$99.99/年",
+        "单App号$4.10/月起"
+      ],
+      "note": "短信24小时删；付费宣称真实SIM独占收件箱；自动续费记得取消",
+      "url": "https://quackr.io/pricing"
+    },
+    {
+      "id": "sms24-me",
+      "name": "SMS24.me",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "53国约13600公开收件箱含+86",
+      "highlights": [
+        "免费"
+      ],
+      "note": "广告重有视频门槛；国家量最大",
+      "url": "https://sms24.me/en"
+    },
+    {
+      "id": "freephonenum",
+      "name": "FreePhoneNum",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌北美号多，630号/18国",
+      "highlights": [
+        "免费"
+      ],
+      "note": "VoIP号段WhatsApp常拒；号码约两周轮换",
+      "url": "https://freephonenum.com/receive-sms"
+    },
+    {
+      "id": "temp-number",
+      "name": "Temp Number",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "20+国11000+号免注册",
+      "highlights": [
+        "免费（广告）"
+      ],
+      "note": "号码可随时消失；同名站多认准域名",
+      "url": "https://temp-number.com/countries"
+    },
+    {
+      "id": "tempphonenumber",
+      "name": "TempPhoneNumber",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费池+私有非VoIP，有API",
+      "highlights": [
+        "免费公开池$0",
+        "私有非VoIP $0.11起"
+      ],
+      "note": "免费池活号可能极少；公开短信保留15天",
+      "url": "https://www.temphonenumber.com/en/free-number"
+    },
+    {
+      "id": "smspool-2",
+      "name": "SMSPool免费池",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "大平台免费引流池22国",
+      "highlights": [
+        "免费公开号$0"
+      ],
+      "note": "公开号易已被平台拉黑",
+      "url": "https://www.smspool.net/free-sms-verification"
+    },
+    {
+      "id": "receive-sms-online",
+      "name": "Receive-SMS-Online",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "注意",
+      "summary": ".com已停运域名待售，同名仿站多",
+      "highlights": [
+        "免费（.cc/.info等在营说法）"
+      ],
+      "note": "勿向停运域名付款",
+      "url": "https://Receivesmsonline.com/"
+    },
+    {
+      "id": "numberbarn",
+      "name": "NumberBarn",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "保自己美国号停放，非接码新开",
+      "highlights": [
+        "停放$2.99/月，转发$6.99/月"
+      ],
+      "note": "VoIP/座机类2FA常被拒；须美国卡",
+      "url": "https://www.numberbarn.com/pricing"
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "正规CPaaS测试自己短信流程",
+      "highlights": [
+        "试用100条SMS/40次Verify免绑卡",
+        "美国号$1.15/月，短信$0.0083/段"
+      ],
+      "note": "号码VoIP不能过第三方验证",
+      "url": "https://www.twilio.com/docs/usage/trials",
+      "productUrl": "https://www.twilio.com/en-us/messaging/channels/sms"
+    },
+    {
+      "id": "vonage",
+      "name": "Vonage",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "€2测试额度，多渠道",
+      "highlights": [
+        "美国号约€0.90/月",
+        "发$0.0086收$0.00691"
+      ],
+      "note": "余额不足号码回收转售",
+      "url": "https://developer.vonage.com/en/messages/getting-started",
+      "productUrl": "https://www.vonage.com/communications-apis/sms/"
+    },
+    {
+      "id": "plivo",
+      "name": "Plivo",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "号便宜但短信进Enterprise",
+      "highlights": [
+        "$10起始额度",
+        "长号$0.50/月，短信$0.0077/条"
+      ],
+      "note": "SMS/Verify须Enterprise $1000/月起，个人用不上",
+      "url": "https://www.plivo.com/pricing/"
+    },
+    {
+      "id": "telnyx",
+      "name": "Telnyx",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "自有运营商网络，短信价约Twilio一半",
+      "highlights": [
+        "$5测试额度",
+        "本地号$1/月，短信$0.004/段"
+      ],
+      "note": "身份验证可能卡新账户",
+      "url": "https://telnyx.com/pricing"
+    },
+    {
+      "id": "virtualsms",
+      "name": "VirtualSMS",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "145+国，支付宝$10起充",
+      "highlights": [
+        "WhatsApp $0.38起/Telegram $0.34起/Google $0.09起（最低国）",
+        "长租1-30天$0.25/天起，英国30天$24.99起"
+      ],
+      "note": "宣称实体SIM非VoIP；无码20分钟自动退",
+      "url": "https://virtualsms.io/pricing"
+    },
+    {
+      "id": "smspinverify",
+      "name": "SMSPinVerify",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "多国目录，英国号为主",
+      "highlights": [
+        "英国WhatsApp $3/Telegram $2",
+        "长租25天英国TG $4"
+      ],
+      "note": "偏贵；API支付宝未核到",
+      "url": "https://www.smspinverify.com/service/whatsapp/united-kingdom-uk"
+    },
+    {
+      "id": "smshub-dev",
+      "name": "SMSHub.dev",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "美国号月租$5，只收短信（非经典SMSHUB）",
+      "highlights": [
+        "$5/月/号可选区号"
+      ],
+      "note": "仅加密付款；虚拟号口径不一",
+      "url": "https://smshub.dev/?utm_source=articles&utm_medium=cta&utm_campaign=rent-a-us-phone-number-for-sms-verification",
+      "productUrl": "https://smshub.dev/"
+    },
+    {
+      "id": "numsgo",
+      "name": "NumsGo",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "5sim网络分销，非独立库存",
+      "highlights": [
+        "平均WhatsApp $0.15/Telegram $0.08/Google $0.05",
+        "月租$3起"
+      ],
+      "note": "支付口径矛盾以结账页为准",
+      "url": "https://numsgo.com/pricing"
+    },
+    {
+      "id": "smsrec",
+      "name": "SMSRec",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "148国1460服务，显示成功率",
+      "highlights": [
+        "$0.09/码起，最低充值$3"
+      ],
+      "note": "无长租；价格口径不一致看实时目录",
+      "url": "https://smsrec.com/"
+    },
+    {
+      "id": "hopsms",
+      "name": "HopSMS",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "一次性源自5sim，美国月租实体线",
+      "highlights": [
+        "美国WhatsApp $4.45起/Google $1.20起",
+        "美国号30天$24"
+      ],
+      "note": "不卖银行/支付/政府类；余额不可提现",
+      "url": "https://hopsms.com"
+    },
+    {
+      "id": "pvadeals",
+      "name": "PVADeals",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "美英长租强，3天$0.70起",
+      "highlights": [
+        "20分钟号$0.09起",
+        "30天单服务$2.25起，美国全服务28天$12.99"
+      ],
+      "note": "宣称真实non-VoIP；加密$3/卡$5起充",
+      "url": "https://pvadeals.com/"
+    },
+    {
+      "id": "1001sms",
+      "name": "1001SMS",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "支付宝，12小时-12月长租",
+      "highlights": [
+        "临时号$0.19/码起",
+        "长租美国$5.98起/英国$9.98起/香港$31.98起"
+      ],
+      "note": "新账号送$0.25；只收短信",
+      "url": "https://www.1001sms.com/pricing"
+    },
+    {
+      "id": "ringbeta",
+      "name": "ringbeta",
+      "category": "foreign",
+      "caps": [
+        "alipay",
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "支付宝微信PayPal都支持",
+      "highlights": [
+        "租号$2.49–139.99按国家时长",
+        "7天-12月可续"
+      ],
+      "note": "明说不保证平台接受/未注册过",
+      "url": "https://ringbeta.com/rent-a-phone-number"
+    },
+    {
+      "id": "smstoproxy",
+      "name": "SMStoProxy",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "180国，Telegram $0.08起",
+      "highlights": [
+        "$0.01/次起宣传口径",
+        "长租最长约90天"
+      ],
+      "note": "激活一号后剩余余额不退",
+      "url": "https://smstoproxy.com/payment-policy",
+      "productUrl": "https://smstoproxy.com/"
+    },
+    {
+      "id": "ismscode",
+      "name": "iSMScode",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "200+国，长租24小时-90天",
+      "highlights": [
+        "一次性$0.01起宣传口径"
+      ],
+      "note": "热门服务真实价未核到",
+      "url": "https://ismscode.com/rent-numbers-receive-sms-online/"
+    },
+    {
+      "id": "onlinenumber-io",
+      "name": "OnlineNumber.io",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "47国虚拟移动/固话月租",
+      "highlights": [
+        "月租$7.92起+激活$11/号",
+        "外发$0.088/段"
+      ],
+      "note": "免邮箱免ID加密充值$30起；非实体SIM",
+      "url": "https://onlinenumber.io/virtual-phone-number"
+    },
+    {
+      "id": "fresh-update-sms",
+      "name": "Fresh Update SMS",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "实时目录，真实SIM宣称",
+      "highlights": [
+        "具体价未核到"
+      ],
+      "note": "供应商失败退钱包",
+      "url": "https://freshupdatesms.com/"
+    },
+    {
+      "id": "smsverifier",
+      "name": "SMSVerifier",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "199+国，偏贵$4起",
+      "highlights": [
+        "长租4小时-4周"
+      ],
+      "note": "美国单项价未核到",
+      "url": "https://www.smsverifier.com/ninja-sms-otp-phone-number-verification-service"
+    },
+    {
+      "id": "simsms",
+      "name": "SimSMS",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "慎入",
+      "summary": "品牌域名混乱，最低充值$20",
+      "highlights": [
+        "例英国Telegram 0.84币种未核清"
+      ],
+      "note": "仅加密；与老站关系未证实",
+      "url": "https://simsmscode.com/?service=gg&country=poland"
+    },
+    {
+      "id": "freeland-number",
+      "name": "Freeland Number",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "套餐制专用号8.75 USDT起",
+      "highlights": [
+        "非按码计价"
+      ],
+      "note": "时长按套餐未核清",
+      "url": "https://mf0.store/en/number"
+    },
+    {
+      "id": "tether-mobile",
+      "name": "Tether Mobile",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "英美加荷月租专用号",
+      "highlights": [
+        "英国$15/月含50条短信"
+      ],
+      "note": "虚拟号无SIM部分服务会拒；英国只收不发",
+      "url": "https://tethermobile.com/phone-numbers/united-kingdom"
+    },
+    {
+      "id": "getsmscode",
+      "name": "GetSMSCode",
+      "category": "foreign",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "弱证据",
+      "summary": "官网URL未核到，第三方评测",
+      "highlights": [
+        "约$0.10–0.60/码，最低约$5"
+      ],
+      "note": "支付宝/租号说法矛盾，慎充",
+      "url": "https://sms-activater.com/reviews/getsmscode-com/",
+      "productUrl": "https://www.getsmscode.com/"
+    },
+    {
+      "id": "sms-online",
+      "name": "SMS Online",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "251国114应用，热门价波动大",
+      "highlights": [
+        "英国Telegram $1.92起/WhatsApp $4.86起"
+      ],
+      "note": "10分钟有效无短信自动退；逐项核价",
+      "url": "https://smsonline.io/about-us",
+      "productUrl": "https://smsonline.io/"
+    },
+    {
+      "id": "sms-arena",
+      "name": "SMS Arena",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "实体SIM长租不做一次性",
+      "highlights": [
+        "英国Telegram 30天$8.05/Google 30天$6.30",
+        "1/3/7/30天可重复收码"
+      ],
+      "note": "加密充值；到期未续失号",
+      "url": "https://www.sms-arena.com/en/guides",
+      "productUrl": "https://www.sms-arena.com/"
+    },
+    {
+      "id": "smsnumber",
+      "name": "SMSNumber",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "三档分明，价格公开可浏览",
+      "highlights": [
+        "一次性$0.0017起，英国私人号30天$15.59"
+      ],
+      "note": "仅加密最低$40，余额不可提现",
+      "url": "https://smsnumber.cc/rent"
+    },
+    {
+      "id": "today-sms",
+      "name": "TODAY SMS",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "长租最长360天",
+      "highlights": [
+        "长租1天$0.84起"
+      ],
+      "note": "仅加密最低$40；长租无短信不退",
+      "url": "https://today-sms.com/rent"
+    },
+    {
+      "id": "verifysms",
+      "name": "VerifySMS",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "App按次付费无订阅",
+      "highlights": [
+        "$0.10起，美国示例$0.50",
+        "30天长租$5起"
+      ],
+      "note": "5分钟无短信自动退；不能外呼",
+      "url": "https://verifysms.app/"
+    },
+    {
+      "id": "smscodes-io",
+      "name": "SMSCodes.io",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌含语音验证",
+      "highlights": [
+        "短信$0.10起，语音$0.01起",
+        "注册赠$0.50"
+      ],
+      "note": "长租价不透明；界面旧",
+      "url": "https://www.smscodes.app/"
+    },
+    {
+      "id": "tempsms-pro",
+      "name": "TempSMS.pro",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开+付费非VoIP长租",
+      "highlights": [
+        "长租$7.99/周起，最长6个月"
+      ],
+      "note": "免费号验证码全网可见；长租不退",
+      "url": "https://tempsms.pro/private-numbers"
+    },
+    {
+      "id": "disposablenumber",
+      "name": "DisposableNumber",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "隐私设计最好，无公开收件箱",
+      "highlights": [
+        "单次$0.05起，全线路7天$1.99起"
+      ],
+      "note": "不向银行/支付/政府出售；登录码表丢了无法恢复",
+      "url": "https://disposablenumber.cc/"
+    },
+    {
+      "id": "receivesmsonline-net",
+      "name": "ReceiveSMSOnline.net",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开共享收件箱",
+      "highlights": [
+        "免费免注册"
+      ],
+      "note": "验证码可能被他人先用，只适合低价值测试",
+      "url": "https://www.receivesmsonline.net/"
+    },
+    {
+      "id": "pvaaccount",
+      "name": "PVAAccount",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "成品账号",
+      "summary": "成品账号非接码，银行类风险高",
+      "highlights": [
+        "X账号$20–800"
+      ],
+      "note": "官网被防火墙拦价格不透明；不推荐",
+      "url": "https://pvaaccount.com/"
+    },
+    {
+      "id": "accountpva",
+      "name": "AccountPVA",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "成品账号",
+      "summary": "成品Gmail/TikTok/X账号",
+      "highlights": [
+        "Gmail $2.49/个，TikTok $3.99/个"
+      ],
+      "note": "失效24小时内报告才换；违反平台条款风险",
+      "url": "https://accountpva.com/"
+    },
+    {
+      "id": "pvavma",
+      "name": "PVAVMA",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "成品账号",
+      "summary": "成品老账号品类广",
+      "highlights": [
+        "Gmail $1/个，Google Voice $4.50/个"
+      ],
+      "note": "Telegram人工下单，存活率无法验证",
+      "url": "https://www.pvavma.com/"
+    },
+    {
+      "id": "pva-zone",
+      "name": "PVA Zone",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "高风险",
+      "summary": "交易所KYC成品账号，勿碰",
+      "highlights": [
+        "$101–995/个"
+      ],
+      "note": "合规封号资金风险极高，与接码无关",
+      "url": "https://pvazone.shop/blog/buy-verified-zone-based-pva-accounts-pvazone-guide"
+    },
+    {
+      "id": "cn-dc1bd295",
+      "name": "云鸽接码",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "179国2万+项目，超时自动退",
+      "highlights": [
+        "¥0.10–0.30起口径不一"
+      ],
+      "note": "支付不透明；有镜像站认域名",
+      "url": "https://www.jsjmpt.com/"
+    },
+    {
+      "id": "cn-f79f0831",
+      "name": "号码盾",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "公开价目最完整，支付宝微信",
+      "highlights": [
+        "国内¥0.3/次起，微信/QQ ¥1.5起",
+        "美国$0.20/次起"
+      ],
+      "note": "实卡说法矛盾以虚拟号为准；成功率无第三方验证",
+      "url": "https://www.haomadun.com/pricing.html"
+    },
+    {
+      "id": "cn-8c10f2ad",
+      "name": "豪猪接码",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "多端卡商上卡老牌",
+      "highlights": [
+        "第三方约0.5元/条，官网价需登录"
+      ],
+      "note": "冒充客服私下充值诈骗多，只走平台内",
+      "url": "http://h5.haozhuma.com/reg.html?action=hejiwang01"
+    },
+    {
+      "id": "cn-1480936a",
+      "name": "企鹅接码",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "注意",
+      "summary": "综合发卡站，只收加密货币",
+      "highlights": [
+        "价格未核到"
+      ],
+      "note": "退款极苛刻，资金合规风险最高",
+      "url": "https://www.acd199.com/"
+    },
+    {
+      "id": "cn-c650d05a",
+      "name": "木瓜接码（原蓝鲸）",
+      "category": "domestic",
+      "caps": [
+        "alipay"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "含语音验证码接码",
+      "highlights": [
+        "最低充值5元起（第三方）",
+        "支付宝/USDT"
+      ],
+      "note": "入口口径两个真伪自核",
+      "url": "http://huoxingyzm.com/"
+    },
+    {
+      "id": "lightsms",
+      "name": "闪电接码 LightSMS",
+      "category": "domestic",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "境外实卡租赁保号",
+      "highlights": [
+        "价格未核到"
+      ],
+      "note": "公开信息多2024软文，近期状态待核",
+      "url": "https://lightsms.pro"
+    },
+    {
+      "id": "cn-3b7cfb48",
+      "name": "神话/新神话接码",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "卡商实卡池客户端型",
+      "highlights": [
+        "手工转账充值至少10元"
+      ],
+      "note": "无可核官网，下载防捆绑仿冒",
+      "url": "https://jie-ma.cn/"
+    },
+    {
+      "id": "cn-32712542",
+      "name": "易码",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "疑停运",
+      "summary": "原易码2019年被公安打掉",
+      "highlights": [
+        "历史约0.1元/条"
+      ],
+      "note": "现网上易码多换壳仿冒，勿充",
+      "url": "http://www.yma0.com/default.aspx"
+    },
+    {
+      "id": "cn-95ffe41c",
+      "name": "德芙云接码",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "存疑",
+      "summary": "可能与椰子同源防重复",
+      "highlights": [
+        "第三方约0.1元/条，最低约5元"
+      ],
+      "note": "冒用背书嫌疑，官网未核到",
+      "url": "https://jie-ma.cn/"
+    },
+    {
+      "id": "cn-35e75385",
+      "name": "阿里云短信",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "发送API非接码，企业认证",
+      "highlights": [
+        "验证码0.045元/条，推广0.055元/条",
+        "套餐1000条50元"
+      ],
+      "note": "个人无法过签名报备；接入10-15工作日",
+      "url": "https://help.aliyun.com/zh/sms/notice-on-price-adjustment-for-domestic-sms-services-2604",
+      "productUrl": "https://www.aliyun.com/product/sms"
+    },
+    {
+      "id": "cn-c93ea09d",
+      "name": "腾讯云短信",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "发送API，套餐包预付",
+      "highlights": [
+        "0.041–0.050元/条，1000条约50元",
+        "企业赠200条个人赠100条"
+      ],
+      "note": "微信支付；个人仅验证码/通知",
+      "url": "https://cloud.tencent.cn/document/product/382/8414",
+      "productUrl": "https://cloud.tencent.com/product/sms"
+    },
+    {
+      "id": "cn-835fc2fe",
+      "name": "华为云短信",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "discontinued",
+      "statusLabel": "停运",
+      "summary": "2025-04-25停止发送服务",
+      "highlights": [
+        "历史0.065元/条起"
+      ],
+      "note": "不可新购，余量工单退费",
+      "url": "https://support.huaweicloud.com/bulletin-msgsms/sms_14_0009.html",
+      "productUrl": "https://www.huaweicloud.com/product/msgsms.html"
+    },
+    {
+      "id": "yunpian",
+      "name": "云片 YunPian",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌垂直按量不囤包",
+      "highlights": [
+        "0.05元/条，50元起充",
+        "语音验证码0.05元/条"
+      ],
+      "note": "初始0.5元测试金；企业认证",
+      "url": "https://www.yunpian.com/official/document/sms/zh_CN/introduction_problems",
+      "productUrl": "https://www.yunpian.com/"
+    },
+    {
+      "id": "cn-b72ede64",
+      "name": "容联云",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌CPaaS大客户向",
+      "highlights": [
+        "0.045–0.06元/条按充值档"
+      ],
+      "note": "注册送133条但建模板需充3000元门槛高",
+      "url": "https://www.yuntongxun.com/sms/note-inform"
+    },
+    {
+      "id": "cn-b2060b19",
+      "name": "极光短信",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "与极光推送联动补发",
+      "highlights": [
+        "1万条0.052元/条，20万+0.039元/条"
+      ],
+      "note": "小量单价偏高",
+      "url": "https://jpush.cn/en/sms"
+    },
+    {
+      "id": "cn-40d1f712",
+      "name": "互亿无线",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "营销包有竞争力可网页发",
+      "highlights": [
+        "验证码0.05元/条，营销0.035–0.04元/条",
+        "最低500元，注册赠50条"
+      ],
+      "note": "小量验证码不占优",
+      "url": "https://www.ihuyi.com/city/xinyu_dp_duanxinfuwushang.html",
+      "productUrl": "https://www.ihuyi.com/"
+    },
+    {
+      "id": "253",
+      "name": "创蓝253",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌大客户价格需询价",
+      "highlights": [
+        "公开价未核到"
+      ],
+      "note": "配套空号检测；小客户成本高",
+      "url": "https://doc.chuanglan.com/docs/LNE7D5DCRHSAKC8R",
+      "productUrl": "https://www.chuanglan.com/"
+    },
+    {
+      "id": "cn-d76d8dab",
+      "name": "梦网云通讯",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "上市公司政企金融强",
+      "highlights": [
+        "国内单价未核到需询价"
+      ],
+      "note": "价格透明度低小量自助弱",
+      "url": "https://www.monyun.cn/chanpin/renzheng.html"
+    },
+    {
+      "id": "submail",
+      "name": "SUBMAIL赛邮云",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "资源包不过期失败返还",
+      "highlights": [
+        "低至0.032元/条",
+        "注册试用50条"
+      ],
+      "note": "各档价需进控制台",
+      "url": "https://www.mysubmail.com/sms"
+    },
+    {
+      "id": "sendcloud",
+      "name": "SendCloud",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "邮件+短信双通道",
+      "highlights": [
+        "短信现行价未核到"
+      ],
+      "note": "短信非主业与极光线重叠",
+      "url": "https://www.sendcloud.net/friendlyLink",
+      "productUrl": "https://www.sendcloud.net/"
+    },
+    {
+      "id": "cn-27662399",
+      "name": "七牛云短信",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "0.043元三类同价，免费300条",
+      "highlights": [
+        "预付资源包0.043元/条"
+      ],
+      "note": "企业认证后300条免费测试；仅预付",
+      "url": "https://www.qiniu.com/prices/sms"
+    },
+    {
+      "id": "cn-e4388cbf",
+      "name": "火山引擎短信",
+      "category": "domestic",
+      "caps": [
+        "alipay",
+        "api"
+      ],
+      "kind": "发送",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "按量行业价头部最低档",
+      "highlights": [
+        "行业0.044元/条，营销0.054元/条",
+        "套餐5000条240元"
+      ],
+      "note": "支付宝微信；企业认证硬门槛",
+      "url": "https://docs.volcengine.com/docs/cloud-communication/cloud-communication-sm-sservicebillingandsettlementrules?lang=zh",
+      "productUrl": "https://www.volcengine.com/product/sms"
+    },
+    {
+      "id": "asms-ai",
+      "name": "asms.ai",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开+付费私有长租一体",
+      "highlights": [
+        "免费公开号$0",
+        "私有单码$0.50起，租号$4.99起"
+      ],
+      "note": "宣称真实SIM非VoIP；免费池国家少",
+      "url": "https://asms.ai/temporary-phone-number"
+    },
+    {
+      "id": "mytempsms",
+      "name": "MyTempSMS",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "51国公开号，私有实体SIM宣称",
+      "highlights": [
+        "免费公开号$0，单次$0.60起",
+        "英国订阅$9.99/月美国$12.99/月（暂不可新购）"
+      ],
+      "note": "下单前复核订阅状态",
+      "url": "https://mytempsms.com/pricing"
+    },
+    {
+      "id": "anon-sms",
+      "name": "Anon-SMS",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "占用5分钟制稍隐私",
+      "highlights": [
+        "完全免费广告支持"
+      ],
+      "note": "窗口只有5分钟可延长2次",
+      "url": "https://anon-sms.com/faq/",
+      "productUrl": "https://anon-sms.com/"
+    },
+    {
+      "id": "anonsms-io",
+      "name": "AnonSMS.io",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "按次约$0.02起低得反常",
+      "highlights": [
+        "最低充值$5"
+      ],
+      "note": "以结账页为准；无码自动退钱包",
+      "url": "https://cryptonumberss.com/en/anonsms/"
+    },
+    {
+      "id": "dogesms",
+      "name": "DogeSMS",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "无广告免注册，仅3国",
+      "highlights": [
+        "免费公开号"
+      ],
+      "note": "第三方实测排名第一；国家少",
+      "url": "https://medium.com/@garedafsyipw/top-20-free-sms-receive-websites-in-2027-tested-ced1b3a52115"
+    },
+    {
+      "id": "receive-smss",
+      "name": "Receive-SMSS",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "50+国收件箱活跃",
+      "highlights": [
+        "免费"
+      ],
+      "note": "广告重同名站多认域名",
+      "url": "https://medium.com/@garedafsyipw/top-20-free-sms-receive-websites-in-2027-tested-ced1b3a52115",
+      "productUrl": "https://receive-smss.com/"
+    },
+    {
+      "id": "textnow",
+      "name": "TextNow",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费无限通话短信，验证码在Plus",
+      "highlights": [
+        "免费广告版",
+        "Plus $18.99/月，实体SIM $3.99"
+      ],
+      "note": "免费号闲置回收；VoIP",
+      "url": "https://www.textnow.com/wireless"
+    },
+    {
+      "id": "textfree",
+      "name": "TextFree",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "Plus解锁验证码锁号",
+      "highlights": [
+        "免费广告版",
+        "Plus $9.99/月"
+      ],
+      "note": "免费号30天须活跃一次",
+      "url": "https://velavix.com/blog/best-virtual-phone-number-apps-for-whatsapp/",
+      "productUrl": "https://www.pinger.com/text-free/"
+    },
+    {
+      "id": "hushed",
+      "name": "Hushed",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "预付固定期不自动续费",
+      "highlights": [
+        "$6.99/月美加，英国$9.99/月"
+      ],
+      "note": "无免费档仅3天试用；不保证验证码",
+      "url": "https://velavix.com/blog/best-virtual-phone-number-apps-for-whatsapp/",
+      "productUrl": "https://hushed.com/pricing/"
+    },
+    {
+      "id": "numero-esim",
+      "name": "Numero eSIM虚拟号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "虚拟号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "80+国可选区号能打能发",
+      "highlights": [
+        "$3.99–38/月，美国$3.49起"
+      ],
+      "note": "收短信仅部分国家买前看国家页",
+      "url": "https://www.numeroesim.com/what-is-numero-esim",
+      "productUrl": "https://www.numeroesim.com/"
+    },
+    {
+      "id": "yesim",
+      "name": "Yesim虚拟号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "虚拟号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "只收短信专为OTP",
+      "highlights": [
+        "$6.60/月，$39.60/年"
+      ],
+      "note": "不能发短信通话无语音码兜底",
+      "url": "https://yesim.app/virtual-number/all-services/"
+    },
+    {
+      "id": "bnesim",
+      "name": "BNESIM虚拟号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "虚拟号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "100+国DID首月免费",
+      "highlights": [
+        "之后按国家收费价目须登录看"
+      ],
+      "note": "价格不透明决策成本高",
+      "url": "https://blog.bnesim.com/help-tag/app-vsim/page/13/",
+      "productUrl": "https://www.bnesim.com/international-phone-numbers/"
+    },
+    {
+      "id": "saily",
+      "name": "Saily号码",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "美国号$0.99/月起需KYC",
+      "highlights": [
+        "入站短信免费"
+      ],
+      "note": "官方承认验证不保证，WhatsApp已实测被拦",
+      "url": "https://saily.com/blog/how-to-get-a-second-phone-number/",
+      "productUrl": "https://saily.com/phone-number/"
+    },
+    {
+      "id": "google-voice",
+      "name": "Google Voice",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费长期美国号门槛最高",
+      "highlights": [
+        "个人版$0"
+      ],
+      "note": "开通需美国非VoIP号验证；闲置约3月回收",
+      "url": "https://onlinenumber.io/guides/best-online-phone-number",
+      "productUrl": "https://workspace.google.com/products/voice/"
+    },
+    {
+      "id": "talkatone",
+      "name": "Talkatone",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "官方明说WhatsApp须运营商号",
+      "highlights": [
+        "免费广告版，Plus $4.99/月"
+      ],
+      "note": "大陆商店不上架直接排除",
+      "url": "https://velavix.com/blog/best-second-phone-number-apps-for-iphone/",
+      "productUrl": "https://www.talkatone.com/"
+    },
+    {
+      "id": "burner",
+      "name": "Burner",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "可删可换号不支持短代码",
+      "highlights": [
+        "$7.99/月或$47.99/年"
+      ],
+      "note": "银行码硬伤；注册需美加澳主号",
+      "url": "https://velavix.com/blog/best-burner-phone-apps/",
+      "productUrl": "https://www.burnerapp.com/pricing"
+    },
+    {
+      "id": "mysudo",
+      "name": "MySudo",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "隐私向最便宜$1.99/月",
+      "highlights": [
+        "Pro $4.99/月3号，Max $14.99/月9号"
+      ],
+      "note": "大陆不上架低档额度少",
+      "url": "https://www.1lookup.io/blog/industry/best-burner-phone-number-apps",
+      "productUrl": "https://mysudo.com/pricing/"
+    },
+    {
+      "id": "dingtone",
+      "name": "Dingtone",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "17国美国号$4.99/月起",
+      "highlights": [
+        "套餐$4.99–19.99/月"
+      ],
+      "note": "入站也扣credits计费复杂",
+      "url": "https://onlinenumber.io/guides/best-online-phone-number",
+      "productUrl": "https://www.dingtone.me/"
+    },
+    {
+      "id": "2ndline",
+      "name": "2ndLine",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "官方明说不支持WA/TG验证码",
+      "highlights": [
+        "$11.99/月，$71.99/年"
+      ],
+      "note": "价格偏贵注意同名两产品",
+      "url": "https://velavix.com/blog/best-burner-phone-apps/",
+      "productUrl": "https://2ndlyne.com/plans"
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "美国发短信单价最低档",
+      "highlights": [
+        "发$0.0035/段收$0.001/段",
+        "本地号$0.50/月"
+      ],
+      "note": "运营商费另加无免费档",
+      "url": "https://canyonwire.com/twilio-alternative/",
+      "productUrl": "https://bird.com/"
+    },
+    {
+      "id": "bandwidth",
+      "name": "Bandwidth",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "自有Tier-1运营商网络",
+      "highlights": [
+        "10DLC $0.004/条"
+      ],
+      "note": "生产账户走销售开通",
+      "url": "https://www.bandwidth.com/twilio-alternative/",
+      "productUrl": "https://www.bandwidth.com/"
+    },
+    {
+      "id": "sinch",
+      "name": "Sinch",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "企业全渠道200+国",
+      "highlights": [
+        "$0.0078/条，10DLC号$1/月"
+      ],
+      "note": "14天试用带额度",
+      "url": "https://sinch.com/blog/the-best-sms-api/",
+      "productUrl": "https://sinch.com/"
+    },
+    {
+      "id": "infobip",
+      "name": "Infobip",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "企业全渠道直连运营商多",
+      "highlights": [
+        "美国约$0.00818/条"
+      ],
+      "note": "号码询价按国家浮动",
+      "url": "https://www.infobip.com/sms/pricing"
+    },
+    {
+      "id": "clicksend",
+      "name": "ClickSend",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "预付无订阅入站免费",
+      "highlights": [
+        "美国$0.0268/条起充$20"
+      ],
+      "note": "单价高于纯API",
+      "url": "https://www.aeolists.com/blog/best-text-marketing-software/",
+      "productUrl": "https://www.clicksend.com/en/pricing/"
+    },
+    {
+      "id": "textmagic",
+      "name": "TextMagic",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "无代码工作台credits不过期",
+      "highlights": [
+        "美国发$0.049/条入站免费",
+        "号码$10/月"
+      ],
+      "note": "单价最贵一档",
+      "url": "https://support.textmagic.com/article/textmagic-billing-plans/",
+      "productUrl": "https://www.textmagic.com/pricing/"
+    },
+    {
+      "id": "simpletexting",
+      "name": "SimpleTexting",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "全功能含每档",
+      "highlights": [
+        "$29/月500条，本地号+$10/月"
+      ],
+      "note": "真实入门约$39/月",
+      "url": "https://www.aeolists.com/blog/best-text-marketing-software/",
+      "productUrl": "https://simpletexting.com/pricing/"
+    },
+    {
+      "id": "ez-texting",
+      "name": "EZ Texting",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "订阅入门最低14天免费试用",
+      "highlights": [
+        "$25/月500条+$5电信费"
+      ],
+      "note": "美国加拿大",
+      "url": "https://www.eztexting.com/pricing"
+    },
+    {
+      "id": "slicktext",
+      "name": "SlickText",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "无限用户credits可结转",
+      "highlights": [
+        "$29/月500条，$49/1000条"
+      ],
+      "note": "年付送2个月",
+      "url": "https://www.slicktext.com/pricing"
+    },
+    {
+      "id": "otp-dev",
+      "name": "OTP.dev",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "开发者",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "OTP发送API非接码",
+      "highlights": [
+        "短信OTP $0.007起，WhatsApp OTP $0.015起"
+      ],
+      "note": "起价只适用于低价目的地",
+      "url": "https://otp.dev/en"
+    },
+    {
+      "id": "smsdev",
+      "name": "SMSDev",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "巴西短信网关可发可收",
+      "highlights": [
+        "入门约R$0.11/条第三方"
+      ],
+      "note": "地域局限价格透明度不足",
+      "url": "https://www.smsdev.com.br/en/"
+    },
+    {
+      "id": "quo",
+      "name": "Quo商务号",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "商务号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "团队共享号明确不支持验证码短代码",
+      "highlights": [
+        "$15/用户/月年付，额外号$5/月"
+      ],
+      "note": "适合小团队不适合收码",
+      "url": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "grasshopper",
+      "name": "Grasshopper商务号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "商务号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "按账户收费多人共享便宜",
+      "highlights": [
+        "$14/月年付起"
+      ],
+      "note": "可收短代码但不保证送达；无公开API",
+      "url": "https://grasshopper.com/pricing"
+    },
+    {
+      "id": "ringcentral",
+      "name": "RingCentral商务号",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "商务号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "企业级统一通信",
+      "highlights": [
+        "Core $20/用户/月年付"
+      ],
+      "note": "不支持短代码说法；个人用途过重",
+      "url": "https://www.ringcentral.com/faqs/how-much-does-ringcentral-cost",
+      "productUrl": "https://www.ringcentral.com/"
+    },
+    {
+      "id": "nextiva",
+      "name": "Nextiva商务号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "商务号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "商务VoIP客户沟通",
+      "highlights": [
+        "Go $10/用户/月年付"
+      ],
+      "note": "低档短信50条/月；短代码不保证",
+      "url": "https://www.nextiva.com/nextiva-pricing"
+    },
+    {
+      "id": "iplum",
+      "name": "iPlum第二号",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "第二号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "医疗法律合规场景",
+      "highlights": [
+        "$8.99/用户/月年付"
+      ],
+      "note": "Professional有HIPAA；无免费套餐",
+      "url": "https://www.iplum.com/pricing"
+    },
+    {
+      "id": "sideline",
+      "name": "Sideline第二号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "第二号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "支持8000+短代码但不支持WA/TG",
+      "highlights": [
+        "$14.49/月，$129.99/年"
+      ],
+      "note": "仅美国本土使用",
+      "url": "https://www.sideline.com/"
+    },
+    {
+      "id": "line2",
+      "name": "Line2第二号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "第二号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "最便宜长期第二号之一",
+      "highlights": [
+        "$7.99/月年付美加无限"
+      ],
+      "note": "短代码保证未核到",
+      "url": "https://www.line2.com/pricing/"
+    },
+    {
+      "id": "callrail",
+      "name": "CallRail追踪号",
+      "category": "free",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": "追踪号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "营销电话追踪非普通商务号",
+      "highlights": [
+        "$50/月年付含5本地号"
+      ],
+      "note": "短信仅25条/月不适合收码",
+      "url": "https://www.callrail.com/pricing"
+    },
+    {
+      "id": "klaviyo-sms",
+      "name": "Klaviyo SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "电商邮件短信同一客户档案",
+      "highlights": [
+        "美国$0.011/条起",
+        "免费档$5/月移动额度"
+      ],
+      "note": "额度不结转；约23国",
+      "url": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "id": "attentive",
+      "name": "Attentive",
+      "category": "free",
+      "caps": [],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "大型DTC品牌向价格不透明",
+      "highlights": [
+        "平台费最低约$299/月旧价"
+      ],
+      "note": "需销售报价合同",
+      "url": "https://www.attentive.com/pricing"
+    },
+    {
+      "id": "postscript",
+      "name": "Postscript",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "Shopify电商短信专长",
+      "highlights": [
+        "美国$0.009/条最低消费$49/月",
+        "30天试用含$100额度"
+      ],
+      "note": "运营商费另计",
+      "url": "https://postscript.io/pricing"
+    },
+    {
+      "id": "yotpo-sms",
+      "name": "Yotpo SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "与评论忠诚度共用数据",
+      "highlights": [
+        "美国约$0.0182/条，Starter $19/月"
+      ],
+      "note": "价格口径渠道冲突",
+      "url": "https://www.yotpo.com/platform/sms-marketing-c-old/"
+    },
+    {
+      "id": "omnisend-sms",
+      "name": "Omnisend SMS",
+      "category": "free",
+      "caps": [],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "预算型电商SMS需Pro",
+      "highlights": [
+        "Pro $59/月起，美国$0.007–0.009/条"
+      ],
+      "note": "总成本套餐费加短信费",
+      "url": "https://www.omnisend.com/blog/sms-marketing-software/",
+      "productUrl": "https://www.omnisend.com/features/automation/sms-marketing/"
+    },
+    {
+      "id": "brevo-sms",
+      "name": "Brevo SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "低频发送最灵活无月最低",
+      "highlights": [
+        "美国约$0.0109/条预付credits"
+      ],
+      "note": "美加发送需号码注册",
+      "url": "https://www.brevo.com/features/sms-marketing/"
+    },
+    {
+      "id": "mailchimp-sms",
+      "name": "Mailchimp SMS",
+      "category": "free",
+      "caps": [],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "适合已用Mailchimp商家",
+      "highlights": [
+        "credits $20/月起1000个"
+      ],
+      "note": "credits月度过期；37国",
+      "url": "https://mailchimp.com/pricing/sms-marketing/?msockid=1ef516dfc631615f1dfc00a3c755609c"
+    },
+    {
+      "id": "constant-contact",
+      "name": "Constant Contact",
+      "category": "free",
+      "caps": [],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "小企业简单仅美国短信",
+      "highlights": [
+        "Lite $12/月+$10/月500条",
+        "30天免费试用免卡"
+      ],
+      "note": "只支持美国是主要限制",
+      "url": "https://www.constantcontact.com/pricing?pn=clia"
+    },
+    {
+      "id": "hubspot-sms",
+      "name": "HubSpot SMS",
+      "category": "free",
+      "caps": [],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "CRM工作流驱动总成本高",
+      "highlights": [
+        "$75/月含1000段，短代码$1500/月"
+      ],
+      "note": "还需Marketing Hub专业版",
+      "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/add-ons",
+      "productUrl": "https://www.hubspot.com/products/marketing/sms"
+    },
+    {
+      "id": "salesforce-sms",
+      "name": "Salesforce SMS",
+      "category": "free",
+      "caps": [],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "企业级平台实施成本高",
+      "highlights": [
+        "约$1500/组织/月起，credits $2/1000次起"
+      ],
+      "note": "不适合只发短信小团队",
+      "url": "https://www.salesforce.com/marketing/pricing/add-ons"
+    },
+    {
+      "id": "iterable-sms",
+      "name": "Iterable SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "Journey编排可接自有SMS",
+      "highlights": [
+        "单价需销售报价"
+      ],
+      "note": "价格不透明",
+      "url": "https://iterable.com/product/features/sms/"
+    },
+    {
+      "id": "braze-sms",
+      "name": "Braze SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "企业全渠道按MAU合同",
+      "highlights": [
+        "美国约1 credit/段美元价未核到"
+      ],
+      "note": "无免费档可申请试用",
+      "url": "https://www.braze.com/pricing"
+    },
+    {
+      "id": "customer-io-sms",
+      "name": "Customer.io SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "行为数据驱动SaaS向",
+      "highlights": [
+        "Flex免费开始Premium $1000/月起"
+      ],
+      "note": "短信成本结合服务商另算",
+      "url": "https://customer.io/pricing"
+    },
+    {
+      "id": "onesignal-sms",
+      "name": "OneSignal SMS",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "Push邮件短信Journey一体",
+      "highlights": [
+        "Free $0，Growth $19/月起"
+      ],
+      "note": "SMS常依赖自有Twilio",
+      "url": "https://onesignal.com/blog/understanding-onesignals-pricing/",
+      "productUrl": "https://onesignal.com/sms"
+    },
+    {
+      "id": "pushwoosh",
+      "name": "Pushwoosh",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "营销",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "1000 MAU内免费187国短信",
+      "highlights": [
+        "Omnichannel $13/1000 MAU"
+      ],
+      "note": "短信总价取决于外部服务商",
+      "url": "https://www.pushwoosh.com/pricing/"
+    },
+    {
+      "id": "cm-com",
+      "name": "CM.com",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "欧洲CPaaS逐国价清楚",
+      "highlights": [
+        "美国$0.0098/条，中国$0.0345/条",
+        "免费试用key 24小时"
+      ],
+      "note": "60+直连运营商",
+      "url": "https://www.cm.com/en-us/sms/sms-gateway-api/"
+    },
+    {
+      "id": "route-mobile",
+      "name": "Route Mobile",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "全球A2P聚合企业向",
+      "highlights": [
+        "单价按国家量报价"
+      ],
+      "note": "适合大批量国际发送",
+      "url": "https://routemobile.com/blog/why-bulk-sms-marketing-works-benefits-and-use-cases/",
+      "productUrl": "https://routemobile.com/"
+    },
+    {
+      "id": "gupshup",
+      "name": "Gupshup",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "强项WhatsApp对话消息",
+      "highlights": [
+        "注册$5测试credits",
+        "SMS单价未核到"
+      ],
+      "note": "只买SMS需单独确认",
+      "url": "https://docs.gupshup.io/docs/general",
+      "productUrl": "https://www.gupshup.ai/"
+    },
+    {
+      "id": "smsglobal",
+      "name": "SMSGlobal",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "澳洲起家亚太国际批量",
+      "highlights": [
+        "AUD $0.025/条起",
+        "25测试credits"
+      ],
+      "note": "预付后付Email-to-SMS",
+      "url": "https://www.smsglobal.com/pricing"
+    },
+    {
+      "id": "bulksms-com",
+      "name": "BulkSMS.com",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "老牌预付无月费200+国",
+      "highlights": [
+        "泰国€0.0115/条起",
+        "注册送5 credits"
+      ],
+      "note": "credits购买后2年过期",
+      "url": "https://www.bulksms.com/countries/t/thailand",
+      "productUrl": "https://www.bulksms.com/"
+    },
+    {
+      "id": "esendex",
+      "name": "Esendex",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "英欧澳美企业消息",
+      "highlights": [
+        "30天试用100 credits"
+      ],
+      "note": "单价按credits国家量报价",
+      "url": "https://developers.esendex.com/",
+      "productUrl": "https://www.esendex.com/"
+    },
+    {
+      "id": "smsapi",
+      "name": "SMSAPI",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "欧洲CPaaS预付194国",
+      "highlights": [
+        "最低充值€30，免费测试账户"
+      ],
+      "note": "美国需10DLC手续",
+      "url": "https://www.smsapi.com/en/sms-api"
+    },
+    {
+      "id": "kaleyra",
+      "name": "Kaleyra",
+      "category": "free",
+      "caps": [
+        "api"
+      ],
+      "kind": "网关",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "印度市场全球企业消息",
+      "highlights": [
+        "单价按国家量报价"
+      ],
+      "note": "印度发送需DLT注册",
+      "url": "https://apidocs-sms.kaleyra.com/",
+      "productUrl": "https://www.tatacommunications.com/kaleyra"
+    }
+  ]
+}

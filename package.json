@@ -1,0 +1,35 @@
+{
+  "name": "fde-all",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "dev": "node scripts/sync-data.mjs && nuxt dev",
+    "build": "node scripts/sync-data.mjs && nuxt generate",
+    "generate": "node scripts/sync-data.mjs && nuxt generate",
+    "preview": "node scripts/preview.mjs",
+    "postinstall": "nuxt prepare",
+    "refresh": "node scripts/refresh-all.mjs",
+    "refresh:esim": "node scripts/refresh-esim.mjs",
+    "refresh:sms": "node scripts/refresh-sms.mjs && node scripts/sync-data.mjs",
+    "refresh:vps": "node scripts/refresh-vps.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^1.0.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.5"
+  }
+}

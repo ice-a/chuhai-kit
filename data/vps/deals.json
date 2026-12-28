@@ -1,0 +1,1855 @@
+{
+  "updatedAt": "2026-12-28",
+  "intro": {
+    "lead": "分 国际超便宜 · 亚洲优化线路 · 大厂云/国内轻量 三类。",
+    "note": "促销/库存/续费以下单结算页为准；国内活动多截止 12-30/31。"
+  },
+  "categories": {
+    "cheap": {
+      "label": "国际超便宜",
+      "short": "超便宜",
+      "icon": "💸"
+    },
+    "asia": {
+      "label": "亚洲优化线路",
+      "short": "优化线路",
+      "icon": "🚀"
+    },
+    "cloud": {
+      "label": "大厂/国内云",
+      "short": "大厂/国内",
+      "icon": "☁️"
+    }
+  },
+  "caps": {
+    "a": "支付宝",
+    "f": "有免费",
+    "h": "香港机房"
+  },
+  "highlights": [
+    {
+      "icon": "💸",
+      "title": "年付小鸡",
+      "text": "RackNerd $21.99/年、CloudCone $28/年起，支付宝、同价续费；但普通线路、基本不退款。"
+    },
+    {
+      "icon": "🚀",
+      "title": "香港低延迟",
+      "text": "VMISS BGP C$5/月（蹲补货）、ZoroCloud 三网直连 ¥29.9/月、真 CN2 ¥49/月起（带宽小）。"
+    },
+    {
+      "icon": "🆓",
+      "title": "真免费",
+      "text": "Oracle Always Free 现为 ARM 2核12G+200GB+10TB，配置最强；代价是绑国际卡、抢容量。你之前注册被拒是旧账户问题。"
+    },
+    {
+      "icon": "🇨🇳",
+      "title": "国内首年",
+      "text": "华为36元、阿里/腾讯38元秒杀、UCloud香港83元/年；全是新客价，续费跳回数百元，看续费别看首年。"
+    }
+  ],
+  "pitfalls": [
+    "年付小鸡普遍不退款，先月付最低档测自家网络晚高峰再囤",
+    "线路看产品线不看品牌城市，4837≠9929≠CN2 GIA",
+    "首年价、优惠码、续费同价是三件事，结算页分别确认",
+    "欧洲机房便宜但大陆延迟高",
+    "内地机房建站须 ICP 备案（时长≥3个月），香港/海外免备案",
+    "Aeza 已被制裁列名、PacificRack 已停运，都别付款"
+  ],
+  "deals": [
+    {
+      "name": "RackNerd",
+      "category": "cheap",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "年付小鸡首选梯队，支付宝，同价续费",
+      "plans": [
+        "1GB：1核/1GB/20GB/3TB $21.99/年",
+        "2GB：2核/2GB/35GB/5TB $35.99/年",
+        "4GB：3核/4GB/60GB/7TB $59.99/年",
+        "6GB：6核/6GB/100GB/12TB $89.99/年"
+      ],
+      "notes": "洛杉矶等多机房普通线（非CN2）；只买年付特价，月付很贵；默认不退款",
+      "url": "https://vpsdex.com/en/activity/racknerd-black-friday-2026/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.racknerd.com/kvm-vps/"
+    },
+    {
+      "name": "CloudCone",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "洛杉矶年付大流量，支付宝",
+      "plans": [
+        "1GB：2核/1GB/30GB/4TB $28/年",
+        "2GB：4核/2GB/60GB/7TB $46/年",
+        "3GB：6核/3GB/90GB/8.5TB $69/年",
+        "圣诞促销曾 $15.99/年起"
+      ],
+      "notes": "普通国际线非优化；部署价不变；VPS/促销默认不退款",
+      "url": "https://cloudcone.com/vps/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "BuyVM",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "不限流量小鸡 + 存储 Slab",
+      "plans": [
+        "512MB/10GB 不限流量 $24/年",
+        "1GB/20GB $3.50/月",
+        "2GB/40GB $7/月",
+        "4GB专用核/80GB $15/月",
+        {
+          "text": "Slab 存储 $1.25/月/256GB",
+          "url": "https://www.buyvm.net/block-storage-slabs/"
+        }
+      ],
+      "notes": "拉斯维加斯/纽约/卢森堡；低档常缺货；须住宅IP注册、真实姓名地址；支付宝不可退",
+      "url": "https://www.buyvm.net/kvm-dedicated-server-slices",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Hetzner",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "欧洲大厂便宜线，支持银联",
+      "plans": [
+        "CX23 2核/4GB/40GB/20TB €5.99/月",
+        "CAX11 ARM 2核/4GB €6.49/月",
+        "CX33 4核/8GB/80GB €8.99/月",
+        "CX43 8核/16GB €16.49/月"
+      ],
+      "notes": "便宜线仅欧洲且近期多次无货；无支付宝；关机仍计费删机停；大陆延迟高",
+      "url": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.hetzner.com/cloud/"
+    },
+    {
+      "name": "Contabo",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "大内存便宜，共享CPU",
+      "plans": [
+        "VPS4 4核/8GB/100GB 不限流量 €5.76/月（24个月）",
+        "VPS6 6核/12GB/200GB €7.06/月",
+        "VPS8 8核/24GB/300GB 约€13.18/月"
+      ],
+      "notes": "欧洲基础价，亚太/美国另收地区费；合约到期恢复常规价；无支付宝",
+      "url": "https://contabo.com/en/pricing/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "OVHcloud",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "不限流量+抗DDoS+周备份",
+      "plans": [
+        "VPS-1 2核/4GB/40GB/500Mbps 约$4.54/月起（年付）",
+        "VPS-2 4核/8GB/75GB/1Gbps £6.29/月起",
+        "VPS-3 6核/12GB/100GB/2Gbps £9.01/月起"
+      ],
+      "notes": "亚太机房有流量配额（500GB–3TB）超额限速；无支付宝核到；基本不可退",
+      "url": "https://www.ovhcloud.com/en-gb/vps/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "IONOS",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "30天全额退款，条款最友好",
+      "plans": [
+        "S+ 1核/2GB/60GB 不限流量 $6/月",
+        "M+ 2核/4GB/120GB $14/月",
+        "L+ 4核/8GB/240GB $25/月"
+      ],
+      "notes": "美/英/德/西班牙，无亚太；续费同价；性价比弱于Hetzner",
+      "url": "https://www.ionos.com/help/my-account/payments/selecting-a-payment-method",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.ionos.com/servers/vps"
+    },
+    {
+      "name": "Netcup",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "德国老牌，Lite超低价，合约锁定",
+      "plans": [
+        "VPS pico 1核/1GB/30GB €2.21/月（12个月）",
+        "VPS500 2核/4GB/64GB €8.26/月（12个月）",
+        "VPS1000 4核/8GB/128GB €14.50/月",
+        {
+          "text": "RS500专用核 2核/4GB €12.93/月",
+          "url": "https://www.netcup.com/en/server/root-server"
+        }
+      ],
+      "notes": "新加坡可选（另收费）；须提前约1个月取消防自动续约；无支付宝",
+      "url": "https://www.netcup.com/en/server/root-server?utm_source=meta&utm_medium=paid_social&utm_campaign=ao_generic_2026_rm&utm_content={{placement}}",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.netcup.com/en/server/vps"
+    },
+    {
+      "name": "Scaleway",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "欧洲极小实例按小时，IPv4另收费",
+      "plans": [
+        "STARDUST1-S 1核/1GB 约€0.44/月",
+        "DEV1-S 2核/2GB 约€6.55/月",
+        "DEV1-M 3核/4GB 约€14.74/月"
+      ],
+      "notes": "硬盘+IPv4另计（IPv4约€3.65/月）；仅欧洲；IPv6-only玩法",
+      "url": "https://www.scaleway.com/en/pricing/virtual-instances/?zone=pl-waw-3",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Webdock",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "丹麦单机房，含每日备份",
+      "plans": [
+        "Essential 1线程/2GB/15GB/1TB €2.15/月",
+        "Advanced €4.30/月",
+        "Pro 6线程/10GB/40GB/7TB €19.60/月"
+      ],
+      "notes": "仅丹麦；续费不跳价；付款不可退",
+      "url": "https://webdock.io/pricing",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "GreenCloud 绿云",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "香港/东京/新加坡机房 + 存储",
+      "plans": [
+        {
+          "text": "Budget 1核/1GB/15GB/1.5TB $6/月",
+          "url": "https://green.cloud/budget-kvm-vps.php"
+        },
+        {
+          "text": "Premium Sale 东京/香港/新加坡 2GB/25GB $25/年",
+          "url": "https://green.cloud/kvm-vps.php"
+        },
+        {
+          "text": "CN Premium优化 2GB/20GB/500GB $25/月",
+          "url": "https://green.cloud/kvm-vps.php"
+        },
+        {
+          "text": "Storage 500GB $25/年，1TB $45/年",
+          "url": "https://green.cloud/storage-kvm-vps.php"
+        }
+      ],
+      "notes": "Sale普通线非三网优化、常缺货、促销不退款；未核到支付宝；CPU限30%",
+      "url": "https://green.cloud/terms-of-service.php",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://green.cloud/kvm-vps.php"
+    },
+    {
+      "name": "HostHatch",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "亚太机房大内存便宜，硬盘小",
+      "plans": [
+        "2GB：1核/2GB/10GB $4/月",
+        "4GB：2核/4GB/20GB $6/月",
+        "8GB：2核/8GB/35GB $9/月",
+        "16GB：4核/16GB/75GB $15/月"
+      ],
+      "notes": "香港/新加坡/东京/首尔普通BGP非优化；APAC流量减半；促销不可退",
+      "url": "https://hosthatch.com/features",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://hosthatch.com/vps"
+    },
+    {
+      "name": "AlphaVPS",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "欧洲便宜大内存，中国订单不退款",
+      "plans": [
+        "C2G 2核/2GB/30GB/3TB €2.99/月",
+        "C4G 2核/4GB/40GB/5TB €3.99/月",
+        "存储256GB €20/年"
+      ],
+      "notes": "续费锁价；条款明确中国订单不适用退款，先小额月付测",
+      "url": "https://alphavps.com/high-performance-vps",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "ServaRica",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "加拿大大硬盘/混合存储，支付宝",
+      "plans": [
+        "2核/2GB/60GB $36/年起（促销同价续费）",
+        "1TB HDD混合 $49/年",
+        "4GB/40GB $55/年"
+      ],
+      "notes": "仅蒙特利尔，大陆延迟高；首单7天退款",
+      "url": "https://servarica.com/all-offers/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Vultr",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "按小时临时开删，东京/新加坡，支付宝银联",
+      "plans": [
+        "512MB $2.50/月（仅IPv6）/$3.50含IPv4",
+        "1GB/25GB/1TB $5/月",
+        "High Performance 1GB $6/月",
+        "2GB $10/月"
+      ],
+      "notes": "普通线不承诺中国优化；关机计费删机停；不退款",
+      "url": "https://docs.vultr.com/support/platform/billing/what-payment-methods-do-you-accept",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.vultr.com/pricing/"
+    },
+    {
+      "name": "DigitalOcean",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "开发体验好，同价配置偏弱",
+      "plans": [
+        "512MB/10GB $4/月",
+        "1GB/25GB/1TB $6/月",
+        "2GB/50GB $12/月",
+        "4GB/80GB $24/月"
+      ],
+      "notes": "新加坡有、香港/日本无；无支付宝；不退款",
+      "url": "https://docs.digitalocean.com/products/droplets/details/pricing/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.digitalocean.com/pricing/droplets"
+    },
+    {
+      "name": "Akamai Linode",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "老牌稳定云，亚太机房多",
+      "plans": [
+        "Nanode 1GB/25GB/1TB $5/月",
+        "2GB/50GB/2TB $12/月",
+        "4GB/80GB/4TB $24/月"
+      ],
+      "notes": "东京/新加坡等；新客$100信用金记录；无支付宝",
+      "url": "https://vpsdealhub.com/en/linode-akamai-cloud-vps-deals/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.linode.com/pricing/"
+    },
+    {
+      "name": "Hostinger",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "新手建站友好，续费跳价",
+      "plans": [
+        "KVM1 1核/4GB/50GB/4TB $6.49/月（24个月预付）",
+        "KVM2 2核/8GB $8.99/月",
+        "KVM4 4核/16GB $12.99/月"
+      ],
+      "notes": "续费涨至$11.99/月起；30天退款；VPS无新加坡",
+      "url": "https://www.hostinger.com/support/1583236-what-payment-methods-are-available-at-hostinger/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.hostinger.com/vps-hosting"
+    },
+    {
+      "name": "Namecheap VPS",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "仅凤凰城，续费涨价",
+      "plans": [
+        "Spark 1核/1GB/20GB 首年$46.56/年",
+        "Pulsar 2核/2GB 首年$82.56/年",
+        "Quasar 4核/6GB 首年$154.56/年"
+      ],
+      "notes": "续费$58.56/年起；30天退款（首购）；适合已有域名顺带开",
+      "url": "https://www.namecheap.com/support/knowledgebase/article.aspx/134/22/what-is-your-moneyback-policy/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.namecheap.com/hosting/vps/"
+    },
+    {
+      "name": "Aeza",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "已列入美/英制裁名单，不推荐",
+      "plans": [
+        "记录价 €1.99/月起（当前价未核到）"
+      ],
+      "notes": "2025年被OFAC SDN列名，付款/账号/合规风险高，列出仅为完整性",
+      "url": "https://aeza.net/legal/en/terms.pdf",
+      "status": "warn",
+      "statusLabel": "避开",
+      "productUrl": "https://aeza.net/virtual-servers"
+    },
+    {
+      "name": "VMISS",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港BGP C$5/月性价比核心，常缺货",
+      "plans": [
+        {
+          "text": "HK BGP Basic 1核/1GB/10GB/300GB/100Mbps C$5/月",
+          "url": "https://app.vmiss.com/store/cn-hong-kong-bgp"
+        },
+        {
+          "text": "HK BGP Pro 2GB/1TB C$16/月",
+          "url": "https://app.vmiss.com/store/cn-hong-kong-bgp"
+        },
+        {
+          "text": "HK STD 1GB C$12/月（4837档非精品）",
+          "url": "https://app.vmiss.com/store/cn-hk-std"
+        },
+        {
+          "text": "HK INTL 1GB C$30/年（国际线勿混）",
+          "url": "https://app.vmiss.com/store/cn-hong-kong-intl"
+        }
+      ],
+      "notes": "加元计价；退款3天内且流量≤10GB；蹲补货",
+      "url": "https://app.vmiss.com/store/cn-hong-kong-bgp",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "ZoroCloud",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港三网直连¥29.9，真CN2 ¥49起",
+      "plans": [
+        {
+          "text": "HK-TRI 1核/1GB/20GB/500GB/50Mbps ¥29.9/月",
+          "url": "https://my.zorocloud.com/cart.php?a=add&pid=446"
+        },
+        {
+          "text": "HK-CN2GIA 1GB/200GB 5M上10M下 ¥49/月",
+          "url": "https://my.zorocloud.com/cart.php?a=add&pid=42"
+        },
+        {
+          "text": "HK-CN2GIA Pro 2核/2GB/500GB ¥89/月",
+          "url": "https://my.zorocloud.com/cart.php?a=add&pid=42"
+        }
+      ],
+      "notes": "人民币支付宝；CN2带宽小；24小时内有条件退款",
+      "url": "https://my.zorocloud.com/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "DMIT",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "美西CN2 GIA月付，线路分档清晰",
+      "plans": [
+        {
+          "text": "LAX Premium 1核/2GB/20GB/1TB $11.90/月",
+          "url": "https://www.dmit.io/pages/location/los-angeles"
+        },
+        {
+          "text": "LAX Premium Pocket 2核/2GB/1.5TB $17.90/月",
+          "url": "https://www.dmit.io/pages/location/los-angeles"
+        },
+        {
+          "text": "TYO Premium 1核/1GB/500GB $29.90/月",
+          "url": "https://www.dmit.io/pages/location/tokyo"
+        },
+        {
+          "text": "HKG Premium 4核/4GB/1.5TB $149.90/月",
+          "url": "https://www.dmit.io/pages/location/hong-kong"
+        }
+      ],
+      "notes": "Premium才是CN2，Tier1普通线勿误买；3天内流量≤30GB全额退",
+      "url": "https://www.dmit.io/pages/pricing",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "HostDare",
+      "category": "asia",
+      "caps": [
+        "a"
+      ],
+      "tagline": "洛杉矶CN2 GIA年付低价，端口小",
+      "plans": [
+        {
+          "text": "CSSD1 1核/1GB/25GB/500GB/50Mbps $60.99/年",
+          "url": "https://www.hostdare.com/cn2giavps.html"
+        },
+        {
+          "text": "CSSD2 2核/2GB/50GB/1TB/60Mbps $115.99/年",
+          "url": "https://www.hostdare.com/cn2giavps.html"
+        },
+        {
+          "text": "CKVM1 756MB/35GB $55.99/年",
+          "url": "https://www.hostdare.com/chinaoptimizedvps.html"
+        }
+      ],
+      "notes": "疑回程优化单程，买前核实；3天有条件退款",
+      "url": "https://www.hostdare.com/cn2giavps.html",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "LisaHost 丽萨",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "人民币CN2 ¥35/月，住宅IP另价",
+      "plans": [
+        {
+          "text": "美国CN2基础 1核/1GB/20GB/60Mbps ¥35/月",
+          "url": "https://lisahost.com/cart.php?gid=10"
+        },
+        {
+          "text": "美国CN2进阶 2核/2GB/4TB ¥75/月",
+          "url": "https://lisahost.com/cart.php?gid=10"
+        },
+        {
+          "text": "香港CMI年付 1GB/600GB ¥566/年",
+          "url": "https://lisahost.com/cart.php?gid=11"
+        },
+        {
+          "text": "日本原生年付 ¥499/年",
+          "url": "https://lisahost.com/cart.php?gid=13"
+        }
+      ],
+      "notes": "流量口径有冲突以购物车为准；48小时全额退款（有条件）；住宅IP款贵一倍",
+      "url": "https://lisahost.com/index.php/announcements/2/Terms-Of-Service.html",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://lisahost.com/cart.php"
+    },
+    {
+      "name": "AkileCloud",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "人民币香港/日本优化，年付=月付×10",
+      "plans": [
+        {
+          "text": "JPPro日本三网 1核/1GB/500GB ¥37.35/月",
+          "url": "https://akile.ai/zh-cn/shop/server?areaId=5"
+        },
+        {
+          "text": "HKPlus香港CMI+CUG ¥53.74/月",
+          "url": "https://akile.ai/zh-cn/shop/server?areaId=3"
+        },
+        {
+          "text": "HKPro香港CN2 GIA 100Mbps ¥114.99/月",
+          "url": "https://akile.ai/zh-cn/shop/server?areaId=3"
+        },
+        {
+          "text": "LAX4837 ¥24.99/月",
+          "url": "https://akile.ai/zh-cn/shop/server?areaId=2"
+        }
+      ],
+      "notes": "基本不退预算；先月付测",
+      "url": "https://akile.ai/zh-cn/vps/china-optimized",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "GigsGigsCloud",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港三网精品但带宽流量极保守",
+      "plans": [
+        "HK CN Premium 1核/1GB/100GB/10Mbps $22/月",
+        "HK Standard 1GB/300GB/30Mbps $10/月（非精品）",
+        "TYO CN Premium 1GB/200GB/50Mbps $12/月"
+      ],
+      "notes": "适合极低延迟小流量API；首付折扣≠续费价",
+      "url": "https://www.gigsgigscloud.com/cloud-server/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "BandwagonHost 搬瓦工",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "CN2 GIA-E正式业务向，本类最贵",
+      "plans": [
+        {
+          "text": "Basic 3核/2GB/40GB/2TB $99.99/年（普通线）",
+          "url": "https://bandwagonhost.com/vps-hosting.php"
+        },
+        {
+          "text": "CN2 GIA-E 40G 3核/2GB/2TB $299.99/年",
+          "url": "https://bandwagonhost.com/cn2gia-vps.php"
+        },
+        {
+          "text": "CN2 GIA-E 80G 4核/4GB/3TB $549.99/年",
+          "url": "https://bandwagonhost.com/cn2gia-vps.php"
+        },
+        {
+          "text": "Ultra香港/东京 2核/2GB/500GB $89.99/月",
+          "url": "https://bandwagonhost.com/order/ultra/Tokyo"
+        }
+      ],
+      "notes": "低价旧款已售罄；30天有条件退款；可迁移机房换IP",
+      "url": "https://bandwagonhost.com/index.php/vps-hosting.php",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "ByteVirt",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港Lite $12/年，优化档分层",
+      "plans": [
+        "HK Lite 512MB/5GB/1.5TB $12/年（普通线）",
+        "Tokyo Premium优化 $30/年起",
+        "LA CN2 GIA 1GB/1TB $12/月"
+      ],
+      "notes": "Lite与优化档线路别混；支付宝银联；超流量限速1Mbps",
+      "url": "https://bytevirt.com/vps-hosting",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://bytevirt.com/plans"
+    },
+    {
+      "name": "ISIF Cloud",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港大带宽低价，欧元结算",
+      "plans": [
+        {
+          "text": "HK基础 1核/1GB/20GB/2TB/2.5Gbps €3.50/月",
+          "url": "https://cloud.isif.net/vm/hong-kong"
+        },
+        {
+          "text": "HK基础 2核/2GB/3TB €5.50/月",
+          "url": "https://cloud.isif.net/vm/hong-kong"
+        },
+        {
+          "text": "HK COP优化 768MB/1TB €12/月",
+          "url": "https://cloud.isif.net/vm/hong-kong"
+        },
+        {
+          "text": "LA COP €5/月",
+          "url": "https://cloud.isif.net/vm/los-angeles"
+        }
+      ],
+      "notes": "基础非精品；价格多变结算页复核；24小时有条件退款",
+      "url": "https://cloud.isif.net/vm/hong-kong",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "JustHost",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "极便宜不限流量，非优化线",
+      "plans": [
+        "入门 512MB/5GB 不限流量 $1.99/月起",
+        "1GB/10GB/100Mbps $6.36/月"
+      ],
+      "notes": "香港回大陆可能绕路；适合测试/下载/海外访客",
+      "url": "https://justhost.asia/en/services/vps/tariffs/arcturus",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "PacificRack",
+      "category": "asia",
+      "caps": [],
+      "tagline": "官网无入口，视为停运勿付款",
+      "plans": [
+        "旧$1–3/月宣传无官网支撑"
+      ],
+      "notes": "谨防仿冒站",
+      "url": "https://www.16idc.com/en-us/provider-detail/pacificrack.html",
+      "status": "dead",
+      "statusLabel": "已停运"
+    },
+    {
+      "name": "Oracle Cloud",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "免费配置最强，注册门槛最高",
+      "plans": [
+        "Always Free ARM 2核/12GB（2026年配额减半，旧4核24G过时）",
+        "2台AMD Micro 1GB",
+        "200GB存储 + 10TB/月出站",
+        "新用户$300额度/30天"
+      ],
+      "notes": "须绑国际信用卡、每人一号；Home Region不可改；闲置可能回收；热门区抢容量",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.oracle.com/cloud/free/"
+    },
+    {
+      "name": "AWS Lightsail",
+      "category": "cloud",
+      "caps": [
+        "h"
+      ],
+      "tagline": "固定月价续费同价，有香港区",
+      "plans": [
+        "0.5GB/20GB/1TB $5/月",
+        "1GB/40GB/2TB $7/月",
+        "2GB/60GB/3TB $12/月",
+        "IPv6-only版 $3.50/月起"
+      ],
+      "notes": "新账户$100+最高$100额度；香港区需手动启用；需国际卡",
+      "url": "https://aws.amazon.com/lightsail/pricing/?utm_source=accsly&utm_medium=referral&utm_campaign=vps",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Google Cloud",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "永久免费e2-micro，仅美国区",
+      "plans": [
+        "e2-micro 1GB+30GB盘+1GB流量/月 免费",
+        "新客户$300/90天",
+        "付费e2-small 2GB约$12.23/月（仅计算）"
+      ],
+      "notes": "IPv4另收约$3.65/月，真$0须规划；亚洲区更贵",
+      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://cloud.google.com/free"
+    },
+    {
+      "name": "Azure",
+      "category": "cloud",
+      "caps": [
+        "f",
+        "h"
+      ],
+      "tagline": "免费12个月小机+$200额度",
+      "plans": [
+        "B1s/B2pts/B2ats 各750小时/月×12个月",
+        "新客户$200/30天",
+        "B2pts 2核/1GB $6.132/月"
+      ],
+      "notes": "须30天内升级按量；大陆注册资格未核到；香港东亚区有",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/?cdn=disable",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "阿里云轻量",
+      "category": "cloud",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "新客38元秒杀，99元ECS续费同价",
+      "plans": [
+        "轻量2核2G 首年38–68元，续费约459元/年",
+        "ECS经济型2核2G/3M 99元/年续费同价至2029",
+        "香港2核2G 288元/年"
+      ],
+      "notes": "须实名，内地建站备案；活动价不延续续费；香港带宽口径下单核对",
+      "url": "https://www.aliyun.com/product/swas",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "腾讯云轻量",
+      "category": "cloud",
+      "caps": [
+        "h"
+      ],
+      "tagline": "新客4核4G 38元秒杀",
+      "plans": [
+        "4核4G3M 首年38–109元，日常约780元/年",
+        "2核2G3M 首年68元",
+        "2核4G5M 188元/年可同价续1次",
+        "香港入门2核2G/20M/512GB 38元/月"
+      ],
+      "notes": "流量包制超额0.8元/GB；香港跨境质量官方不保障；微信支付",
+      "url": "https://cloud.tencent.com/product/lighthouse?Is=sdk-topnav",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "华为云 Flexus L",
+      "category": "cloud",
+      "caps": [
+        "a"
+      ],
+      "tagline": "新客2核2G首年36元",
+      "plans": [
+        "2核2G2M 首年36元（V0新客秒杀）",
+        "2核2G3M 首年98元",
+        "2核4G3M 623元/年"
+      ],
+      "notes": "中国站L实例仅内地无香港；免备案换X/ECS或国际站",
+      "url": "https://www.huaweicloud.com/product/flexus.html",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "百度智能云",
+      "category": "cloud",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "轻量2核4G首购156元/年",
+      "plans": [
+        "轻量2核4G6M不限流量 156元/年",
+        "轻量2核8G8M 576元/年",
+        "BCC经济型2核2G新客59元/年起"
+      ],
+      "notes": "续费不维持首购价；价格为活动页记录",
+      "url": "https://cloud.baidu.com/product/BCC/tui.html",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "火山引擎",
+      "category": "cloud",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "ECS整包低价，香港299元/年",
+      "plans": [
+        "内地2核2G3M 89元/年",
+        "2核4G5M 199元/年",
+        "香港2核2G3M 首购299元/年",
+        "新客秒杀4核4G 99元/首年"
+      ],
+      "notes": "无独立轻量线；续费约7折金额未核到",
+      "url": "https://www.volcengine.com/product/ecs",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "UCloud 优刻得",
+      "category": "cloud",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港轻量首年83元最突出",
+      "plans": [
+        "国内轻量2核2G4M 65元/年",
+        "港台境外轻量2核2G30M/600GB 83元/年",
+        "奔流型2核1G200M峰值 30元/月续费同价"
+      ],
+      "notes": "首年价续费恢复原价（奔流型除外）；香港免备案",
+      "url": "https://www.ucloud.cn/yun/articles/2602",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.ucloud.cn/site/active/kuaijiesale.html"
+    },
+    {
+      "name": "京东云轻量",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "新人2核2G首年68元",
+      "plans": [
+        "入门2核2G3M/200GB 首年68元（月付43.56元）",
+        "基础2核4G5M 首年158元",
+        "进阶2核8G 月付92.96元"
+      ],
+      "notes": "未核到便宜香港；不支持信用卡充值",
+      "url": "https://www.jdcloud.com/cn/products/light-virtual-machines",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "天翼云",
+      "category": "cloud",
+      "caps": [
+        "a"
+      ],
+      "tagline": "试用额度1000元，秒杀53元/年",
+      "plans": [
+        "X实例2核2G新客53.30元/年",
+        "2核4G新客69.12元/3个月起",
+        "个人试用额度1000元"
+      ],
+      "notes": "配置细节多未核实；活动至12-31",
+      "url": "https://www.ctyun.cn/qzdh/144093_14",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "移动云",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "36元2核4G但IPv6-only库存未核实",
+      "plans": [
+        "T3 2核4G 36元/年（活动口径）"
+      ],
+      "notes": "第三方称无IPv4、仅两地库存；官网抓取失败，谨慎",
+      "url": "https://ecloud.10086.cn/mobilecloud/act/2026-double11",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://ecloud.10086.cn/portal"
+    },
+    {
+      "name": "WebHorizon",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "新加坡/日本小鸡，48小时退款",
+      "plans": [
+        "Ryzen 1核/1GB/15GB/1TB $3/月，年付$30.60",
+        "EPYC 1核/3GB/45GB/1TB $6/月",
+        "EPYC 2核/6GB/90GB/2TB $12/月"
+      ],
+      "notes": "新加坡/印度/日本/荷兰；支付宝第三方记录",
+      "url": "https://webhorizon.net/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://webhorizon.net/vps/"
+    },
+    {
+      "name": "CrownCloud",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "洛杉矶/法兰克福，支付宝官网确认",
+      "plans": [
+        "1核/1GB/25GB/1TB $5/月",
+        "2核/2GB/50GB/1TB $10/月",
+        "4核/4GB/100GB/2TB $20/月"
+      ],
+      "notes": "双向计流量；无 blanket 退款保证",
+      "url": "https://crowncloud.net/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://crowncloud.net/vps/ssd-plans"
+    },
+    {
+      "name": "Melbicom",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "21地，支付宝+银联，亚洲€5.70起",
+      "plans": [
+        "欧美1核/2GB/20GB/5TB €3.90/月",
+        "欧美2核/4GB/40GB €7.80/月",
+        "新加坡/东京1核/2GB €5.70/月",
+        "新加坡/东京2核/4GB €11.40/月"
+      ],
+      "notes": "超流量降100Mbps；首单人工审核；无退款保证期",
+      "url": "https://www.melbicom.net/legal/agreement/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.melbicom.net/virtualserver/"
+    },
+    {
+      "name": "OneProvider",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "独服聚合+OneCloud，支付宝",
+      "plans": [
+        "OneCloud 1核/1GB/10GB/200GB $4/月",
+        "存储1核/2GB/250GB $10/月",
+        "独服Atom/4GB不限流量促销 $8.83/月"
+      ],
+      "notes": "140+城市转售；折扣≥25%订单不可退",
+      "url": "https://oneprovider.com/support/frequently-asked-questions",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://oneprovider.com/en/onecloud/ssd-virtual-servers"
+    },
+    {
+      "name": "Kimsufi / OVH Eco",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "整台物理机32GB内存$11起",
+      "plans": [
+        "KS-B 4核/32GB/120GB/500Mbps不限流量 $11.10/月",
+        "KS-1 4核/32GB/2×480GB €16.99/月"
+      ],
+      "notes": "安装费=一个月租金；便宜型号常无货；无支付宝；可能KYC",
+      "url": "https://eco.ovhcloud.com/asia/kimsufi/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "UpCloud",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "芬兰按小时云，新加坡亚洲点",
+      "plans": [
+        "1核/1GB/10GB $3.5/月（限2台）",
+        "1核/2GB/30GB $9.5/月",
+        "2核/4GB/60GB $21/月"
+      ],
+      "notes": "出站$0/GB官网口径；关机计费；30天首笔全额退",
+      "url": "https://upcloud.com/global/pricing/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Gcore",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "共享型极低价，核IPv4是否含",
+      "plans": [
+        "东京1核/1GB €0.71/月（第三方读官网）",
+        "2核/4GB €3.04/月",
+        "Standard €8.93/月起"
+      ],
+      "notes": "支付宝仅一次性充值；预付严格只小额充",
+      "url": "https://gcore.com/pricing/cloud",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Kamatera",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "香港$4/月，核亚洲流量",
+      "plans": [
+        "Basic 1核/1GB/20GB/5TB $4/月",
+        "Standard 2核/2GB $25/月"
+      ],
+      "notes": "香港/东京/新加坡；亚洲流量可能仅1TB；30天试用绑卡",
+      "url": "https://www.kamatera.com/products/cloud-servers/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Hostwinds",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "Unmanaged同价续费，别买Managed线",
+      "plans": [
+        "1核/1GB/30GB/1TB $4.99/月",
+        "1核/2GB/50GB/2TB $9.99/月",
+        "2核/4GB/75GB $18.99/月"
+      ],
+      "notes": "西雅图/达拉斯/阿姆斯特丹；72小时按比例退",
+      "url": "https://www.hostwinds.com/vps/unmanaged-linux",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "HostSailor",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "荷兰/洛杉矶，支付宝，14天退款",
+      "plans": [
+        "Mini 1核/1GB/30GB/1TB $4.99/月",
+        "2核/2GB/50GB/2TB $8.99/月",
+        "4核/4GB/80GB/4TB $15.99/月"
+      ],
+      "notes": "促销订单排除退款",
+      "url": "https://hostsailor.com/kvm-vps",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "VDSina",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "俄罗斯按天计费，卢布结算",
+      "plans": [
+        "1核/1GB/10GB/1TB 约$2.10/月",
+        "2GB/40GB/32TB 约$15/月",
+        "4核/8GB/150GB/32TB 约$29.30/月"
+      ],
+      "notes": "莫斯科/阿姆斯特丹；无支付宝，境外卡可用性未核到",
+      "url": "https://accsly.io/en/vps/hosting/vdsina-ru",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.vdsina.com/"
+    },
+    {
+      "name": "AdminVPS",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "俄罗斯含管理，卢布计价",
+      "plans": [
+        "Lite 1核/1GB/15GB/1TB 349₽/月",
+        "Promo 1核/2GB/30GB/3TB 499₽/月",
+        "欧洲Promo 1核/2GB/5TB 499₽/月"
+      ],
+      "notes": "俄系支付为主，无支付宝核到",
+      "url": "https://vpsproviders.net/provider/adminvps/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://adminvps.ru/"
+    },
+    {
+      "name": "Clouvider（原Inception）",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "欧美11地，支付宝不可退",
+      "plans": [
+        "VPS.2 1核/2GB/50GB/5TB £3.50/月",
+        "VPS.4 2核/4GB/80GB £5/月",
+        "VPS.8 4核/8GB/160GB/10TB £10/月"
+      ],
+      "notes": "无亚太；基本无退款",
+      "url": "https://console.clouvider.co.uk/cart/vps",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Synteq（原Crunchbits）",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "自定义配置器计价",
+      "plans": [
+        "1核/2GB/20GB/5TB $4.20/月",
+        "2核/4GB/40GB $7.40/月"
+      ],
+      "notes": "美国多地+索非亚；新客户3天退款",
+      "url": "https://synteq.com/vps",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "THE.Hosting（原PQ）",
+      "category": "cheap",
+      "caps": [
+        "h"
+      ],
+      "tagline": "42国含香港，旧PQ价勿采信",
+      "plans": [
+        "Aluminium 1核/1GB/25GB/10TB $6.40/月",
+        "Titanium 2核/4GB/60GB/15TB $15.90/月"
+      ],
+      "notes": "严格退款+KYC记录；支付宝现行未核到",
+      "url": "https://vpsledger.org/providers/thehosting/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://the.hosting/en/"
+    },
+    {
+      "name": "DediRock",
+      "category": "cheap",
+      "caps": [
+        "a"
+      ],
+      "tagline": "年付促销常售罄，有数据丢失记录",
+      "plans": [
+        "1核/1GB/20GB/750GB $5.99/月",
+        "2核/2GB/40GB/1TB $8.99/月"
+      ],
+      "notes": "务必异地备份；原则不可退",
+      "url": "https://dedirock.com/refund-policy/",
+      "status": "warn",
+      "statusLabel": "谨慎",
+      "productUrl": "https://dedirock.com/kvm-vps-los-angeles/"
+    },
+    {
+      "name": "LittleCreek",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "配置好但三档长期缺货",
+      "plans": [
+        "2核/4GB/80GB/4TB $7.95/月",
+        "4核/8GB/160GB/8TB $14.95/月"
+      ],
+      "notes": "等补货；30天退款",
+      "url": "https://www.littlecreekhosting.com/clients/index.php?rp=/store/virtfusion-kvm-vps-specials",
+      "status": "warn",
+      "statusLabel": "缺货"
+    },
+    {
+      "name": "Terrahost",
+      "category": "cheap",
+      "caps": [],
+      "tagline": "公司已注销，业务被接管，勿付款",
+      "plans": [
+        "旧价不可采信"
+      ],
+      "notes": "聚合站旧价别信",
+      "url": "https://linuxdork.com/hosting/vps/terrahost/",
+      "status": "dead",
+      "statusLabel": "已停运",
+      "productUrl": "https://terrahost.com/"
+    },
+    {
+      "name": "SpartanHost 斯巴达",
+      "category": "asia",
+      "caps": [
+        "a"
+      ],
+      "tagline": "西雅图9929+CMIN2，常缺货",
+      "plans": [
+        "西雅图9929+CMIN2 4核/4GB/100GB/2TB $24/月",
+        "达拉斯普通线 2核/1.5GB/2.5TB $7.50/月"
+      ],
+      "notes": "无香港、无CN2 GIA，电信不对口；自带DDoS防御",
+      "url": "https://spartanhost.org",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://spartanhost.org/vps"
+    },
+    {
+      "name": "雨云 RainYun",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港三网直连¥38/月不限流量",
+      "plans": [
+        "香港三区2核/2GB/40GB不限流量 ¥38/月",
+        "2核/4GB ¥53/月",
+        "三网极速1核/1GB/10Mbps ¥25/月"
+      ],
+      "notes": "CN2+CMI+CUG；支付宝微信",
+      "url": "https://www.rainyun.com/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.rainyun.com/vps"
+    },
+    {
+      "name": "萤光云 YgCloud",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港CN2，续费同价，偏企业价",
+      "plans": [
+        "入门1核/2GB/50GB/2TB 年付折算¥41/月",
+        "通用2核/4GB/4TB ¥82/月"
+      ],
+      "notes": "官方实测电信37ms；带宽未核到",
+      "url": "https://www.ygcloud.com/vps/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "野草云",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港轻量¥88/年续费同价说法",
+      "plans": [
+        {
+          "text": "香港轻量1核/1GB/10GB/380GB ¥88/年",
+          "url": "https://www.yecaoyun.com/Virtual/ssd_vps.html"
+        },
+        {
+          "text": "优质BGP 2核/1GB/600GB ¥25/月",
+          "url": "https://www.yecaoyun.com/Virtual/ssd_vps.html"
+        },
+        {
+          "text": "2核/2GB/800GB ¥38/月",
+          "url": "https://www.yecaoyun.com/Virtual/ssd_vps.html"
+        }
+      ],
+      "notes": "非纯CN2 GIA；官网域名下单前核对",
+      "url": "https://www.gwvpsceping.com/21711.html",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.yecaoyun.com/Order/vps"
+    },
+    {
+      "name": "梦云互联",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港¥9.9/月小带宽",
+      "plans": [
+        "1核/1GB/30GB/3Mbps ¥9.9/月",
+        "2核/2GB/40GB/10Mbps ¥17/月",
+        "特惠年付2核/2GB不限流量 ¥88/年"
+      ],
+      "notes": "宣称CN2+CUVIP+CMI；小带宽短板",
+      "url": "https://idc.h0u.cn",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "云悠 YUNYOO",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港¥9.99/月，退款政策清楚",
+      "plans": [
+        "HK7 Global 1核/512MB/2TB ¥9.99/月（普通线）",
+        "HK4 Mini 512MB/400GB ¥15.99/月（CMI+4837+CN2）",
+        "HK5 2核/1GB/400GB ¥19.99/月"
+      ],
+      "notes": "3天全额退（有条件）；洛杉矶CMIN2+9929 ¥17.99起",
+      "url": "https://yunyoo.cc",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "速维云",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港/美国精品¥14/月，需实名",
+      "plans": [
+        "香港CMI轻量2核/2GB/500GB ¥14/月",
+        "香港CN2轻量2核/2GB/5Mbps ¥14/月",
+        "美国精品2核/2GB不限流量 ¥14/月"
+      ],
+      "notes": "官网抓取失败须复核；退款口径冲突",
+      "url": "https://www.svyun.com/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "狗云 DogYun",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港主力，KC三网直连宣称",
+      "plans": [
+        "香港CLD 1核/1GB/300GB/50Mbps ¥25/月",
+        "KC精品2核/2GB/500GB ¥60/月",
+        "特惠0.75GB/500GB ¥150/年"
+      ],
+      "notes": "流量用完限速1Mbps",
+      "url": "https://www.dogyun.com",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "DediOne",
+      "category": "asia",
+      "caps": [
+        "a"
+      ],
+      "tagline": "洛杉矶年付$25.99起不限流量",
+      "plans": [
+        "中国直连2核/2GB不限流量@200Mbps $25.99/年",
+        "CMIN2+CUII 1核/2GB@10Mbps $39.99/年",
+        "CN2 GIA限量1GB@5Mbps $35.88/年"
+      ],
+      "notes": "直连款非CN2 GIA；退款口径冲突先工单确认",
+      "url": "https://dedione.com/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "SaltyFish 咸鱼云",
+      "category": "asia",
+      "caps": [
+        "a"
+      ],
+      "tagline": "Premium=CN2 GIA，Elite=9929",
+      "plans": [
+        "圣何塞Premium 1核/1GB/1TB $6.80/月",
+        "法兰克福Premium $7.80/月",
+        "Standard 4837 $5.50/月起"
+      ],
+      "notes": "香港疑下架；24小时退款保证有条件",
+      "url": "https://portal.saltyfish.io/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://portal.saltyfish.io/store"
+    },
+    {
+      "name": "Psychz",
+      "category": "asia",
+      "caps": [
+        "a"
+      ],
+      "tagline": "美国四城$4/月起不限流量Fair Use",
+      "plans": [
+        "2核/4GB/50GB $4/月",
+        "2核/8GB/50GB $6/月",
+        "2核/16GB/50GB $12/月"
+      ],
+      "notes": "普通国际线无香港无优化宣称；按不退预期",
+      "url": "https://www.psychz.net/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.psychz.net/virtual.html"
+    },
+    {
+      "name": "Nube.sh",
+      "category": "asia",
+      "caps": [
+        "a",
+        "h"
+      ],
+      "tagline": "香港弹性计费，中国优化流量贵",
+      "plans": [
+        "香港1核1GB计算约$0.0016/小时",
+        "计算$1.09/月起（存储/IP/流量另计）",
+        "中国优化流量约$0.0488/GB"
+      ],
+      "notes": "充值最低$10；跑大流量贵",
+      "url": "http://nube.sh/en-us",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "林枫云",
+      "category": "asia",
+      "caps": [
+        "h"
+      ],
+      "tagline": "国内游戏云，条款禁代理用途",
+      "plans": [
+        "呼市2核4GB ¥38/月起",
+        "深圳2核2GB ¥58/月起",
+        "宁波游戏云4核8GB ¥88/月"
+      ],
+      "notes": "需实名；香港仅高价物理机",
+      "url": "https://www.dkdun.cn/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "HostHK",
+      "category": "asia",
+      "caps": [
+        "h"
+      ],
+      "tagline": "老牌香港但不便宜",
+      "plans": [
+        "Cloud-1 1核/1GB/40GB/500GB €33/月",
+        "Cloud-2 1.5GB/750GB €42/月"
+      ],
+      "notes": "无支付宝；Direct China Route未宣称CN2",
+      "url": "https://www.hosthongkong.net/?page=cloud&currency=5",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Cloudie",
+      "category": "asia",
+      "caps": [
+        "h"
+      ],
+      "tagline": "香港HDD大内存，不便宜",
+      "plans": [
+        "2核/4GB/40GB/3TB $19/月",
+        "4核/8GB/60GB/5TB $29/月"
+      ],
+      "notes": "线路按普通线，CN2未核清",
+      "url": "https://cloudie.hk",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "FlowVPS",
+      "category": "asia",
+      "caps": [],
+      "tagline": "澳洲墨尔本/悉尼，年付付10用12",
+      "plans": [
+        "2核/4GB/30GB/5TB A$11/月",
+        "2核/8GB/60GB A$22/月"
+      ],
+      "notes": "无亚洲机房",
+      "url": "https://www.flowvps.com/pricing",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "樱花云 SAKURA",
+      "category": "asia",
+      "caps": [],
+      "tagline": "日本VPS日元计价，无香港",
+      "plans": [
+        "512MB/50GB不限流量 ¥643/月（日元）"
+      ],
+      "notes": "最低3个月；东京/大阪/石狩",
+      "url": "https://vpsspy.com/en/plans/plan_eb1fb70329fd5d578e86ef0052fd129b/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://vps.sakura.ad.jp/"
+    },
+    {
+      "name": "QuadraNet",
+      "category": "asia",
+      "caps": [],
+      "tagline": "2024被收购，独立VPS已停运",
+      "plans": [
+        "勿按旧价下单"
+      ],
+      "notes": "官网仅剩Logo",
+      "url": "https://www.quadranet.com/",
+      "status": "dead",
+      "statusLabel": "已停运"
+    },
+    {
+      "name": "青云 QingCloud",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "企业混合云，非低价个人线",
+      "plans": [
+        "2核/4GB/40GB/1TB约¥68/月（第三方）",
+        "香港新用户1核2G首年¥189（未官网核实）"
+      ],
+      "notes": "与同名IDC不是一家；官网价未核到",
+      "url": "https://vpsrate.com/products/qingcloud/qc-2c4g?lang=da",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.qingcloud.com/products/instances/"
+    },
+    {
+      "name": "金山云 KEC",
+      "category": "cloud",
+      "caps": [
+        "h"
+      ],
+      "tagline": "企业向，有香港，无轻量线",
+      "plans": [
+        "1核1G国内¥57/月、香港¥87/月（旧价表）",
+        "2核4G国内¥200/月、香港¥234/月"
+      ],
+      "notes": "竞价实例低至1-9折；现行结算价未核到",
+      "url": "https://endocs.ksyun.com/documents/2616",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.ksyun.com/nv/product/KEC"
+    },
+    {
+      "name": "联通云",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "活动机¥11.11/半年，续费天价",
+      "plans": [
+        "新客2核/4GB/3Mbps ¥11.11/6个月（活动）"
+      ],
+      "notes": "只当一次性玩具；常规价控制台计算器",
+      "url": "https://linux.do/t/topic/3334998",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.cucloud.cn/product/ecs.html"
+    },
+    {
+      "name": "浪潮/紫光/曙光云",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "政企项目制，个人无公开低价套餐",
+      "plans": [
+        "浪潮2核4G年付月均几十元起（第三方）"
+      ],
+      "notes": "不适合个人便宜VPS主推",
+      "url": "https://www.xp517.com/news/1077.html",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://cloud.inspur.com/"
+    },
+    {
+      "name": "网易云",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "公有云2025-04-07停运，勿付款",
+      "plans": [
+        "无可买云服务器"
+      ],
+      "notes": "谨防冒充站",
+      "url": "https://www.infoworld.com/article/3847206/when-cloud-providers-go-out-of-business.html",
+      "status": "dead",
+      "statusLabel": "已停运"
+    },
+    {
+      "name": "七牛云（无VPS）",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "对象存储+CDN，跑不了程序",
+      "plans": [
+        "免费：存储10GB+CDN大陆10GB/月",
+        "存储¥0.115/GB/月，CDN约¥0.24/GB"
+      ],
+      "notes": "适合存文件配服务器用",
+      "url": "https://blog.lunak.cn/posts/2026122701/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.qiniu.com/"
+    },
+    {
+      "name": "又拍云（无VPS）",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "CDN+云存储，无服务器线",
+      "plans": [
+        "注册礼包¥121",
+        "国内CDN ¥0.29/GB，100GB流量包约¥20"
+      ],
+      "notes": "亚太/欧美节点未备案域名可接入",
+      "url": "https://www.16idc.com/provider-detail/upyun.html",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.upyun.com/"
+    },
+    {
+      "name": "IBM Cloud",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "Lite免费托管服务，无免费虚拟机",
+      "plans": [
+        "40+产品Lite永久免费（对象存储25GB/月等）",
+        "新账户$200额度/30天"
+      ],
+      "notes": "须绑卡；闲置休眠删除",
+      "url": "https://cloud.ibm.com/docs/account?topic=account-accounts-types",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.ibm.com/products/cloud"
+    },
+    {
+      "name": "Fly.io",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "绑卡每月$5额度，容器非VPS",
+      "plans": [
+        "绑卡$5/月额度，最多3台Machine",
+        "256MB $2.19/月，1GB $6.70/月"
+      ],
+      "notes": "超$5整月按标准价计费注意账单坑",
+      "url": "https://docs.fly.io/about/free-plan",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://fly.io/pricing/"
+    },
+    {
+      "name": "Koyeb",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "免费Web Service+Postgres，会休眠",
+      "plans": [
+        "免费0.1vCPU/512MB（法兰克福/华盛顿）",
+        "Eco实例$1.61/月起"
+      ],
+      "notes": "闲置约30分钟休眠；出站100GB免费",
+      "url": "https://www.koyeb.com/docs/faqs/pricing",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://www.koyeb.com/pricing"
+    },
+    {
+      "name": "Render",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "免费750小时/月，15分钟休眠",
+      "plans": [
+        "Free Web Service 750小时/月",
+        "免费Postgres 1GB（30天过期）"
+      ],
+      "notes": "不绑卡可开；文件系统临时",
+      "url": "https://render.com/docs/free",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://render.com/pricing"
+    },
+    {
+      "name": "Railway",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "免费$5/月额度，Hobby常开",
+      "plans": [
+        "Free $5/月额度（0.5GB/1vCPU）",
+        "Hobby $5/月含$5用量常开"
+      ],
+      "notes": "免费闲置休眠",
+      "url": "https://docs.railway.com/pricing/plans",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://railway.com/pricing"
+    },
+    {
+      "name": "Northflank",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "免费$20/月额度常开不休眠",
+      "plans": [
+        "Sandbox $20/月资源，2服务+2任务+1数据库",
+        "按量0.5vCPU/1GB约$12/月"
+      ],
+      "notes": "须绑支付方式防滥用",
+      "url": "https://northflank.com/pricing?gpu=gpu-h100-80",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Vast.ai GPU",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "GPU市场4090约$0.5/小时最便宜",
+      "plans": [
+        "RTX4090单卡约$0.44–0.54/小时",
+        "2卡约$0.91–1.07/小时"
+      ],
+      "notes": "第三方主机可靠性逐机看；预充值",
+      "url": "https://vast.ai/pricing/gpu/RTX-4090?hsa_acc=1025160135587462&hsa_ad=120243776020060640&hsa_cam=120243774419510640&hsa_grp=120243774429810640&hsa_net=facebook&hsa_src=fb&hsa_ver=3",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "RunPod GPU",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "Secure/Community GPU按秒计费",
+      "plans": [
+        "Community 4090约$0.34/小时",
+        "Secure 4090 $0.89/小时，A5000 $0.27/小时",
+        "H100 SXM $4.39/小时"
+      ],
+      "notes": "停机存储仍计费",
+      "url": "https://www.runpod.io/product/cloud-gpus",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Lambda GPU",
+      "category": "cloud",
+      "caps": [],
+      "tagline": "H100/B200，库存紧张",
+      "plans": [
+        "H100 SXM $4.89/小时",
+        "B200 $7.99/小时"
+      ],
+      "notes": "美国为主；绑卡$10预授权",
+      "url": "https://test-docs.lambda.ai/public-cloud/billing/",
+      "status": null,
+      "statusLabel": null,
+      "productUrl": "https://lambda.com/pricing"
+    },
+    {
+      "name": "AMD Developer Cloud",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "$100额度约50小时MI300X，你已注册",
+      "plans": [
+        "申请$100额度（约50小时MI300X 192GB）",
+        "或Fireworks $50额度/90天"
+      ],
+      "notes": "须Member Perks自行申请审核，30天过期；不自动到账",
+      "url": "https://developer.amd.com/cloud-credit/",
+      "status": null,
+      "statusLabel": null
+    },
+    {
+      "name": "Kaggle / Colab",
+      "category": "cloud",
+      "caps": [
+        "f"
+      ],
+      "tagline": "免费Notebook GPU，非服务器",
+      "plans": [
+        {
+          "text": "Kaggle T4×2每周约30小时",
+          "url": "https://www.kaggle.com/docs/efficient-gpu-usage"
+        },
+        {
+          "text": "Colab免费T4看可用性，Pro $9.99/月起",
+          "url": "https://colab.research.google.com/"
+        }
+      ],
+      "notes": "不能常驻当VPS；Kaggle须手机验证",
+      "url": "https://fastero.com/blog/kaggle-vs-colab",
+      "status": null,
+      "statusLabel": null
+    }
+  ]
+}

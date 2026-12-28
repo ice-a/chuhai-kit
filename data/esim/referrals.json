@@ -1,0 +1,520 @@
+{
+  "airalo": {
+    "program": "Airalo Refer & Earn",
+    "programUrl": "https://www.airalo.com/refer-and-earn",
+    "url": "https://ref.airalo.com/BIGSHA1992",
+    "code": "BIGSHA1992",
+    "note": "好友首单减 US$3，你得 US$3 Airmoney；点「使用推广链接」或结账时填写推广码"
+  },
+  "holafly": {
+    "program": "Holafly Affiliate Program",
+    "programUrl": "https://esim.holafly.com/affiliate-program/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（需申请）；另有 Travel Partners 计划"
+  },
+  "saily": {
+    "program": "Saily Refer a Friend",
+    "programUrl": "https://saily.com/refer-a-friend/",
+    "url": "",
+    "code": "BIGSHA0480",
+    "note": "双方各得 US$5（Ultra 套餐 US$10）；结账时填写推广码"
+  },
+  "nomad": {
+    "program": "Nomad Partner / Affiliate",
+    "programUrl": "https://www.nomadesim.com/about/partner",
+    "url": "",
+    "code": "BAUFNNDNXRCO",
+    "note": "好友首单减 US$5，你得 US$5 credit；结账时在 Add Promo Code 填写推广码"
+  },
+  "mobimatter": {
+    "program": "MobiMatter Affiliate",
+    "programUrl": "https://mobimatter.com/affiliate-partner",
+    "url": "",
+    "code": "",
+    "note": "联盟计划：10% 佣金"
+  },
+  "eskimo": {
+    "program": "Eskimo Affiliate",
+    "programUrl": "https://www.eskimo.travel/en/affiliate",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（需申请）；另有推荐码活动"
+  },
+  "bnesim": {
+    "program": "BNESIM Partner",
+    "programUrl": "https://www.bnesim.com/partner-with-bnesim/",
+    "url": "",
+    "code": "",
+    "note": "联盟/分销计划（需申请）"
+  },
+  "yesim": {
+    "program": "Yesim Referral",
+    "programUrl": "https://yesim.app/referral-program/",
+    "url": "",
+    "code": "",
+    "note": "双方各得 €5；最多 3 个推荐礼物"
+  },
+  "ubigi": {
+    "program": "Ubigi Referral",
+    "programUrl": "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/referral-program/",
+    "url": "",
+    "code": "",
+    "note": "好友 20% off，推荐人 50% off coupon"
+  },
+  "alosim": {
+    "program": "aloSIM Affiliate",
+    "programUrl": "https://alosim.com/affiliates/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（需申请）"
+  },
+  "jetpac": {
+    "program": "Jetffiliate",
+    "programUrl": "https://www.jetpacglobal.com/affiliates",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（最高 15%）"
+  },
+  "maya-mobile": {
+    "program": "Maya Mobile Affiliate",
+    "programUrl": "https://maya.net/business/esim-affiliate",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（Impact，需申请）"
+  },
+  "roamless": {
+    "program": "Roamless Refer a Friend",
+    "programUrl": "https://roamless.com/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "双方各得 US$10 额度"
+  },
+  "gigsky": {
+    "program": "GigSky Affiliate",
+    "programUrl": "https://www.gigsky.com/partners/affiliate-program",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（需申请）"
+  },
+  "flexiroam": {
+    "program": "Flexiroam Affiliate",
+    "programUrl": "https://www.flexiroam.com/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（Daisycon/Post Affiliate Pro，需申请）"
+  },
+  "sparks": {
+    "program": "Sparks Partner",
+    "programUrl": "https://sparks.travel/company/partners",
+    "url": "",
+    "code": "",
+    "note": "合作伙伴/联盟计划（需申请）"
+  },
+  "klook-esim": {
+    "program": "Klook Affiliate",
+    "programUrl": "https://affiliate.klook.com/home",
+    "url": "",
+    "code": "",
+    "note": "Klook 联盟计划（eSIM 佣金最高 20%，需申请）"
+  },
+  "redteago": {
+    "program": "RedteaGO Affiliate / Referral",
+    "programUrl": "https://redteago.com/affiliates/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划；App 内也有推荐计划"
+  },
+  "global-yo": {
+    "program": "Global YO Affiliate / Refer a Friend",
+    "programUrl": "https://www.globalyo.com/affiliate-program",
+    "url": "",
+    "code": "",
+    "note": "联盟计划；另有 Refer a Friend（帮助中心）"
+  },
+  "sim-local": {
+    "program": "Sim Local Affiliate",
+    "programUrl": "https://www.simlocal.com/affiliates",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（Awin，需申请）"
+  },
+  "google-fi": {
+    "program": "Google Fi Referral",
+    "programUrl": "https://fi.google.com/about/referrals",
+    "url": "",
+    "code": "",
+    "note": "双方各得 $60（上限 10 人）"
+  },
+  "red-pocket": {
+    "program": "Red Pocket Refer a Friend",
+    "programUrl": "https://www.redpocket.com/refer",
+    "url": "",
+    "code": "",
+    "note": "最高 $25 account credit"
+  },
+  "mobilex": {
+    "program": "MobileX Army",
+    "programUrl": "https://www.mobilexarmy.com/",
+    "url": "",
+    "code": "",
+    "note": "推荐得 $5 + 10% 月费"
+  },
+  "cricket-wireless": {
+    "program": "Cricket Refer a Friend",
+    "programUrl": "https://www.cricketwireless.com/l/refer-a-friend-promo.html",
+    "url": "",
+    "code": "",
+    "note": "双方各得 $25，每年最多 10 次"
+  },
+  "metro-by-t-mobile": {
+    "program": "Metro Refer A Friend",
+    "programUrl": "https://refer.metrobyt-mobile.com/",
+    "url": "",
+    "code": "",
+    "note": "$25 虚拟预付卡，每年最多 5 人"
+  },
+  "boost-mobile": {
+    "program": "Boost Refer A Friend",
+    "programUrl": "https://www.boostmobile.com/referafriend",
+    "url": "",
+    "code": "",
+    "note": "$25 bill credit，每年最多 3 人"
+  },
+  "h2o-wireless": {
+    "program": "H2O Refer a Friend",
+    "programUrl": "https://www.h2owireless.com/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "双方各得 $20"
+  },
+  "lyca-mobile-us": {
+    "program": "Lyca Refer a Friend",
+    "programUrl": "https://www.lycamobile.us/en/help/refer-a-friend/",
+    "url": "",
+    "code": "",
+    "note": "现金奖励（详情见官网）"
+  },
+  "voxi": {
+    "program": "Voxi Friends with Benefits",
+    "programUrl": "https://www.voxi.co.uk/friends",
+    "url": "",
+    "code": "",
+    "note": "双方各得最高 £20 礼品卡"
+  },
+  "smarty": {
+    "program": "SMARTY Refer and earn",
+    "programUrl": "https://smarty.co.uk/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "双方最高 £40 奖励"
+  },
+  "three-uk": {
+    "program": "Three Refer a friend",
+    "programUrl": "https://www.three.co.uk/why-three/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "最高 £80 cash（部分套餐）"
+  },
+  "1pmobile": {
+    "program": "1pMobile Friends of Penny",
+    "programUrl": "https://www.1pmobile.com/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "好友得 £5，推荐人得 £5"
+  },
+  "ctexcel-uk": {
+    "program": "CTExcel Refer a Friend",
+    "programUrl": "https://www.ctexcel.com/uk/",
+    "url": "",
+    "code": "",
+    "note": "推荐计划（$15 gift card，详情见官网）"
+  },
+  "cmlink-uk": {
+    "program": "CMLink Referral",
+    "programUrl": "https://www.cmlink.com/uk/en/promotion/",
+    "url": "",
+    "code": "",
+    "note": "每成功推荐最高 £12 cashback"
+  },
+  "mobal": {
+    "program": "Mobal Refer a Friend",
+    "programUrl": "https://helpdesk.mobal.com/support/solutions/articles/205000040987-refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "双方各得 ¥1,000 账户回馈"
+  },
+  "sakura-mobile": {
+    "program": "Sakura Mobile Affiliate / Referral",
+    "programUrl": "https://www.sakuramobile.jp/about-us/affiliate-program/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划；另有 Give 3000, Get 3000 推荐活动"
+  },
+  "povo": {
+    "program": "povo おともだち紹介",
+    "programUrl": "https://povo.jp/en/service/referral/",
+    "url": "",
+    "code": "",
+    "note": "povo2.0 介绍码：双方得数据奖励"
+  },
+  "public-mobile": {
+    "program": "Public Mobile Refer-a-Friend",
+    "programUrl": "https://www.publicmobile.ca/en/get-help/articles/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "好友得 $10 账单抵扣，推荐人得积分"
+  },
+  "amaysim": {
+    "program": "Amaysim Refer a Friend",
+    "programUrl": "https://www.amaysim.com.au/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "需 Unlimited 月费计划（详情见官网）"
+  },
+  "giffgaff": {
+    "program": "giffgaff Spread",
+    "programUrl": "https://www.giffgaff.com/spread",
+    "url": "",
+    "code": "",
+    "note": "好友得 £5 credit，推荐人得 £5 Payback"
+  },
+  "lebara-uk": {
+    "program": "Lebara Refer & Earn",
+    "programUrl": "https://www.lebara.co.uk/en/how-to-refer-and-earn.html",
+    "url": "",
+    "code": "",
+    "note": "推荐奖励（详情见官网）"
+  },
+  "vodafone-o2-uk": {
+    "program": "Vodafone UK Refer a friend",
+    "programUrl": "https://www.vodafone.co.uk/refer-a-friend",
+    "url": "",
+    "code": "",
+    "note": "双方最高 £50 cash；O2 推荐计划已停止"
+  },
+  "orange-travel": {
+    "program": "Orange Travel Affiliate",
+    "programUrl": "https://app.affilae.com/en/affiliate-program-orange-travel",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（Affilae，需申请）"
+  },
+  "mobimatter-bouygues": {
+    "program": "MobiMatter Affiliate",
+    "programUrl": "https://mobimatter.com/affiliate-partner",
+    "url": "",
+    "code": "",
+    "note": "联盟计划：10% 佣金"
+  },
+  "airalo-discover-plus": {
+    "program": "Airalo Refer & Earn",
+    "programUrl": "https://www.airalo.com/refer-and-earn",
+    "url": "",
+    "code": "",
+    "note": "好友首单减 US$3，你得 US$3 Airmoney；App 内生成推荐码/链接"
+  },
+  "ultra-mobile-paygo": {
+    "program": "Ultra Mobile Refer a Friend",
+    "programUrl": "https://www.ultramobile.com/refer/",
+    "url": "",
+    "code": "",
+    "note": "新用户 $25 credit（详情见官网）"
+  },
+  "tello": {
+    "program": "Tello Referral Program",
+    "programUrl": "https://tello.com/referral_program",
+    "url": "",
+    "code": "",
+    "note": "双方各得 $10 Tello Dollars"
+  },
+  "us-mobile": {
+    "program": "US Mobile Referral",
+    "programUrl": "https://www.usmobile.com/referrer",
+    "url": "",
+    "code": "",
+    "note": "Give $30, get $30"
+  },
+  "mint-mobile": {
+    "program": "Mint Mobile Refer a Friend",
+    "programUrl": "https://www.mintmobile.com/refer-a-friend/",
+    "url": "",
+    "code": "",
+    "note": "续费 credit（详情见官网）"
+  },
+  "visible": {
+    "program": "Visible Bring a Friend",
+    "programUrl": "https://www.visible.com/plans/bring-a-friend",
+    "url": "",
+    "code": "",
+    "note": "双方各得 $20 service credit"
+  },
+  "t-mobile-prepaid": {
+    "program": "T-Mobile Refer-a-Friend",
+    "programUrl": "https://www.t-mobile.com/support/new-to-tmobile/refer-a-friend-program",
+    "url": "",
+    "code": "",
+    "note": "部分套餐/新用户；预付转网可能不适用"
+  },
+  "att-prepaid": {
+    "program": "AT&T Refer-A-Friend",
+    "programUrl": "https://referral.att.com/wireless/",
+    "url": "",
+    "code": "",
+    "note": "无线/光纤推荐计划；预付是否适用未核到"
+  },
+  "lyca-mobile-uk": {
+    "program": "Lyca Mobile UK Refer a Friend",
+    "programUrl": "https://www.lycamobile.co.uk/en/refer-a-friend/how-does-lyca-refer-a-friend-work/",
+    "url": "",
+    "code": "",
+    "note": "最高 £65 cash；好友前 3 个月 50% off"
+  },
+  "club-sim": {
+    "program": "Club SIM Member-get-Member",
+    "programUrl": "https://www.clubsim.com.hk/clsweb/mgmtnc",
+    "url": "",
+    "code": "",
+    "note": "最高 6GB 本地数据（指定月费计划）"
+  },
+  "3hk-diy": {
+    "program": "3HK Member Referral Programme",
+    "programUrl": "https://web.three.com.hk/mgm/index-en.html",
+    "url": "",
+    "code": "",
+    "note": "最高 $400 易赏钱积分（月费计划；DIY 预付未核到）"
+  },
+  "sosim": {
+    "program": "SoSIM Referral Programme",
+    "programUrl": "https://www.sosimhk.com/en/offer/referral.html",
+    "url": "",
+    "code": "",
+    "note": "SoSIM App 内输入推荐码（详情见官网）"
+  },
+  "cmhk": {
+    "program": "CMHK Referral Program",
+    "programUrl": "https://www.hk.chinamobile.com/en/home/plan/2026-618-mgm",
+    "url": "",
+    "code": "",
+    "note": "40000 MyLink Points（指定月费计划）"
+  },
+  "smartone": {
+    "program": "SmarTone Universal Referral",
+    "programUrl": "https://www.smartone.com/en/mgm/",
+    "url": "",
+    "code": "",
+    "note": "最高 $600 月费回赠"
+  },
+  "saily-phone-number": {
+    "program": "Saily Refer a Friend",
+    "programUrl": "https://saily.com/refer-a-friend/",
+    "url": "",
+    "code": "",
+    "note": "双方各得 US$5（Ultra 套餐 US$10）"
+  },
+  "numero-virtual-number": {
+    "program": "Numero eSIM Affiliate",
+    "programUrl": "https://affiliate.numeroesim.com/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（需申请）"
+  },
+  "yesim-virtual-number": {
+    "program": "Yesim Referral",
+    "programUrl": "https://yesim.app/referral-program/",
+    "url": "",
+    "code": "",
+    "note": "双方各得 €5；最多 3 个推荐礼物"
+  },
+  "bnesim-virtual-number": {
+    "program": "BNESIM Partner",
+    "programUrl": "https://www.bnesim.com/partner-with-bnesim/",
+    "url": "",
+    "code": "",
+    "note": "联盟/分销计划（需申请）"
+  },
+  "hushed": {
+    "program": "Hushed Affiliate",
+    "programUrl": "https://hushed.com/affiliates/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（$10/销售，需申请）"
+  },
+  "textnow": {
+    "program": "TextNow Rewards",
+    "programUrl": "https://www.textnow.com/blog/textnow-rewards",
+    "url": "",
+    "code": "",
+    "note": "邀请奖励（详情见官网）"
+  },
+  "mysudo": {
+    "program": "MySudo Invite a Friend",
+    "programUrl": "https://support.mysudo.com/hc/en-us/articles/4583799943451-Invite-a-Friend-to-MySudo",
+    "url": "",
+    "code": "",
+    "note": "App 内邀请好友"
+  },
+  "dingtone": {
+    "program": "Dingtone Invite Friends",
+    "programUrl": "https://blog.dingtone.me/en/how-to-invite-friends-to-use-dingtone/",
+    "url": "",
+    "code": "",
+    "note": "邀请好友得 credits"
+  },
+  "iplum-quo": {
+    "program": "Quo Partner / iPlum Affiliate",
+    "programUrl": "https://www.quo.com/partners",
+    "url": "",
+    "code": "",
+    "note": "Quo 合作伙伴计划；iPlum 有 FlexOffers 联盟"
+  },
+  "textme-up": {
+    "program": "TextMe Invite Friends",
+    "programUrl": "https://support.go-text.me/hc/en-us/articles/201280613-How-can-I-invite-my-friends-to-join-TextMe",
+    "url": "",
+    "code": "",
+    "note": "邀请好友（TextMe/TextMe Up）"
+  },
+  "sonetel": {
+    "program": "Sonetel Affiliate",
+    "programUrl": "https://sonetel.com/en/help/help-topics/spread-the-word/become-an-affiliate/",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（Standard/ShareASale）"
+  },
+  "zadarma": {
+    "program": "Zadarma Partners",
+    "programUrl": "https://zadarma.com/en/solutions/partners/",
+    "url": "",
+    "code": "",
+    "note": "联盟/合作伙伴计划"
+  },
+  "sideline": {
+    "program": "Sideline Refer-A-Friend",
+    "programUrl": "https://www.sideline.com/friends/",
+    "url": "",
+    "code": "",
+    "note": "每推荐 1 人得 $10，最高 $100"
+  },
+  "tossable-digits": {
+    "program": "Tossable Digits Affiliate",
+    "programUrl": "https://www.tossabledigits.com/affiliates.php",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（Awin/Loyalize）"
+  },
+  "numberbarn": {
+    "program": "NumberBarn Affiliate",
+    "programUrl": "https://www.numberbarn.com/b2b/affiliates",
+    "url": "",
+    "code": "",
+    "note": "联盟计划（需申请）"
+  },
+  "line2": {
+    "program": "Line2 Invite Friends",
+    "programUrl": "https://support.line2.com/hc/en-us/articles/206498807-How-To-Get-10-Off-By-Inviting-Friends-To-Line2",
+    "url": "",
+    "code": "",
+    "note": "每推荐 1 人得 $10 折扣"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "recommendations": [
+    {
+      "id": "keep-number",
+      "tone": "blue",
+      "title": "只保号收验证码",
+      "body": "Club SIM（约 HK$15–28/年）或 giffgaff 英国号（约 £0.60/年、大陆收短信免费）。都是真运营商号码，比虚拟号稳；需要中国副号可看 CTExcel / CMLink UK。",
+      "icon": "shield"
+    },
+    {
+      "id": "us-number",
+      "tone": "amber",
+      "title": "执意要美国真号码",
+      "body": "Ultra PayGo $3/月最便宜、大陆收短信 $0.10/条，但实体套装起步；Tello $5/月次之，官方要求美国境内首激活；Red Pocket $10/月、Google Fi 也可对比。",
+      "icon": "phone"
+    },
+    {
+      "id": "travel-data",
+      "tone": "teal",
+      "title": "旅行纯流量",
+      "body": "中国包看 RedteaGO / Global Yo / Ubigi / Flexiroam / Nomad；不过期看 Eskimo / BNESIM / Instabridge；不限量看 Maya / Holafly（注意每日高速额度与热点限制）。",
+      "icon": "globe"
+    },
+    {
+      "id": "virtual-limit",
+      "tone": "rose",
+      "title": "虚拟号的底线",
+      "body": "全部是 VoIP 号段，WhatsApp 官方不支持、银行普遍拦截。没有一家能保证过码，重要账号不要只绑虚拟号。",
+      "icon": "alert"
+    }
+  ],
+  "readingGuide": "「纯流量」= 没有号码、不能收短信验证码；「真号码」= 运营商/MVNO 线路号码（香港/美国/英国/法国/德国/荷兰/日本/加拿大/澳大利亚/新加坡等）；「虚拟号码」= App 里的 VoIP 号，不是 eSIM 线路。港版 iPhone 先确认具体型号支持 eSIM 且无锁（设置里能「添加 eSIM」为准），部分港版机型是双实体 SIM。",
+  "mainlandTips": "旅行 eSIM 多为境外漫游出口，多数可直连 Google/WhatsApp，但须入境前买好装好；香港储值卡须实名（护照/港澳通行证）；美国/英国多家要求当地首激活，远程新开不符合官方口径，买前先核激活地与付款卡。"
+}

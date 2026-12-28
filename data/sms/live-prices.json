@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-28T06:33:06.574Z",
+  "sources": [
+    {
+      "platformId": "5sim",
+      "platformName": "5SIM",
+      "source": "5SIM 公开价格接口",
+      "sourceUrl": "https://5sim.net/prices",
+      "country": "usa",
+      "countryLabel": "美国",
+      "fetchedAt": "2026-12-28T06:33:04.635Z",
+      "services": [
+        {
+          "key": "telegram",
+          "label": "Telegram",
+          "cost": 0.8,
+          "operator": "virtual28",
+          "stock": 78504,
+          "rate24": 7.64,
+          "totalStock": 145398,
+          "minCost": 0.75,
+          "inStock": true
+        },
+        {
+          "key": "whatsapp",
+          "label": "WhatsApp",
+          "cost": 1.8,
+          "operator": "virtual8",
+          "stock": 43296,
+          "rate24": 25.93,
+          "totalStock": 56778,
+          "minCost": 0.8974,
+          "inStock": true
+        },
+        {
+          "key": "google",
+          "label": "Google",
+          "cost": 0.4487,
+          "operator": "virtual8",
+          "stock": 49922,
+          "rate24": 16.92,
+          "totalStock": 194938,
+          "minCost": 0.3846,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "platformId": "onlinesim",
+      "platformName": "OnlineSim",
+      "source": "OnlineSim 公开价目接口",
+      "sourceUrl": "https://onlinesim.io/price-list",
+      "country": "usa",
+      "countryLabel": "美国",
+      "fetchedAt": "2026-12-28T06:33:06.574Z",
+      "services": [
+        {
+          "key": "telegram",
+          "label": "Telegram",
+          "cost": 4.8,
+          "stock": 9999,
+          "unlimited": true
+        },
+        {
+          "key": "whatsapp",
+          "label": "WhatsApp",
+          "cost": 5.5,
+          "stock": 9999,
+          "unlimited": true
+        },
+        {
+          "key": "google",
+          "label": "Google",
+          "cost": 2.47,
+          "stock": 9999,
+          "unlimited": true
+        }
+      ]
+    }
+  ]
+}

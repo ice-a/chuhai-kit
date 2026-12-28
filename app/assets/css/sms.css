@@ -1,0 +1,463 @@
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.site-sms {
+  color-scheme: light;
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue',
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --bg: #f2f2f7;
+  --bg-soft: #ffffff;
+  --surface: #ffffff;
+  --surface-2: rgba(118, 118, 128, 0.12);
+  --surface-3: rgba(118, 118, 128, 0.2);
+  --line: rgba(60, 60, 67, 0.18);
+  --line-strong: rgba(60, 60, 67, 0.32);
+  --ink: #000000;
+  --ink-2: rgba(60, 60, 67, 0.68);
+  --ink-3: rgba(60, 60, 67, 0.46);
+  --accent: #34c759;
+  --accent-strong: #248a3d;
+  --accent-soft: rgba(52, 199, 89, 0.14);
+  --accent-ink: #248a3d;
+  --accent-solid: #248a3d;
+  --accent-solid-fg: #ffffff;
+  --seg-active: #ffffff;
+  --cyan: #30b0c7;
+  --info: #007aff;
+  --info-soft: rgba(0, 122, 255, 0.12);
+  --warn: #b25000;
+  --warn-soft: rgba(255, 149, 0, 0.16);
+  --danger: #d70015;
+  --danger-soft: rgba(255, 59, 48, 0.12);
+  --dot: rgba(60, 60, 67, 0.12);
+  --glow-1: rgba(52, 199, 89, 0.14);
+  --glow-2: rgba(48, 176, 199, 0.12);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 20px -12px rgba(0, 0, 0, 0.12);
+  --card-shadow-hover: 0 2px 8px rgba(0, 0, 0, 0.05), 0 20px 44px -20px rgba(0, 0, 0, 0.18);
+  --header-bg: rgba(242, 242, 247, 0.72);
+  --sms-bg: linear-gradient(155deg, #ffffff 0%, #f0fdf4 100%);
+  --sms-border: rgba(52, 199, 89, 0.22);
+}
+
+.dark .site-sms {
+  color-scheme: dark;
+  --bg: #000000;
+  --bg-soft: #1c1c1e;
+  --surface: #1c1c1e;
+  --surface-2: rgba(118, 118, 128, 0.24);
+  --surface-3: rgba(118, 118, 128, 0.36);
+  --line: rgba(84, 84, 88, 0.6);
+  --line-strong: rgba(120, 120, 128, 0.6);
+  --ink: #ffffff;
+  --ink-2: rgba(235, 235, 245, 0.62);
+  --ink-3: rgba(235, 235, 245, 0.42);
+  --accent: #30d158;
+  --accent-strong: #30db5b;
+  --accent-soft: rgba(48, 209, 88, 0.18);
+  --accent-ink: #30db5b;
+  --accent-solid: #30d158;
+  --accent-solid-fg: #04120c;
+  --seg-active: #636366;
+  --cyan: #40c8e0;
+  --info: #0a84ff;
+  --info-soft: rgba(10, 132, 255, 0.18);
+  --warn: #ffb340;
+  --warn-soft: rgba(255, 159, 10, 0.18);
+  --danger: #ff6961;
+  --danger-soft: rgba(255, 69, 58, 0.18);
+  --dot: rgba(235, 235, 245, 0.12);
+  --glow-1: rgba(48, 209, 88, 0.16);
+  --glow-2: rgba(64, 200, 224, 0.12);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --card-shadow-hover: 0 2px 10px rgba(0, 0, 0, 0.5), 0 20px 44px -22px rgba(0, 0, 0, 0.7);
+  --header-bg: rgba(28, 28, 30, 0.72);
+  --sms-bg: linear-gradient(155deg, #1c1c1e 0%, #14231a 100%);
+  --sms-border: rgba(48, 209, 88, 0.24);
+}
+
+@theme inline {
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue',
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --color-bg: var(--bg);
+  --color-bg-soft: var(--bg-soft);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-cyan: var(--cyan);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --shadow-card: var(--card-shadow);
+  --shadow-card-hover: var(--card-shadow-hover);
+}
+
+@layer base {
+  .site-sms,
+  .site-sms *,
+  .site-sms *::before,
+  .site-sms *::after {
+    box-sizing: border-box;
+    border: 0 solid;
+  }
+
+  .site-sms {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  .site-sms h1,
+  .site-sms h2,
+  .site-sms h3,
+  .site-sms h4,
+  .site-sms p,
+  .site-sms ul,
+  .site-sms ol,
+  .site-sms figure,
+  .site-sms blockquote {
+    margin: 0;
+  }
+
+  .site-sms ul,
+  .site-sms ol {
+    padding: 0;
+    list-style: none;
+  }
+
+  .site-sms a {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  .site-sms button,
+  .site-sms input,
+  .site-sms select,
+  .site-sms textarea {
+    font: inherit;
+    color: inherit;
+    background-color: transparent;
+  }
+
+  .site-sms button {
+    cursor: pointer;
+  }
+
+  .site-sms button:disabled {
+    cursor: default;
+  }
+
+  .site-sms img,
+  .site-sms svg,
+  .site-sms video,
+  .site-sms canvas {
+    display: block;
+    vertical-align: middle;
+  }
+
+  .site-sms img,
+  .site-sms video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .site-sms [hidden] {
+    display: none;
+  }
+
+  .site-sms ::selection {
+    background: var(--accent);
+    color: #04120c;
+  }
+
+  .site-sms :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .site-sms button,
+  .site-sms a,
+  .site-sms input,
+  .site-sms select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .site-sms section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+
+  .site-sms mark {
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    border-radius: 0.25rem;
+    padding: 0 0.15em;
+  }
+
+  .site-sms input[type='search']::-webkit-search-cancel-button,
+  .site-sms input[type='search']::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+@utility bg-dots {
+  background-image: radial-gradient(circle at 1px 1px, var(--dot) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .site-sms .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    border: 0;
+    background: var(--surface-2);
+    color: var(--ink-2);
+    transition:
+      color 0.15s ease,
+      background-color 0.15s ease;
+  }
+
+  .site-sms .icon-btn:hover {
+    color: var(--ink);
+    background: var(--surface-3);
+  }
+
+  .site-sms .icon-btn:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+
+  .site-sms .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-ink);
+  }
+
+  .site-sms .section-title {
+    margin-top: 0.5rem;
+    font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  .site-sms .section-sub {
+    margin-top: 0.5rem;
+    max-width: 46rem;
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: var(--ink-2);
+  }
+
+  .site-sms .glass-header {
+    background: var(--header-bg);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+  }
+
+  .site-sms .hero-bg {
+    background:
+      radial-gradient(760px 420px at 12% -10%, var(--glow-1), transparent 65%),
+      radial-gradient(680px 380px at 88% 0%, var(--glow-2), transparent 65%);
+  }
+
+  .site-sms .card-lift {
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      background-color 0.2s ease;
+  }
+
+  .site-sms .card-lift:hover {
+    transform: translateY(-2px);
+  }
+
+  .site-sms .sms-card {
+    position: relative;
+    border-radius: 1.5rem;
+    border: 0;
+    background: var(--surface);
+    box-shadow:
+      0 1px 2px rgba(0, 0, 0, 0.04),
+      0 24px 60px -28px rgba(0, 0, 0, 0.28);
+  }
+
+  .site-sms .float-chip {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 999px;
+    border: 0;
+    background: var(--surface);
+    color: var(--ink-2);
+    padding: 0.45rem 0.85rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    box-shadow: var(--card-shadow);
+    white-space: nowrap;
+  }
+
+  .site-sms .live-dot {
+    position: relative;
+    display: inline-flex;
+    height: 0.5rem;
+    width: 0.5rem;
+  }
+
+  .site-sms .live-dot::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    background: var(--accent);
+    opacity: 0.55;
+    animation: ping-soft 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  .site-sms .live-dot::after {
+    content: '';
+    position: relative;
+    display: inline-flex;
+    height: 0.5rem;
+    width: 0.5rem;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+
+  .site-sms .rate-track {
+    height: 0.3rem;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--surface-3);
+  }
+
+  .site-sms .rate-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--cyan));
+  }
+}
+
+@keyframes ping-soft {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  75%,
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.site-sms .animate-float {
+  animation: float-y 6s ease-in-out infinite;
+}
+
+.site-sms .animate-float-delayed {
+  animation: float-y 7s ease-in-out 1.2s infinite;
+}
+
+.site-sms .animate-fade-up {
+  animation: fade-up 0.45s ease both;
+}
+
+.site-sms .animate-spin-slow {
+  animation: spin-slow 1s linear infinite;
+}
+
+.site-sms .toast-enter-active,
+.site-sms .toast-leave-active {
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.site-sms .toast-enter-from,
+.site-sms .toast-leave-to {
+  opacity: 0;
+  transform: translateY(8px) scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-sms *,
+  .site-sms *::before,
+  .site-sms *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FDE 汇总站 · eSIM / 接码平台 / VPS",
+  "short_name": "FDE 汇总",
+  "description": "eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与公开价格并更新。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

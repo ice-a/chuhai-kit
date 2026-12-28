@@ -1,0 +1,1903 @@
+{
+  "meta": {
+    "title": "eSIM 全网汇总",
+    "subtitle": "按 流量 · 短信 · 通话 三类整理主流可在线购买的个人 eSIM 与虚拟号码。",
+    "lastUpdated": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "checkFrequency": "daily",
+    "priceNote": "价格核查于 2026-12-28，以官网结账页为准；标「未核到」的不要当承诺。",
+    "sourceNote": "数据来源为各品牌官网/官方帮助中心（每卡附链接），2026-12-28 核查。价格随地区、币种、促销变化；「未核到」表示官网未公开或口径冲突，购买前以结账页和客服确认为准。",
+    "lastRefreshAt": "2026-12-28T06:32:20.204Z"
+  },
+  "providers": [
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "全球旅行 eSIM 龙头，Chinacom 中国包境外出口",
+      "plans": [
+        {
+          "text": "Discover Global 1GB/7天 $8.50",
+          "url": "https://www.airalo.com/discover-esim"
+        },
+        {
+          "text": "Discover Global 5GB/60天 $35",
+          "url": "https://www.airalo.com/discover-esim"
+        },
+        {
+          "text": "Japan 5GB/30天 $11",
+          "url": "https://www.airalo.com/japan-esim"
+        },
+        {
+          "text": "Chinacom 中国 5GB $15.50 / 10GB $26.50（30天）",
+          "url": "https://www.airalo.com/china-esim"
+        },
+        {
+          "text": "Chinacom 不限量 7天 $27",
+          "url": "https://www.airalo.com/china-esim"
+        }
+      ],
+      "note": "纯流量无号码；不限量 3GB/天高速后降 1Mbps；热点可开；中国包联通、流量路由境外",
+      "url": "https://www.airalo.com/discover-esim",
+      "productUrl": "https://www.airalo.com/"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "只卖按天不限量，手机重度用户向",
+      "plans": [
+        {
+          "text": "Japan 不限量 7天 $27.50 / 30天 $73.90",
+          "url": "https://esim.holafly.com/esim-japan/"
+        },
+        {
+          "text": "China 不限量 7天 $27.50 / 15天 $51.50 / 30天 $76.50",
+          "url": "https://esim.holafly.com/esim-china/"
+        },
+        {
+          "text": "Global 不限量 7天约 $46.90",
+          "url": "https://esim.holafly.com/esim-global/"
+        }
+      ],
+      "note": "热点仅 1GB/天；FUP 阈值未公布；每月 1GB Always On 备用流量",
+      "url": "https://esim.holafly.com/esim-china/?selectedDays=5",
+      "productUrl": "https://esim.holafly.com/"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "NordVPN 旗下，中国包须入境前买装",
+      "plans": [
+        {
+          "text": "Global 1GB/7天 $8.99，5GB/60天 $33.99",
+          "url": "https://saily.com/esim-global/"
+        },
+        {
+          "text": "Global 20GB/365天 $66.99，50GB/365天 $129.99",
+          "url": "https://saily.com/esim-global/"
+        },
+        {
+          "text": "China 5GB/30天 $15.99，10GB $26.99",
+          "url": "https://saily.com/esim-china/"
+        },
+        {
+          "text": "China 不限量 5天 $22.99 起",
+          "url": "https://saily.com/esim-china/"
+        }
+      ],
+      "note": "纯流量；不限量 3–5GB/天后降 1Mbps；中国包不含港澳、境外路由；大陆境内不能购买",
+      "url": "https://saily.com/esim-china/",
+      "productUrl": "https://saily.com/"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "长有效期全球包，中国包促销价低",
+      "plans": [
+        {
+          "text": "Global-EX 10GB/180天 CHF33.66",
+          "url": "https://edelweiss-dev.getnomad.app/global-ex-eSIM"
+        },
+        {
+          "text": "Global-EX 20GB/365天 CHF50.93，50GB CHF111.35",
+          "url": "https://edelweiss-dev.getnomad.app/global-ex-eSIM"
+        },
+        {
+          "text": "China 10GB/30天 CHF16.40，20GB CHF18.99",
+          "url": "https://edelweiss-dev.getnomad.app/en/china-eSIM"
+        },
+        {
+          "text": "China 不限量 7天 CHF21.58",
+          "url": "https://edelweiss-dev.getnomad.app/en/china-eSIM"
+        }
+      ],
+      "note": "官网动态币种（本次 CHF）；不限量约 2GB/天高速后降速；购买后 60 天内激活",
+      "url": "https://edelweiss-dev.getnomad.app/en/china-eSIM",
+      "productUrl": "https://edelweiss-dev.getnomad.app/"
+    },
+    {
+      "id": "mobimatter",
+      "name": "MobiMatter",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "多运营商商城，3 的年包性价比高",
+      "plans": [
+        {
+          "text": "3 Global Yearly 13GB/365天 $41.99（约101地含中国）",
+          "url": "https://mobimatter.com/travel-esim/3-offers"
+        },
+        {
+          "text": "3 Half Global 12GB/30天 $12.99",
+          "url": "https://mobimatter.com/travel-esim/3-offers"
+        },
+        {
+          "text": "3 Half Global Yearly 30GB/365天 $34.99",
+          "url": "https://mobimatter.com/travel-esim/3-offers"
+        },
+        {
+          "text": "3 中日韩 7GB/30天 $9.99，12GB $14.99",
+          "url": "https://mobimatter.com/travel-esim/3-china-korea-japan-7-gb-esim?destination=CN"
+        }
+      ],
+      "note": "逐套餐看条款；所查中国套餐 IP 出口香港、免 eKYC；部分套餐安装即计时",
+      "url": "https://mobimatter.com/travel-esim/3-china-korea-japan-7-gb-esim?destination=CN",
+      "productUrl": "https://mobimatter.com/"
+    },
+    {
+      "id": "eskimo",
+      "name": "Eskimo",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "固定流量不过期，可转让",
+      "plans": [
+        {
+          "text": "Global 5GB $24.90 / 10GB $38.90 / 20GB $64.90",
+          "url": "https://www.eskimo.travel/en/plans/global-esim"
+        },
+        {
+          "text": "China 5GB $14.90 / 10GB $23.90",
+          "url": "https://www.eskimo.travel/en/plans/china-esim"
+        },
+        {
+          "text": "Japan 10GB $17.90",
+          "url": "https://www.eskimo.travel/en/plans/japan-esim"
+        }
+      ],
+      "note": "新用户首购 25% off（上限 $10）；固定流量官方称不过期；Unlimited Day Pass 3GB/天后降 1Mbps",
+      "url": "https://www.eskimo.travel/en/plans/china-esim",
+      "productUrl": "https://www.eskimo.travel/en/plans"
+    },
+    {
+      "id": "bnesim",
+      "name": "BNESIM",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "有不过期版，欧元计价",
+      "plans": [
+        {
+          "text": "Global 1GB 起 €7.99（30天/不过期两版）",
+          "url": "https://www.bnesim.com/plans/global/"
+        },
+        {
+          "text": "Asia €2.99 起",
+          "url": "https://www.bnesim.com/plans/asia/"
+        },
+        {
+          "text": "China €2.49 起（不含港澳台）",
+          "url": "https://www.bnesim.com/plans/cn/"
+        },
+        {
+          "text": "Unlimited €15–69（3–30天，3GB/天后降 1Mbps）",
+          "url": "https://www.bnesim.com/plans/"
+        }
+      ],
+      "note": "Unlimited 禁热点；中国包联通 5G、境外路由；各档确切价官网动态加载",
+      "url": "https://www.bnesim.com/plans/cn/",
+      "productUrl": "https://www.bnesim.com/plans/"
+    },
+    {
+      "id": "yesim",
+      "name": "Yesim",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "不限量全程 5–10Mbps 无日限",
+      "plans": [
+        {
+          "text": "Global 83国 10GB/30天 $31.90，20GB/90天 $42.90，40GB/365天 $75.90",
+          "url": "https://yesim.app/global/"
+        },
+        {
+          "text": "Global 不限量 7天 $37.40 / 30天 $86.90",
+          "url": "https://yesim.app/unlim-day-pass/"
+        },
+        {
+          "text": "China 5GB/30天 $12.10",
+          "url": "https://yesim.app/country/china/"
+        },
+        {
+          "text": "Pay & Fly 按量 $1.87/GB 起，余额不过期",
+          "url": "https://yesim.app/pay-and-fly-esim/"
+        }
+      ],
+      "note": "官方称内置 VPN；虚拟号/Calls 为独立产品（见虚拟号类）",
+      "url": "https://yesim.app/global/",
+      "productUrl": "https://yesim.app/global/"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "中国包便宜，有月付包",
+      "plans": [
+        {
+          "text": "China 3GB/30天 $8，10GB/30天 $17",
+          "url": "https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/"
+        },
+        {
+          "text": "China 不限量 7天 $26 / 30天 $78",
+          "url": "https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/"
+        },
+        {
+          "text": "China 月付 20GB/月约 $16–19",
+          "url": "https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/"
+        },
+        {
+          "text": "Japan 10GB/7天 $14",
+          "url": "https://cellulardata.ubigi.com/rates-and-coverage/japan-data-plans/"
+        }
+      ],
+      "note": "data-only 明示；热点不限；月付 3 个月后可取消；境外路由",
+      "url": "https://cellulardata.ubigi.com/blog/articles/best-esim-for-china-plans-prices-coverage/",
+      "productUrl": "https://cellulardata.ubigi.com/"
+    },
+    {
+      "id": "alosim",
+      "name": "aloSIM",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "附赠 Hushed 美/加虚拟号（独立 App）",
+      "plans": [
+        {
+          "text": "Global 5GB/5天 $24.50，不限量/30天 $159.50",
+          "url": "https://alosim.com/destinations/global-esim/"
+        },
+        {
+          "text": "Asia 5GB/5天 $11.50，不限量/30天 $66",
+          "url": "https://alosim.com/destinations/asia-esim/"
+        },
+        {
+          "text": "Japan 5GB/7天 $9.50",
+          "url": "https://alosim.com/destinations/asia-esim/japan-esim/"
+        },
+        {
+          "text": "China 5GB/7天 $11.50，不限量 $25",
+          "url": "https://alosim.com/destinations/asia-esim/china-esim/"
+        }
+      ],
+      "note": "eSIM 本身纯流量；赠号含 $3 额度、时长随数据包；不限量 FUP 官网未统一明示",
+      "url": "https://alosim.com/destinations/asia-esim/china-esim/?days=5&plan_type=prepaid&plan_id=6aa2cc99bc1e2df65b43112b",
+      "productUrl": "https://alosim.com/"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "中国/日本大流量包便宜",
+      "plans": [
+        {
+          "text": "Global 1GB/4天 $4（新用户）",
+          "url": "https://www.jetpacglobal.com/product-details/global-esim"
+        },
+        {
+          "text": "China 15GB/7天 $16，40GB/30天 $34.99",
+          "url": "https://www.jetpacglobal.com/product-details/china-esim"
+        },
+        {
+          "text": "China 不限量 7天 $25.99 / 30天 $65.99",
+          "url": "https://www.jetpacglobal.com/product-details/china-esim"
+        },
+        {
+          "text": "Japan 30GB/30天 $29.99，不限量 $65.99",
+          "url": "https://www.jetpacglobal.com/product-details/japan-esim"
+        }
+      ],
+      "note": "纯流量无短信；Voice 通话包另售 $1.99/5分钟起；促销频繁",
+      "url": "https://www.jetpacglobal.com/blog/best-esim-for-china/",
+      "productUrl": "https://www.jetpacglobal.com/destinations"
+    },
+    {
+      "id": "maya-mobile",
+      "name": "Maya Mobile",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "全球不限量一口价，热点全开",
+      "plans": [
+        {
+          "text": "Global Unlimited 165+国 3天 $9.99 / 7天 $19.99",
+          "url": "https://maya.net/esim/plans/global"
+        },
+        {
+          "text": "Global Unlimited 14天 $27.99 / 30天 $49.99",
+          "url": "https://maya.net/esim/plans/global"
+        },
+        {
+          "text": "单国包起价 China $3.49 起 / Japan $3.79 起",
+          "url": "https://maya.net/esim/plans"
+        }
+      ],
+      "note": "每日高速额度官网未公布（第三方测约 5GB/天后降 3Mbps）；一次性购买非订阅",
+      "url": "https://maya.net/esim/plans",
+      "productUrl": "https://maya.net/esim/plans"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "PAYG 余额不过期 + 固定包",
+      "plans": [
+        {
+          "text": "Global 1GB/30天 $8.45，10GB $56.95",
+          "url": "https://roamless.com/esim-region/global-esim"
+        },
+        {
+          "text": "China 5GB/30天 $15.45，10GB $26.45",
+          "url": "https://roamless.com/esim/china-esim"
+        },
+        {
+          "text": "Japan 5GB/30天 $9.95，不限量7天 $23.52",
+          "url": "https://roamless.com/esim/japan-esim"
+        },
+        {
+          "text": "PAYG 约 $2.45/GB（以 App 为准）",
+          "url": "https://roamless.com/mobile-data"
+        }
+      ],
+      "note": "不限量 3GB/天后降 1Mbps；境外出口；Numbers 为独立虚拟号产品",
+      "url": "https://roamless.com/esim/china-esim",
+      "productUrl": "https://roamless.com/"
+    },
+    {
+      "id": "gigsky",
+      "name": "GigSky",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "日本包便宜，World 包覆盖广",
+      "plans": [
+        {
+          "text": "World 1GB/7天 $7.99，10GB/60天 $64.99，50GB/180天 $169.99",
+          "url": "https://www.gigsky.com/region/esim-in-world"
+        },
+        {
+          "text": "Japan 5GB/30天 $10.29，不限量7天 $24.49",
+          "url": "https://www.gigsky.com/region/esim-in-japan"
+        },
+        {
+          "text": "Asia Pacific 不限量 7天 $22.04",
+          "url": "https://www.gigsky.com/region/esim-in-asia-pacific"
+        },
+        {
+          "text": "GigSky One 月付 25GB/月 $33.99 起",
+          "url": "https://www.gigsky.com/gigsky-one"
+        }
+      ],
+      "note": "价格为第三方近期读官网数据（官网抓取受限）；不限量 3.5GB/天高速后降速",
+      "url": "https://www.gigsky.com/country/esim-in-china",
+      "productUrl": "https://www.gigsky.com/"
+    },
+    {
+      "id": "flexiroam",
+      "name": "Flexiroam",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "中国固定包价低，全球年包",
+      "plans": [
+        {
+          "text": "China 5GB/30天 $12.40，10GB $21.20，50GB $39.20",
+          "url": "https://www.flexiroam.com/shop/esim-china"
+        },
+        {
+          "text": "Global 30GB/360天 $69.90，100GB $149",
+          "url": "https://www.flexiroam.com/shop/esim-global-data-plans"
+        },
+        {
+          "text": "Asia 不限量 30天 $79",
+          "url": "https://www.flexiroam.com/shop/esim-asia-regional-data-plans"
+        }
+      ],
+      "note": "全球包购买后 1 个月内激活；应用内语音已于 2026-01-01 结束",
+      "url": "https://www.flexiroam.com/en-us/shop/china",
+      "productUrl": "https://www.flexiroam.com/"
+    },
+    {
+      "id": "esim-io",
+      "name": "eSIM.io",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "io Balance 按量余额不过期",
+      "plans": [
+        {
+          "text": "China 5GB/30天 $17，10GB $32，20GB $60",
+          "url": "https://esim.io/destinations/esim-china"
+        },
+        {
+          "text": "Japan 5GB/30天 $14.90，10GB $24.90",
+          "url": "https://esim.io/destinations/esim-japan"
+        },
+        {
+          "text": "Global Monthly 25GB/月 $49，不限量 $59/月",
+          "url": "https://esim.io/regions"
+        }
+      ],
+      "note": "中国包无 +86；境外网关不保证所有被墙服务可达；大陆包过境港澳即停",
+      "url": "https://esim.io/destinations/esim-china",
+      "productUrl": "https://esim.io/"
+    },
+    {
+      "id": "sparks",
+      "name": "Sparks",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "美国包有效期长（60–120天）",
+      "plans": [
+        {
+          "text": "USA 5GB/60天 $7.60，10GB $11.60 起，15GB $16.90",
+          "url": "https://sparks.travel/esim/united-states"
+        },
+        {
+          "text": "USA 30GB/90天 $33.20，50GB/120天 $54.90",
+          "url": "https://sparks.travel/esim/united-states"
+        },
+        {
+          "text": "Global Special 含中国 5GB/60天约 $21.99",
+          "url": "https://sparks.travel/esim?tab=global"
+        }
+      ],
+      "note": "固定流量为主；Global Special 渠道标 IP 出口英国",
+      "url": "https://sparks.travel/esim",
+      "productUrl": "https://sparks.travel/esim"
+    },
+    {
+      "id": "klook-esim",
+      "name": "Klook eSIM",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "平台型，日本包常有低价",
+      "plans": [
+        "日本 1GB/7天约 £1.99，5GB/30天约 £7.29",
+        "日本每日1GB/7天约 £6.85",
+        "日本不限量 7天约 £17（10GB/天高速后降 128kbps）"
+      ],
+      "note": "各目的地供应商条款不同，逐商品看；中国包出口未核",
+      "url": "https://www.klook.com/en-GB/activity/109393-japan-esim-high-speed-internet-qr-code-voucher/"
+    },
+    {
+      "id": "club-sim",
+      "name": "Club SIM（csl）",
+      "category": "real",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "香港真 +852，保号最便宜",
+      "plans": [
+        {
+          "text": "本地通话短信组合 HK$28/月（无限本地通话）",
+          "url": "https://www.clubsim.com.hk/en/voicecall"
+        },
+        {
+          "text": "内地/澳门漫游数据 HK$38/1GB/90日",
+          "url": "https://www.clubsim.com.hk/en/roaming"
+        },
+        {
+          "text": "亚洲漫游通行证 HK$15 起/24小时",
+          "url": "https://www.clubsim.com.hk/en/roaming"
+        }
+      ],
+      "note": "365 天内须再买组合保号，约 HK$15–28/年；须实名（护照/通行证）；内地接回拨弱；漫游收短信官方费率未核到",
+      "url": "https://www.clubsim.com.hk/en/voicecall"
+    },
+    {
+      "id": "csl-prepaid",
+      "name": "csl 储值卡",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "香港真 +852，内地可接打回拨",
+      "plans": [
+        "本地储值卡 HK$48（余额48+6GB/30日）",
+        "HK$100 / HK$180 档（18GB/30日）",
+        "任纵横 7日50GB HK$88，15日80GB HK$118",
+        "中港澳365日 2GB HK$30 / 12GB HK$150"
+      ],
+      "note": "行政费 HK$3/30日约 HK$36/年；内地漫游接打 HK$3/分钟；须实名",
+      "url": "https://www.hkcsl.com/tc/csl-local-prepaid-sim-card"
+    },
+    {
+      "id": "3hk-diy",
+      "name": "3HK DIY",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "香港真 +852，大湾区流量向",
+      "plans": [
+        "新卡最低消费 HK$50",
+        "大湾区365日 HK$268：中港澳共用45GB",
+        "本地365日约 HK$120/24GB（第三方整理）"
+      ],
+      "note": "充值 HK$200+ 延 365 天保号；支持支付宝/微信；须实名；转 eSIM HK$28/次",
+      "url": "https://www.three.com.hk/prepaid/DIY/tc/faq/pp01/",
+      "productUrl": "https://www.three.com.hk/prepaid/DIY/tc/"
+    },
+    {
+      "id": "sosim",
+      "name": "SoSIM",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "3 香港网络，大流量便宜但须在港启动",
+      "plans": [
+        "新卡 HK$33：首30日 50GB+1500分钟",
+        "30日 HK$48（2027-01-06起 HK$50）：60GB FUP",
+        "90日 HK$122：120GB FUP"
+      ],
+      "note": "条款要求香港境内启动，大陆远程首开有障碍；默认自动续购须关闭；保号约 HK$200/年充值",
+      "url": "https://www.sosimhk.com/en/guide/esim.html",
+      "productUrl": "https://www.sosimhk.com/en/"
+    },
+    {
+      "id": "cmhk",
+      "name": "中国移动香港 CMHK",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "MySIM 真 +852；旅游卡纯数据别买错",
+      "plans": [
+        "MySIM HK$30 起（支持 eSIM）",
+        "5G MySIM 365天 HK$198 起",
+        "旅游数据 eSIM HK$38/5GB（纯数据无号码）"
+      ],
+      "note": "带号码卡大陆远程首开与保号规则未核到；旅游卡不能收验证码",
+      "url": "https://www.hk.chinamobile.com/upload/onlineshop/2026-06-16/cmhk-prepaid-esim-user-guide-china-macau-hk-20260615.pdf",
+      "productUrl": "https://www.hk.chinamobile.com/tc/home/vas/esim"
+    },
+    {
+      "id": "smartone",
+      "name": "SmarTone 数码通",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "储值卡不支持 eSIM，只有实体卡",
+      "plans": [
+        "HK$65 月用轻量王",
+        "HK$118 全年多用卡（宣传海外免费收 OTP）",
+        "HK$98 中港澳全年通"
+      ],
+      "note": "官方明确储值卡无 eSIM；能拿到实体卡再考虑",
+      "url": "https://www.smartone.com/tc/privileges_and_support/help_desk/eSIM/",
+      "productUrl": "https://www.smartone.com/tc/mobile_and_price_plans/prepaid/index.jsp"
+    },
+    {
+      "id": "ultra-mobile-paygo",
+      "name": "Ultra Mobile PayGo",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1 保号最低价",
+      "plans": [
+        "$3/30天：100分钟+100条短信+100MB",
+        "超额 通话 $0.03/分钟，短信 $0.01/条"
+      ],
+      "note": "约 $36/年+税；大陆漫游收短信 $0.10/条、发 $0.50；实体套装起步后转 eSIM；欠费60天销号",
+      "url": "https://www.ultramobile.com/paygo/"
+    },
+    {
+      "id": "tello",
+      "name": "Tello",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，自定义低价档",
+      "plans": [
+        "$5/30天：300分钟+无限短信",
+        "$10：无限通话短信+2GB",
+        "$15/$20/$25：10GB/20GB/无限流量"
+      ],
+      "note": "约 $60/年起；官方要求美国境内首激活+开 Wi-Fi Calling；海外 Wi-Fi Calling 可收银行 OTP（官方口径）",
+      "url": "https://tello.com/affordable_phone_plans"
+    },
+    {
+      "id": "us-mobile",
+      "name": "US Mobile",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，年付均衡",
+      "plans": [
+        "Custom 纯短信 $6/月",
+        "Light $10/月或 $96/年：无限通话短信+2GB",
+        "Unlimited Starter $25/月或 $270/年"
+      ],
+      "note": "须先在美国境内有使用记录；国际漫游包 $15=1GB+150分钟+150条",
+      "url": "https://www.usmobile.com/blog/cheap-phone-plans/",
+      "productUrl": "https://www.usmobile.com/plans"
+    },
+    {
+      "id": "mint-mobile",
+      "name": "Mint Mobile",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，但大陆 Wi-Fi Calling 禁用",
+      "plans": [
+        "12个月预付：6GB $15/月，17GB $20/月",
+        "Unlimited $30/月（均无限通话短信）"
+      ],
+      "note": "最低 $180/年+税；Wi-Fi Calling 官方明确中国不可用；条款要求主要在美国使用",
+      "url": "https://MintSim.com/phone-plans/12-month-plans",
+      "productUrl": "https://www.mintmobile.com/plans/"
+    },
+    {
+      "id": "visible",
+      "name": "Visible（Verizon）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1 无限量，无保号档",
+      "plans": [
+        "$25/月或 $275/年",
+        "Visible+ $35/月，Pro $45/月"
+      ],
+      "note": "Global Pass 漫游 $10/天；长期境外收短信成本极高，不适合保号",
+      "url": "https://www.visible.com/globalpass",
+      "productUrl": "https://www.visible.com/plans"
+    },
+    {
+      "id": "t-mobile-prepaid",
+      "name": "T-Mobile Prepaid",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，Connect 仅境内",
+      "plans": [
+        {
+          "text": "Connect $15/月 5GB，$25/月 8GB（仅美国境内）",
+          "url": "https://prepaid.t-mobile.com/connect"
+        },
+        {
+          "text": "Prepaid Starter $40/月 15GB",
+          "url": "https://prepaid.t-mobile.com/prepaid-plans"
+        },
+        {
+          "text": "Unlimited $45/月",
+          "url": "https://prepaid.t-mobile.com/prepaid-plans"
+        }
+      ],
+      "note": "大陆漫游收短信未核到，不应预设可用；保号约 $180/年起",
+      "url": "https://prepaid.t-mobile.com/connect"
+    },
+    {
+      "id": "att-prepaid",
+      "name": "AT&T Prepaid",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，大陆 Wi-Fi Calling 禁用",
+      "plans": [
+        "年付 $240/年",
+        "Unlimited 线上 $25/月，Saver $35/月"
+      ],
+      "note": "无保号档；国际包 $40/7天；不适合大陆保号",
+      "url": "https://get.att.com/resources/att-prepaid-plans-how-it-works",
+      "productUrl": "https://www.att.com/prepaid/"
+    },
+    {
+      "id": "giffgaff",
+      "name": "giffgaff（英国）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，保号成本极低",
+      "plans": [
+        "PAYG £6/1GB，£12/25GB，£15/30GB（1个月，英国不限量通话短信）"
+      ],
+      "note": "大陆漫游收短信免费、发 30p/条；每6个月一次收费活动保号，约 £0.60/年；App 内装 eSIM 无二维码",
+      "url": "https://www.giffgaff.com/sim-only/deals/payg-plans/6pound-goodybag",
+      "productUrl": "https://www.giffgaff.com/sim-only/deals/payg-plans"
+    },
+    {
+      "id": "lebara-uk",
+      "name": "Lebara UK",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，须在英国激活",
+      "plans": [
+        "£5/5GB，£10/30GB，£15/50GB（30天）"
+      ],
+      "note": "必须英国激活；官方称部分 Amazon OTP 收不到；大陆收短信免费（需余额）；约 £1.96/年保号",
+      "url": "https://www.lebara.co.uk/en/help/esim.html",
+      "productUrl": "https://www.lebara.co.uk/en/plans.html"
+    },
+    {
+      "id": "lyca-mobile-uk",
+      "name": "Lyca Mobile UK",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，须在英国激活",
+      "plans": [
+        "£5/5GB，£10/30GB（含500MB中国漫游），£15/75GB",
+        "China 套餐 £12.99/60GB"
+      ],
+      "note": "eSIM 必须英国激活；90天无活动停用；大陆收短信是否免费未核到",
+      "url": "https://www.lycamobile.co.uk/en/esim/travel/china/",
+      "productUrl": "https://www.lycamobile.co.uk/en/plans/"
+    },
+    {
+      "id": "vodafone-o2-uk",
+      "name": "Vodafone UK / O2 UK",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44 PAYG eSIM",
+      "plans": [
+        {
+          "text": "Vodafone PAYG Plus £10/15GB 起（30天）",
+          "url": "https://www.vodafone.co.uk/sim-only"
+        },
+        {
+          "text": "O2 Big Bundle £10/8GB，£15/25GB（30天）",
+          "url": "https://www.o2.co.uk/help/products-and-services/pay-as-you-go/pay-as-you-go-plans"
+        }
+      ],
+      "note": "英国地址/卡/首激活要求未核到；大陆漫游收短信未核到；维持套餐约 £120/年",
+      "url": "https://www.o2.co.uk/help/products-and-services/pay-as-you-go/pay-as-you-go-plans"
+    },
+    {
+      "id": "orange-travel",
+      "name": "Orange Travel",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "法国真 +33，欧洲旅行向",
+      "plans": [
+        "欧洲 20GB/14天 $29.99（全球30分钟+200条）",
+        "50GB/30天 $53.99，100GB $82.99",
+        "500GB/90天 $203.99"
+      ],
+      "note": "欧洲内不限量通话短信；30天内须护照实名；大陆不在覆盖内，不适合大陆保号",
+      "url": "https://news.travel.orange.com/en/orange-holiday-europe-esim-plans-pricing",
+      "productUrl": "https://travel.orange.com/en/"
+    },
+    {
+      "id": "mobimatter-bouygues",
+      "name": "MobiMatter · Bouygues",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "法国真 +33 一次性预付",
+      "plans": [
+        "EU 60GB/30天 $40.99",
+        "EU 120GB/30天 $49.99"
+      ],
+      "note": "欧盟不限量通话短信；免 eKYC；不支持充值，不能长期保号；大陆不在覆盖内",
+      "url": "https://mobimatter.com/travel-esim/bouygues-eu-60-gb-unlimited-calls-esim?destination=SE"
+    },
+    {
+      "id": "airalo-discover-plus",
+      "name": "Airalo Discover+",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "带全球号码的旅行包（号码类型未核清）",
+      "plans": [
+        "7天 1GB+10分钟+10条",
+        "30天 3GB+30分钟+30条",
+        "365天 20GB+200分钟+200条"
+      ],
+      "note": "起价口径冲突（官方博客 $15 起）；号码是否 VoIP、续费保号、大陆覆盖均未核到，勿绑重要账号",
+      "url": "https://www.airalo.com/blog/travel-hack-call-and-text-without-roaming-charges",
+      "productUrl": "https://www.airalo.com/discover-esim"
+    },
+    {
+      "id": "germany-aldi-talk",
+      "name": "德国 ALDI TALK / congstar / fraenk",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "德国真 +49，必须实名核验",
+      "plans": [
+        "ALDI TALK €9.99/25GB 起（4周）",
+        "congstar €5/1GB 起（4周）",
+        "fraenk €10/月 25GB"
+      ],
+      "note": "依法 VideoIdent/POSTIDENT 实名；大陆收短信与保号期未核到；持续套餐 €65–130/年",
+      "url": "https://www.aldi-nord.de/unternehmen/presse/pressemitteilungen/neukunden-aktion-bei-aldi-talk-jetzt-doppelt-daten-in-den-unlimited-on-demand-tarifen-sichern.html",
+      "productUrl": "https://www.alditalk.de/"
+    },
+    {
+      "id": "netherlands-simyo",
+      "name": "荷兰 Simyo 等",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "荷兰真 +31，地址门槛高",
+      "plans": [
+        "Simyo 预付 eSIM（须荷兰居住地址+iDEAL 验证）",
+        "Lebara/Lyca NL 约 €10/5–6GB（第三方记录）"
+      ],
+      "note": "无荷兰地址/银行账户基本开不了；大陆收短信未核到",
+      "url": "https://www.simyo.nl/en/esim/binnen-europa",
+      "productUrl": "https://www.simyo.nl/"
+    },
+    {
+      "id": "saily-phone-number",
+      "name": "Saily Phone Number",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国 +1 虚拟号，入站短信免费",
+      "plans": [
+        "号码订阅 $1.99/月（年付折算 $0.99/月起）",
+        "通话+短信包 $0.99 起/30天"
+      ],
+      "note": "需 KYC；官方承认 VoIP、验证不保证；取消后保留30天；你已实测 WhatsApp 被拦",
+      "url": "https://saily.com/blog/how-to-get-a-us-phone-number/",
+      "productUrl": "https://saily.com/phone-number/"
+    },
+    {
+      "id": "numero-virtual-number",
+      "name": "Numero Virtual Number",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "80+国虚拟号，美国 Mobile 相对值得实测",
+      "plans": [
+        "Mobile $3.99–38/月（按国家）",
+        "美国区号号约 $3.49–5/月",
+        "Toll-free $7/月起"
+      ],
+      "note": "仅 Mobile 号能收短信；官方称 WhatsApp 适用但特惠号不保证；先月付实测",
+      "url": "https://www.numeroesim.com/virtual-numbers/usa-special-offers",
+      "productUrl": "https://www.numeroesim.com/virtual-numbers/"
+    },
+    {
+      "id": "yesim-virtual-number",
+      "name": "Yesim Virtual Number",
+      "category": "virtual",
+      "capabilities": [
+        "sms"
+      ],
+      "tagline": "只收短信，OTP 换号/退款兜底",
+      "plans": [
+        "1个月 $6.60 / 3个月 $15.40 / 1年 $39.60"
+      ],
+      "note": "美/英/加/荷4国；不能发短信、基本不能通话（无语音验证码兜底）；余额不足保留7天",
+      "url": "https://yesim.app/virtual-number/"
+    },
+    {
+      "id": "bnesim-virtual-number",
+      "name": "BNESIM Virtual Number",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "多国 DID，首月免费，价格不透明",
+      "plans": [
+        "首个号码首月免费，之后按国家收费（须登录看）",
+        "额外 Caller ID €2/年"
+      ],
+      "note": "入呼无限免费、外呼按分钟；偏国际通话非专为 OTP；WhatsApp/银行不保证",
+      "url": "https://www.bnesim.com/international-phone-numbers/"
+    },
+    {
+      "id": "hushed",
+      "name": "Hushed",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "美/加/英虚拟号，官方不保证验证码",
+      "plans": [
+        "Unlimited 美/加 $6.99/月，$66.99/年",
+        "Prepaid 30天 $7.99（50分钟或150条）",
+        "英国 $9.99/月"
+      ],
+      "note": "官方明确不保证第三方验证码、不免费换号；aloSIM 赠号即此产品",
+      "url": "https://support.hushed.com/hc/en-us/articles/360015503052-Pricing-Packages-What-type-of-plans-are-offered-on-Hushed",
+      "productUrl": "https://hushed.com/pricing/"
+    },
+    {
+      "id": "google-voice",
+      "name": "Google Voice",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "免费但需美国主号开通",
+      "plans": [
+        "个人版 $0（需美国非 VoIP 号验证）",
+        "独立版 Starter $10/月，Standard $20/月"
+      ],
+      "note": "VoIP 号段 WhatsApp/银行常被拒；约3个月不活跃回收，45天内可找回",
+      "url": "https://support.google.com/voice/answer/159519?hl=en&sjid=11512942659871522364-NA#zippy=,your-google-voice-number-was-reclaimed",
+      "productUrl": "https://workspace.google.com/products/voice/"
+    },
+    {
+      "id": "textnow",
+      "name": "TextNow",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "免费档验证码基本收不到",
+      "plans": [
+        "Free $0（广告，无限通话短信）",
+        "Plus $18.99/月，Unlimited $35.99/月"
+      ],
+      "note": "验证码需付费订阅/激活 SIM；免费号不活跃回收；注册限北美",
+      "url": "https://www.textnow.com/wireless"
+    },
+    {
+      "id": "textfree",
+      "name": "TextFree（Pinger）",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "Plus 解锁短代码",
+      "plans": [
+        "Free $0",
+        "Plus $9.99/月（解锁验证码+锁号）"
+      ],
+      "note": "解锁的是接收权限，发码方仍可拒 VoIP；免费号30天须活跃一次",
+      "url": "https://apps.apple.com/ca/app/text-free-second-phone-number/id399355755",
+      "productUrl": "https://www.pinger.com/text-free/"
+    },
+    {
+      "id": "talkatone",
+      "name": "Talkatone",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "官方明说 WhatsApp 不行，大陆不上架",
+      "plans": [
+        "Free $0（无验证码）",
+        "Plus $4.99/月"
+      ],
+      "note": "可下载国家16个不含大陆/香港；直接排除",
+      "url": "https://talkatone.zendesk.com/hc/en-us/articles/360037812412-Whatsapp-PayPal-Facebook-and-Bank-accounts-verification-codes-are-not-arriving-to-my-Talkatone-number",
+      "productUrl": "https://www.talkatone.com/"
+    },
+    {
+      "id": "2ndline",
+      "name": "2ndLine / 2ndlyne",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "同名两产品，官方明说 WhatsApp 不支持",
+      "plans": [
+        "2ndlyne 美/加 $11.99/月，$71.99/年",
+        "Gold $15.99/月"
+      ],
+      "note": "认准开发者；取消后7天宽限；价格偏贵",
+      "url": "https://2ndlyne.com/plans"
+    },
+    {
+      "id": "burner",
+      "name": "Burner",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "不支持短代码，主号门槛",
+      "plans": [
+        "Standard $7.99/月，$47.99/年",
+        "Premium $12.99/月"
+      ],
+      "note": "注册需美/加/澳主号；银行验证码硬伤",
+      "url": "https://www.burnerapp.com/pricing"
+    },
+    {
+      "id": "mysudo",
+      "name": "MySudo",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "便宜隐私向，大陆不上架",
+      "plans": [
+        "SudoGo $1.99/月（1号30分钟100条）",
+        "SudoPro $4.99/月（3号）",
+        "SudoMax $14.99/月（9号无限）"
+      ],
+      "note": "仅8国上架不含大陆；到期保留25天",
+      "url": "https://support.mysudo.com/hc/en-us/articles/360020179513-SudoGo-Plan-Features",
+      "productUrl": "https://mysudo.com/pricing/"
+    },
+    {
+      "id": "dingtone",
+      "name": "Dingtone",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "credits 体系，入站也收费",
+      "plans": [
+        "500 credits $9.99，1000/$18.99",
+        "美国号订阅约 $4.99/月"
+      ],
+      "note": "计费复杂；30天不活跃回收；只适合小额临时试",
+      "url": "https://blog.dingtone.me/en/sign-up-whatsapp-without-phone-number-sim-card/",
+      "productUrl": "https://www.dingtone.me/"
+    },
+    {
+      "id": "iplum-quo",
+      "name": "iPlum / Quo（商务）",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "商务电话系统，个人收码不划算",
+      "plans": [
+        {
+          "text": "iPlum $8.99/月起（年付）",
+          "url": "https://www.iplum.com/pricing"
+        },
+        {
+          "text": "Quo $15/月起（年付）+短信注册费",
+          "url": "https://www.quo.com/pricing"
+        }
+      ],
+      "note": "需企业短信注册；为团队/合规付费，个人跳过",
+      "url": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "redteago",
+      "name": "RedteaGO",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "中国本地价 eSIM，长期套餐多，热点全开",
+      "plans": [
+        {
+          "text": "Mainland China 500MB/7天 $0.95，1GB/30天 $1.80",
+          "url": "https://esim.redteago.com/esim-china"
+        },
+        {
+          "text": "Mainland China 3GB/30天 $4.05，5GB $5.31",
+          "url": "https://esim.redteago.com/esim-china"
+        },
+        {
+          "text": "Mainland China 10GB/60天 $5.85，20GB/90天 $11.16",
+          "url": "https://esim.redteago.com/esim-china"
+        },
+        {
+          "text": "Mainland China 50GB/365天 $26.19，100GB $49.90",
+          "url": "https://esim.redteago.com/esim-china"
+        },
+        {
+          "text": "中国内地+港澳 10GB/60天 $10.90，20GB/90天 $18.90",
+          "url": "https://esim.redteago.com/esim-china-hk-macau"
+        },
+        {
+          "text": "不限量 Basic $0.70/天，Premium $4.90/天",
+          "url": "https://esim.redteago.com/esim-global/data-basic-unlimited-data"
+        }
+      ],
+      "note": "纯流量无号码；官方称中国包可直连 Google/ChatGPT 等，热点全开；中国内地包走中国联通/移动网络；建议出发前安装激活",
+      "url": "https://esim.redteago.com/esim-china"
+    },
+    {
+      "id": "instabridge",
+      "name": "Instabridge",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "App 内按量/本地包，全球 190+ 地，价格低",
+      "plans": [
+        {
+          "text": "Global 1GB/7天 $8，3GB/15天 $20，10GB/30天 $50",
+          "url": "https://store.instabridge.com/mobile-data/global"
+        },
+        {
+          "text": "美国本地 1GB/7天 $2，3GB/15天 $4.50，10GB/30天 $12",
+          "url": "https://store.instabridge.com/mobile-data/united-states"
+        },
+        {
+          "text": "欧洲本地 10GB/30天 约 $12–14（法/德等）",
+          "url": "https://store.instabridge.com/mobile-data/europe"
+        },
+        {
+          "text": "Pay-as-you-go 余额不过期（第三方口径）",
+          "url": "https://store.instabridge.com/mobile-data"
+        }
+      ],
+      "note": "纯流量；需 Instabridge App 安装激活；热点可用；全球包覆盖 127 国（宣传 190+ 含本地包）；客服/安卓 App 口碑一般",
+      "url": "https://store.instabridge.com/mobile-data/global"
+    },
+    {
+      "id": "global-yo",
+      "name": "Global Yo",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "中国包走联通、流量出口新加坡，热点可开",
+      "plans": [
+        {
+          "text": "China 1GB/3天 $5.89（限时 $4.76）",
+          "url": "https://www.globalyo.com/esim/esim-china/"
+        },
+        {
+          "text": "Global Explorer 100：1GB/7天 $6.89，3GB/30天 $12.99",
+          "url": "https://www.globalyo.com/esim/esim-global-explorer-100"
+        },
+        {
+          "text": "Global Explorer 100：5GB/30天 $18.99，10GB/180天 $25.99",
+          "url": "https://www.globalyo.com/esim/esim-global-explorer-100"
+        },
+        {
+          "text": "Global Explorer 100：20GB/365天 $39.99，50GB $69.99，100GB $109.99",
+          "url": "https://www.globalyo.com/esim/esim-global-explorer-100"
+        },
+        {
+          "text": "单国大流量：奥地利 100GB/60天 $35.99 起",
+          "url": "https://www.globalyo.com/esim/esim-austria/"
+        }
+      ],
+      "note": "纯流量无号码；中国包中国联通 4G，热点可开，免 ID；2026-11 实测流量出口新加坡、WhatsApp 可直连；不限量约 3GB/天后降 512kbps（以套餐页为准）；15% YOYO$ 返现",
+      "url": "https://www.globalyo.com/esim/esim-global-explorer-100"
+    },
+    {
+      "id": "sim-local",
+      "name": "Sim Local",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "英国老牌旅行 SIM 商，美/英/欧多运营商可选",
+      "plans": [
+        {
+          "text": "美国 1GB/3天 $4，3GB/7天 $6.50，5GB/30天 $14",
+          "url": "https://www.simlocal.com/plan-selection/united-states"
+        },
+        {
+          "text": "美国 10GB/30天 $22.50，20GB/30天 $37",
+          "url": "https://www.simlocal.com/plan-selection/united-states"
+        },
+        {
+          "text": "美国 18GB/30天 $26.25（Three UK，含漫游）",
+          "url": "https://www.simlocal.com/plan-selection/united-states"
+        },
+        {
+          "text": "美国不限量 5GB/天高速：7天 $25.75，15天 $46.25；10GB/天 15天 $60",
+          "url": "https://www.simlocal.com/plan-selection/united-states"
+        },
+        {
+          "text": "英国/欧洲另有本地套餐（以官网为准）",
+          "url": "https://www.simlocal.com/plan-selection/united-kingdom"
+        }
+      ],
+      "note": "纯流量为主；平台型，多运营商套餐条款各异；部分 Lycamobile 套餐需注册；热点可用；有实体门店与 24/7 客服",
+      "url": "https://www.simlocal.com/plan-selection/united-states"
+    },
+    {
+      "id": "vodafone-travel-esim",
+      "name": "Vodafone Travel eSIM",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "Vodafone 官方旅行数据 eSIM，欧洲 42 国一口价",
+      "plans": [
+        {
+          "text": "欧洲 1GB/7天 $9.5，5GB/10天 $15.5",
+          "url": "https://travel.vodafone.com/our-destinations/europe"
+        },
+        {
+          "text": "欧洲 10GB+10GB/15天 $32，20GB+20GB/30天 $36.5",
+          "url": "https://travel.vodafone.com/our-destinations/europe"
+        },
+        {
+          "text": "欧洲 50GB+50GB/90天 $48，Travel Together 100GB/15天 $58.5",
+          "url": "https://travel.vodafone.com/our-destinations/europe"
+        },
+        {
+          "text": "欧洲不限量 5GB/天高速后 5Mbps：7天 $20.5（25% off，原价 $27）",
+          "url": "https://travel.vodafone.com/our-destinations/europe"
+        },
+        {
+          "text": "中国 3GB/15天 $14.5，5GB/30天 $20，10GB/30天 $33",
+          "url": "https://travel.vodafone.com/our-destinations/china"
+        }
+      ],
+      "note": "纯流量无号码；热点可用；可充值；第三方称购买后 120 天内激活、激活后 90 天有效（以官网条款为准）；土耳其须入境前装好；中国包是否境外出口未核到",
+      "url": "https://travel.vodafone.com/our-destinations/europe"
+    },
+    {
+      "id": "cuniq-esim",
+      "name": "CUniq eSIM（中国联通香港）",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "香港/内地/澳门本地数据，长期包多，须实名",
+      "plans": [
+        {
+          "text": "香港 6GB/3天 HK$18，12GB/7天 HK$26",
+          "url": "https://esim.cuniq.com/en/greater-china/hk-3days-6gb"
+        },
+        {
+          "text": "香港 20GB/30天 HK$49，50GB/180天 HK$67",
+          "url": "https://esim.cuniq.com/en/greater-china/hk-30days-data-20gb"
+        },
+        {
+          "text": "香港 100GB/365天 HK$198，200GB/365天 HK$189（限时）",
+          "url": "https://esim.cuniq.com/en/greater-china/hk-365days-data-100gb"
+        },
+        {
+          "text": "中国内地+港澳 1GB 起，澳门 HK$16 起，亚洲多国 HK$5 起",
+          "url": "https://esim.cuniq.com/en/greater-china/mainland-hk-macau-365day-45gb"
+        }
+      ],
+      "note": "纯流量无号码；香港卡须实名登记；2026-08-01 起新卡须在内地以外激活；官方未说明中国包是否可直连被墙服务，热点未确认；售出不退",
+      "url": "https://esim.cuniq.com/en/greater-china/hk-365days-data-100gb"
+    },
+    {
+      "id": "freedom-mobile-travel-esim",
+      "name": "Freedom Mobile Travel eSIM",
+      "category": "data",
+      "capabilities": [
+        "data"
+      ],
+      "tagline": "加拿大运营商旅行数据 eSIM，一次购买 12 个月有效",
+      "plans": [
+        "1GB / 12 个月 $10（120+ 目的地）",
+        "5GB / 12 个月 $30（约 $6/GB）",
+        "覆盖 120+ 目的地，含美国/欧洲/亚洲等（逐目的地核对）"
+      ],
+      "note": "纯流量无号码；不含通话/短信/Wi-Fi Calling；任何运营商用户可买，无需 Freedom 月租；购买后 12 个月有效，可充值续期；加拿大运营商网络",
+      "url": "https://www.freedommobile.ca/en-CA/travel/travel-esim"
+    },
+    {
+      "id": "google-fi",
+      "name": "Google Fi Wireless",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，Google 出品，200+ 地漫游",
+      "plans": [
+        "Flexible $20/月 + $10/GB（按量）",
+        "Unlimited Essentials $35/月：30GB 高速后 256kbps",
+        "Unlimited Standard $50/月：50GB 高速 + 25GB 热点，含加墨",
+        "Unlimited Premium $65/月：100GB 高速 + 50GB 热点，200+ 地"
+      ],
+      "note": "美国真 +1；须在美国境内激活并主要在美国使用，长期境外可能被停；eSIM 支持 Pixel/iPhone；大陆漫游可用但保号成本高；多线有折扣",
+      "url": "https://fi.google.com/about/plans"
+    },
+    {
+      "id": "red-pocket",
+      "name": "Red Pocket Mobile",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，三大网络可选，年付更便宜",
+      "plans": [
+        "Essentials $10/月或 $100/年：3GB 高速 + 无限通话短信",
+        "Plus $20/月或 $200/年：20GB 高速",
+        "Premium $30/月或 $300/年：50GB 高速 + 10GB 热点",
+        "Global Passport 漫游：Essentials/Plus 100分钟+100条+1GB/周期；Premium 100分钟+100条+10GB/周期"
+      ],
+      "note": "美国真 +1；可选 AT&T/T-Mobile/Verizon 网络；eSIM 结账时选；需美国激活；大陆漫游依赖 Global Passport 覆盖与所选网络，Wi-Fi Calling 未核到",
+      "url": "https://www.redpocket.com/plans"
+    },
+    {
+      "id": "mobilex",
+      "name": "MobileX",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，Verizon 网络，自定义低价套餐",
+      "plans": [
+        "自定义套餐 $3.88/月起（按需选流量/通话/短信）",
+        "Unlimited 10 $14.88/月：10GB 高速 + 10GB 热点",
+        "Unlimited 30 $24.88/月：50GB 高速 + 10GB 热点",
+        "6 个月 10GB 高速 $10/月（促销）"
+      ],
+      "note": "美国真 +1；Verizon 网络；eSIM 支持；含 Wi-Fi Calling；需美国激活；国际漫游/大陆收短信未核到，不适合保号",
+      "url": "https://mymobilex.com/mobilex-plans/"
+    },
+    {
+      "id": "cricket-wireless",
+      "name": "Cricket Wireless",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，AT&T 网络，eSIM 即开",
+      "plans": [
+        "Sensible 10GB $30/月（AutoPay；首月 $35）",
+        "Select Unlimited $35/月（AutoPay；首月 $40）",
+        "Smart Unlimited $45/月（AutoPay；首月 $50）",
+        "Supreme Unlimited $55/月（AutoPay；首月 $60）",
+        "12 个月 Unlimited 预付 $15/月（$180/年）"
+      ],
+      "note": "美国真 +1；AT&T 网络；eSIM 支持；需美国激活；Cricket Passport 国际漫游仅 Smart Unlimited 及以上可加购，是否含中国未核到；不适合大陆保号",
+      "url": "https://www.cricketwireless.com/cell-phone-plans/all-plans"
+    },
+    {
+      "id": "metro-by-t-mobile",
+      "name": "Metro by T-Mobile",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，T-Mobile 网络，BYOD 低价",
+      "plans": [
+        "BYOD Unlimited $25/月（AutoPay；原价 $30/月；新用户前 3 个月 $15/月）",
+        "Unlimited 5G $40/月（AutoPay）",
+        "Unlimited 5G + 8GB 热点 $50/月（AutoPay）",
+        "Unlimited Premium 5G $55/月（AutoPay；首月 $60）"
+      ],
+      "note": "美国真 +1；T-Mobile 网络；eSIM 支持；须在美国境内激活；大陆漫游未核到，不适合保号",
+      "url": "https://www.metrobyt-mobile.com/phone-plans"
+    },
+    {
+      "id": "boost-mobile",
+      "name": "Boost Mobile",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，T-Mobile 网络，$25 无限量",
+      "plans": [
+        "Unlimited $25/月（首 3 个月 $5/月；30GB 高速后降速）",
+        "Global Connection $40/月：40GB 高速 + 全球通话短信 + 1GB 漫游",
+        "Unlimited+ $50/月：40GB 高速 + 热点",
+        "Unlimited Premium $60/月：50GB 高速 + 全球通话短信"
+      ],
+      "note": "美国真 +1；T-Mobile 网络；eSIM 支持；需美国激活；Global Connection 含 1GB 漫游，具体含中国与否未核到；不适合保号",
+      "url": "https://www.boostmobile.com/plans"
+    },
+    {
+      "id": "h2o-wireless",
+      "name": "H2O Wireless",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，AT&T 网络，月付 $20 起",
+      "plans": [
+        "$20/月（AutoPay $18）：10GB 高速 + 2GB 热点",
+        "$30/月（AutoPay $27）：30GB 高速 + 5GB 热点",
+        "$40/月（AutoPay $36）：40GB 高速 + 10GB 热点",
+        "$50/月（AutoPay $45）：60GB 高速 + 15GB 热点",
+        "3/6/12 个月预付低至 $16/月（10GB 12 个月）"
+      ],
+      "note": "美国真 +1；AT&T 网络；eSIM 支持；需美国激活；国际漫游仅指定国家且需 Unlimited 套餐，含中国与否未核到；含国际通话 100+ 国",
+      "url": "https://www.h2owireless.com/plan/monthly"
+    },
+    {
+      "id": "lyca-mobile-us",
+      "name": "Lyca Mobile US",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国真 +1，T-Mobile 网络，eSIM 促销价低",
+      "plans": [
+        "$33 High Data Plan：18GB/30天，6 个月促销折算 $7.50/30天",
+        "$23 Unlimited International：8GB/30天，促销 $15/30天",
+        "Unlimited Pro $59/6个月：无限量（前 50GB 高速），折算 $29.50/30天",
+        "Unlimited Plus $49/9个月：无限量 + 15GB 热点，折算 $18/30天"
+      ],
+      "note": "美国真 +1；T-Mobile 网络；eSIM 支持；需美国激活；含无限国际通话/短信 100 国；大陆漫游未核到；另有中国旅行数据 eSIM（纯流量）",
+      "url": "https://www.lycamobile.us/en/pre-paid-esim/"
+    },
+    {
+      "id": "voxi",
+      "name": "Voxi（英国）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，Vodafone 网络，eSIM 全套餐可选",
+      "plans": [
+        "£10/月：20GB 或 60GB（促销）+ 无限英国通话短信",
+        "£12/月：25GB；£15/月：35GB 或 140GB（促销）",
+        "£20/月：无限社交/音乐/视频流量；£30/月：无限流量",
+        "Global Roaming Extra：8 天 £16（2GB）/ 15 天 £26.60（4GB）"
+      ],
+      "note": "英国真 +44；VodafoneThree 网络；eSIM 须在英国激活后再出境；30 天滚动套餐；含 Wi-Fi Calling；大陆漫游需买 Global Roaming Extra，是否含中国未核到",
+      "url": "https://www.voxi.co.uk/sim-only-plans"
+    },
+    {
+      "id": "smarty",
+      "name": "SMARTY（英国）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，Three 网络，eSIM 月付 £6 起",
+      "plans": [
+        "10GB £6/月，20GB £9/月，60GB £8/月（促销）",
+        "80GB £10/月（促销），100GB £12/月，200GB £17/月",
+        "Unlimited £17/月（促销，原价 £20）",
+        "均含无限英国通话短信 + Wi-Fi Calling，EU 漫游 12GB 公平使用"
+      ],
+      "note": "英国真 +44；Three 网络；eSIM 新老用户可选，扫码+4 位确认码激活；30 天滚动、无年涨；大陆漫游未核到；需英国激活/支付方式未核到",
+      "url": "https://smarty.co.uk/all-plans"
+    },
+    {
+      "id": "three-uk",
+      "name": "Three UK",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，PAYG 数据 eSIM，Go Roam 含中国",
+      "plans": [
+        "40GB Data Pack £10：6GB Go Roam，1 个月",
+        "100GB Data Pack £15：12GB Go Roam",
+        "200GB Data Pack £20：18GB Go Roam",
+        "Unlimited Data Pack £35：30GB Go Roam"
+      ],
+      "note": "英国真 +44；PAYG eSIM 数据包，Go Roam 70+ 地含中国；需英国激活；欧洲 Go Roam 区内可通话短信，大陆以数据为主；通话短信套餐看 Three Your Way",
+      "url": "https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/roaming-esim",
+      "productUrl": "https://www.three.co.uk/pay-as-you-go/payg-data-packs"
+    },
+    {
+      "id": "1pmobile",
+      "name": "1pMobile（英国）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，EE 网络，1p 费率 + 低价月包",
+      "plans": [
+        "30 天包：5GB £5，10GB £8，50GB £10",
+        "75GB £12.50，100GB £15，150GB £17.50，200GB £20",
+        "Unlimited £25/30天（含无限英国通话短信）",
+        "年包：500MB £48，5GB £55，10GB £88，50GB £110，100GB £165",
+        "Classic PAYG：1p/分钟、1p/条、1p/MB"
+      ],
+      "note": "英国真 +44；EE 网络；eSIM 免费，QR 在账户内；含 EU 漫游；eSIM 可在境外激活但取决于当地漫游网络；大陆漫游未核到；适合低用量/保号",
+      "url": "https://1pmobile.com/plans"
+    },
+    {
+      "id": "ctexcel-uk",
+      "name": "CTExcel UK（中国电信英国）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44 + 中国虚拟副号，一卡双号",
+      "plans": [
+        "3GB £4.90/30天（1.5GB 欧洲，500 分钟英国本地）",
+        "22GB £9.90（5GB 欧洲，500 分钟）；50GB £11.90（8GB 欧洲，2000 分钟）",
+        "120GB £14.90（12GB 欧洲，200 分钟打 15 国含中国）",
+        "300GB £19.90（20GB 欧洲 + 150GB 中国流量）",
+        "不限量 £23.90/30天（30GB 欧洲 + 150GB 中国流量）"
+      ],
+      "note": "英国真 +44；EE 网络；eSIM 可选；一卡双号含中国虚拟副号（+86 收短信/来电转接，功能费 £3/月）；中英共享流量；激活后 10 天内须在英国/欧盟使用，否则停号；90 天不充值回收",
+      "url": "https://www.ctexcel.com/uk/"
+    },
+    {
+      "id": "cmlink-uk",
+      "name": "CMLink UK（中国移动英国）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "英国真 +44，EE 网络，可绑中国移动/香港副号",
+      "plans": [
+        "20GB £9/月：500 分钟打 12 地含中国 + 2GB 漫游",
+        "40GB £11/月：1000 分钟打 12 地含中国 + 6GB 漫游",
+        "100GB £15/月：10GB 漫游；300GB £18/月",
+        "Unlimited £24/月：20GB 漫游",
+        "一卡多号：£3/月，可绑中国移动/香港副号或申请虚拟副号收短信"
+      ],
+      "note": "英国真 +44；EE 网络；eSIM 支持；一卡多号需主套餐使用满 1 个月且仍有效，可收中国 App 验证码；需身份核验；大陆漫游未核到；适合中英两地用户",
+      "url": "https://www.cmlink.com/uk/en/"
+    },
+    {
+      "id": "mobal",
+      "name": "Mobal（日本）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "日本真 +81，Docomo 网络，游客/长住均可",
+      "plans": [
+        "Japan Voice eSIM：¥4,950 起 + 月费 ¥1,430 起（1GB–200GB 可选）",
+        "语音+数据月付，流量可结转、可随时改档",
+        "游客纯数据 eSIM：不限量 3 天 ¥1,650 起（邮件交付，无需 ID）"
+      ],
+      "note": "日本真 +81；Docomo 网络；语音 eSIM 须身份核验，eSIM 码邮寄日本地址或自取，不能邮件发码；免费接听/收短信，漫游可免费收 SMS（需开通，仅语音/SMS 无数据漫游）；游客纯数据包无需 ID",
+      "url": "https://www.mobal.com/japan-esims/"
+    },
+    {
+      "id": "sakura-mobile",
+      "name": "Sakura Mobile（日本）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "日本真 +81 / 纯数据，docomo/au 双网，游客可买",
+      "plans": [
+        "游客纯数据：3GB/天 1 天 ¥1,250（含税 ¥1,375）起",
+        "游客不限量：1 天 ¥1,500（含税 ¥1,650）起，热点 2GB",
+        "游客语音+数据：1 天 ¥5,600（含税 ¥6,160）起，含日本号码",
+        "长住：语音+数据 ¥2,980/月起；纯数据 ¥2,480/月起"
+      ],
+      "note": "日本真 +81；docomo/au 网络；语音+数据 eSIM 须当面身份核验；3GB/天 FUP 后降 200kbps；不限量热点 2GB；游客纯数据无需 ID",
+      "url": "https://www.sakuramobile.jp/travel/esim/"
+    },
+    {
+      "id": "povo",
+      "name": "povo（日本）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "日本真 +81，au 网络，0 月租按需买流量",
+      "plans": [
+        "povo2.0：基本费 ¥0，Calls+Data / Data Only 可选",
+        "Japan SIM 游客纯数据：3GB/3天 ¥600，5GB/5天 ¥900",
+        "Japan SIM：10GB/7天 ¥1,430，20GB/30天 ¥2,700",
+        "不限量：6 小时+0.5GB ¥260，3天 ¥1,540，5天 ¥2,510，7天 ¥3,390"
+      ],
+      "note": "日本真 +81；au 网络；povo2.0 需日本手机号/支付方式，Data Only 仅 eSIM；游客可买 Japan SIM 纯数据 eSIM；180 天持续使用有条件；0GB 时 128kbps",
+      "url": "https://povo.jp/en/"
+    },
+    {
+      "id": "public-mobile",
+      "name": "Public Mobile（加拿大）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "加拿大真 +1，Telus 网络，预付 eSIM",
+      "plans": [
+        "$30/月：40GB（4G，含 5GB 促销奖励）",
+        "$35/月：60GB（5G，含 10GB 促销奖励）",
+        "$35/月：40GB 加拿大-美国-墨西哥（5G，含 15GB 促销奖励）",
+        "$40/月：85GB；$45/月：135GB（5G，促销）"
+      ],
+      "note": "加拿大真 +1；Telus 网络；eSIM 支持；预付无合约；需加拿大激活/支付方式未核到；大陆漫游未核到，不适合保号",
+      "url": "https://www.publicmobile.ca/en/plans"
+    },
+    {
+      "id": "amaysim",
+      "name": "Amaysim（澳大利亚）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "澳大利亚真 +61，Optus 网络，eSIM 免费",
+      "plans": [
+        "28 天：15GB $30；42GB $35（首续约促销 $12）",
+        "28 天：80GB $40（促销 $13）；95GB $45（促销 $13）",
+        "28 天：120GB $50（促销 $15）",
+        "纯数据：30GB / 100GB / 365GB 可选"
+      ],
+      "note": "澳大利亚真 +61；Optus 网络；eSIM 免费；预付无合约；含无限澳洲通话短信 + 42 国国际通话；须在澳洲境内激活；大陆漫游未核到，不适合保号",
+      "url": "https://www.amaysim.com.au/sim-plans"
+    },
+    {
+      "id": "simba",
+      "name": "Simba（新加坡）",
+      "category": "real",
+      "capabilities": [
+        "data",
+        "sms",
+        "voice"
+      ],
+      "tagline": "新加坡真 +65，600GB 大流量，eSIM 可选",
+      "plans": [
+        "$10/30天：500GB（新马印泰港）+ 3GB 全球 + 12GB APAC + 500 分钟",
+        "$12/30天：600GB + 8GB 全球 + 18GB APAC + 600 分钟",
+        "$15/30天：600GB + 8GB 全球 + 25GB APAC + 700 分钟",
+        "$18/30天：600GB + 10GB 全球 + 30GB APAC + 800 分钟",
+        "$20/30天：700GB + 12GB 全球 + 50GB APAC + 800 分钟"
+      ],
+      "note": "新加坡真 +65；5G；eSIM 可选；预付卡须到 SIMBA 服务中心/经销商办理并实名（外国护照可）；每证件最多 3 张预付卡；含免费语音漫游；大陆漫游未核到",
+      "url": "https://simba.sg/personal-prepaid"
+    },
+    {
+      "id": "textme-up",
+      "name": "TextMe Up",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "美/加/英/法虚拟号，免费号 + $2.99 无限通话短信",
+      "plans": [
+        "免费号：美/加/英/法号码，免费收发美加及 40 国短信",
+        "Unlimited US/Canada：$2.99/月（无限通话短信）",
+        "号码续期 1 / 3 / 12 个月，可多号切换"
+      ],
+      "note": "VoIP 号段；官方称支持部分公司自动验证短信，不保证全部；免费号有广告/回收规则未核到；重要账号勿只绑",
+      "url": "https://textmeup.zendesk.com/hc/en-us/articles/210894428-What-is-TextMe-Up",
+      "productUrl": "https://www.textmeup.com/"
+    },
+    {
+      "id": "sonetel",
+      "name": "Sonetel",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "89 国虚拟号，$1.79/月起，偏商务通话转发",
+      "plans": [
+        "Basic $0/月：号码 $1.79/月起 + 通话按量",
+        "Premium $13.95/月（年付 $9.95）：含 1 号码 + 40+ 国免费通话",
+        "Business $39.95/月（年付 $29.95）：5 号码 + 更多免费分钟",
+        "SMS-to-email 支持（部分国家双向 SMS）"
+      ],
+      "note": "偏商务/通话转发；89 国号码，仅 14 国支持双向 SMS；官方明确不保证第三方验证码送达；身份验证用途仅限长期持有，批量/短期收码可能封号",
+      "url": "https://sonetel.com/en/prices/"
+    },
+    {
+      "id": "zadarma",
+      "name": "Zadarma",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "110 国虚拟号，$2–6/月，PBX/转发，SMS 需审核",
+      "plans": [
+        "美国/英国/加拿大/法国：$4/月（年付 $2/月）",
+        "澳大利亚 $6/月（年付 $3/月）；以色列 $3/月",
+        "SMS 接收：仅 25+ 国移动号，需预付 3 个月 + 护照/ID 扫描",
+        "通话按量，含云 PBX/转发/录音"
+      ],
+      "note": "偏商务 VoIP；SMS 接收门槛高且不保证第三方验证码；号码覆盖 110 国；需身份验证；不适合临时收码",
+      "url": "https://zadarma.com/en/tariffs/numbers/"
+    },
+    {
+      "id": "sideline",
+      "name": "Sideline",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "美国第二号码，支持 8000+ 短代码验证短信",
+      "plans": [
+        "月付 $14.49；半年 $69.99；年付 $129.99",
+        "无限美国通话短信，支持 8000+ 短代码验证短信",
+        "需已有美国主号/运营商，App 内开通"
+      ],
+      "note": "美国第二号码（Pinger 出品）；官方称支持 8000+ 短代码验证短信，但不保证所有银行/平台；需美国主号；通话走运营商网络而非纯 VoIP（第三方口径）",
+      "url": "https://support.sideline.com/hc/en-us/articles/360016429272-How-much-does-Sideline-cost",
+      "productUrl": "https://www.sideline.com/pricing"
+    },
+    {
+      "id": "tossable-digits",
+      "name": "Tossable Digits",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "美/加虚拟号，支持短代码短信，$7/月起",
+      "plans": [
+        "Pay-as-you-go：$3.49/号码 + $0.12/分钟",
+        "Basic $7/月：1 号码 + 60 分钟 + 无限 SMS + 短代码 SMS",
+        "Advanced $19/月：3 号码 + 400 分钟；Professional $39/月：7 号码 + 1000 分钟",
+        "短代码短信每号含 6 credits/月"
+      ],
+      "note": "美/加号码为主；支持短代码短信（OTP 相对友好）；无限 SMS 不含短代码，短代码用 credits；禁止商业群发；国际转接按国际费率",
+      "url": "https://www.tossabledigits.com/pricing"
+    },
+    {
+      "id": "numberbarn",
+      "name": "NumberBarn",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "号码停放/转发/购买，$2.99/月起，可短信",
+      "plans": [
+        "Park $2.99/月：号码停放",
+        "Call Forwarding $6.99/月：含 600 分钟",
+        "Unlimited Forwarding $19.99/月；Business Line $9.99/月",
+        "短信/MMS：$1/月/号码（App 收发，不支持商业外发）"
+      ],
+      "note": "偏号码保留/转移/转发；短信需额外 $1/月/号码，支持收发 SMS/MMS；不支持商业/营销外发短信；OTP 支持未核到；可免费 Port Away",
+      "url": "https://www.numberbarn.com/pricing"
+    },
+    {
+      "id": "line2",
+      "name": "Line2",
+      "category": "virtual",
+      "capabilities": [
+        "sms",
+        "voice"
+      ],
+      "tagline": "美/加第二号码，$9.99/月无限通话短信",
+      "plans": [
+        "Line2 Unlimited：$9.99/月；年付 $7.99/月（$95.90/年）",
+        "美/加号码，无限美加通话短信",
+        "30 天退款保证，无免费档"
+      ],
+      "note": "VoIP 号段；官方未承诺验证码；适合第二号码/隐私号；不支持大陆号码；重要账号勿只绑",
+      "url": "https://www.line2.com/pricing"
+    }
+  ]
+}
