@@ -49,6 +49,12 @@ for (const task of TASKS) {
   results.push({ ...task, ok, error, seconds })
 }
 
+try {
+  runStep('scripts/sync-data.mjs')
+} catch (err) {
+  console.error(`✗ [sync-data] ${err?.message || String(err)}`)
+}
+
 console.log('\n━━━ 刷新汇总 ━━━')
 for (const r of results) {
   console.log(`  ${r.ok ? '✓' : '✗'} ${r.label.padEnd(14)} ${r.ok ? `${r.seconds}s` : r.error}`)

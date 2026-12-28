@@ -1,12 +1,5 @@
 <script setup lang="ts">
-import esimData from '~~/data/esim/esims.json'
-import esimReport from '~~/data/esim/refresh-report.json'
-import smsData from '~~/data/sms/platforms.json'
-import smsLinks from '~~/data/sms/link-status.json'
-import smsPrices from '~~/data/sms/live-prices.json'
-import vpsData from '~~/data/vps/deals.json'
-import vpsLinks from '~~/data/vps/link-status.json'
-import cardsData from '~~/data/cards/cards.json'
+import portalSummary from '~~/data/portal/summary.json'
 
 useHead({
   title: '出海补给站 · eSIM / 接码 / VPS / 港卡',
@@ -27,7 +20,7 @@ onMounted(() => {
   mounted.value = true
 })
 
-function formatDateTime(iso?: string): string {
+function formatDateTime(iso?: string | null): string {
   if (!iso) return '—'
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return '—'
@@ -42,49 +35,63 @@ function formatDateTime(iso?: string): string {
   }).format(date)
 }
 
-function health(summary: { ok?: number; total?: number } | undefined, fallbackTotal: number): string {
+function health(
+  summary: { ok?: number; total?: number } | null | undefined,
+  fallbackTotal: number,
+): string {
   if (!summary) return '链接待核查'
   const ok = summary.ok ?? 0
   const total = summary.total ?? fallbackTotal
   return `${ok} / ${total} 链接正常`
 }
 
-const latest = [
-  esimReport?.generatedAt,
-  smsLinks?.generatedAt,
-  smsPrices?.generatedAt,
-  vpsLinks?.generatedAt,
-]
-  .filter(Boolean)
-  .sort()
-  .at(-1)
-
-const updatedAt = formatDateTime(latest || new Date().toISOString())
+const updatedAt = formatDateTime(portalSummary.latest || portalSummary.generatedAt)
 const year = new Date().getFullYear()
 
 const esim = {
-  count: esimData.providers.length,
-  health: health(esimReport.summary, esimReport.total ?? esimData.providers.length),
-  date: esimData.meta.lastChecked || esimReport.date || '—',
+  count: portalSummary.esim.count,
+  health: health(portalSummary.esim.health, portalSummary.esim.count),
+  date: portalSummary.esim.date || '—',
 }
 
 const sms = {
-  count: smsData.platforms.length,
-  health: health(smsLinks.summary, smsData.platforms.length),
-  date: formatDateTime(smsLinks.generatedAt || smsPrices.generatedAt),
+  count: portalSummary.sms.count,
+  health: health(portalSummary.sms.health, portalSummary.sms.count),
+  date: formatDateTime(portalSummary.sms.date),
 }
 
 const vps = {
-  count: vpsData.deals.length,
-  health: health(vpsLinks.summary, vpsData.deals.length),
-  date: vpsData.updatedAt || '—',
+  count: portalSummary.vps.count,
+  health: health(portalSummary.vps.health, portalSummary.vps.count),
+  date: portalSummary.vps.date || '—',
 }
 
 const cards = {
-  count: cardsData.cards.length,
-  invites: cardsData.cards.filter((c) => c.inviteCode).length,
-  date: cardsData.meta.lastUpdated || '—',
+  count: portalSummary.cards.count,
+  invites: portalSummary.cards.invites,
+  date: portalSummary.cards.date || '—',
 }
+
+const sitesFlash = ref(false)
+let flashTimer: ReturnType<typeof setTimeout> | undefined
+
+function browseAll() {
+  const el = document.getElementById('sites')
+  if (!el) return
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  sitesFlash.value = false
+  requestAnimationFrame(() => {
+    sitesFlash.value = true
+  })
+  if (flashTimer) clearTimeout(flashTimer)
+  flashTimer = setTimeout(() => {
+    sitesFlash.value = false
+  }, 1300)
+}
+
+onBeforeUnmount(() => {
+  if (flashTimer) clearTimeout(flashTimer)
+})
 </script>
 
 <template>
@@ -160,7 +167,7 @@ const cards = {
             eSIM 流量、接码号码、便宜 VPS、港卡 / 国际卡与 U 卡——出海路上需要的，一站备齐。
           </p>
           <div class="hero-actions">
-            <a class="hero-btn" href="#sites">
+            <a class="hero-btn" href="#sites" @click.prevent="browseAll">
               浏览全部工具
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 5v14M6 13l6 6 6-6" />
@@ -173,7 +180,7 @@ const cards = {
         <div class="hero-visual">
           <div class="hero-glow" aria-hidden="true"></div>
           <div class="tiles">
-            <NuxtLink class="tile tile-esim" to="/esim">
+            <NuxtLink class="tile tile-esim" to="/esim" prefetch-on="interaction">
               <span class="tile-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="12" cy="12" r="9" />
@@ -188,7 +195,7 @@ const cards = {
               </span>
             </NuxtLink>
 
-            <NuxtLink class="tile tile-sms" to="/sms">
+            <NuxtLink class="tile tile-sms" to="/sms" prefetch-on="interaction">
               <span class="tile-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" />
@@ -201,7 +208,7 @@ const cards = {
               </span>
             </NuxtLink>
 
-            <NuxtLink class="tile tile-vps" to="/vps">
+            <NuxtLink class="tile tile-vps" to="/vps" prefetch-on="interaction">
               <span class="tile-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="3" y="4" width="18" height="7" rx="2" />
@@ -215,7 +222,7 @@ const cards = {
               </span>
             </NuxtLink>
 
-            <NuxtLink class="tile tile-cards" to="/cards">
+            <NuxtLink class="tile tile-cards" to="/cards" prefetch-on="interaction">
               <span class="tile-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="2.5" y="5" width="19" height="14" rx="3" />
@@ -232,8 +239,8 @@ const cards = {
         </div>
       </section>
 
-      <section id="sites" class="grid" aria-label="站点入口">
-        <NuxtLink class="card card-esim" to="/esim">
+      <section id="sites" class="grid" :class="{ 'sites-flash': sitesFlash }" aria-label="站点入口">
+        <NuxtLink class="card card-esim" to="/esim" prefetch-on="interaction">
           <div class="card-top">
             <span class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -259,7 +266,7 @@ const cards = {
           </span>
         </NuxtLink>
 
-        <NuxtLink class="card card-sms" to="/sms">
+        <NuxtLink class="card card-sms" to="/sms" prefetch-on="interaction">
           <div class="card-top">
             <span class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -283,7 +290,7 @@ const cards = {
           </span>
         </NuxtLink>
 
-        <NuxtLink class="card card-vps" to="/vps">
+        <NuxtLink class="card card-vps" to="/vps" prefetch-on="interaction">
           <div class="card-top">
             <span class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -308,7 +315,7 @@ const cards = {
           </span>
         </NuxtLink>
 
-        <NuxtLink class="card card-cards" to="/cards">
+        <NuxtLink class="card card-cards" to="/cards" prefetch-on="interaction">
           <div class="card-top">
             <span class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -364,7 +371,6 @@ const cards = {
       color-mix(in srgb, var(--apple-purple) 10%, transparent),
       transparent 70%
     );
-  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -630,15 +636,16 @@ h1 {
 
 .hero-glow {
   position: absolute;
-  inset: -36px -28px;
+  inset: -48px -36px;
   z-index: 0;
   background:
-    radial-gradient(200px 170px at 18% 18%, color-mix(in srgb, var(--apple-blue) 30%, transparent), transparent 70%),
-    radial-gradient(200px 170px at 86% 22%, color-mix(in srgb, var(--apple-green) 24%, transparent), transparent 70%),
-    radial-gradient(200px 170px at 16% 84%, color-mix(in srgb, var(--apple-orange) 26%, transparent), transparent 70%),
-    radial-gradient(200px 170px at 86% 86%, color-mix(in srgb, var(--apple-purple) 28%, transparent), transparent 70%);
-  filter: blur(30px);
-  opacity: 0.85;
+    radial-gradient(260px 210px at 18% 18%, color-mix(in srgb, var(--apple-blue) 30%, transparent), transparent 70%),
+    radial-gradient(260px 210px at 86% 22%, color-mix(in srgb, var(--apple-green) 24%, transparent), transparent 70%),
+    radial-gradient(260px 210px at 16% 84%, color-mix(in srgb, var(--apple-orange) 26%, transparent), transparent 70%),
+    radial-gradient(260px 210px at 86% 86%, color-mix(in srgb, var(--apple-purple) 28%, transparent), transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 42%, transparent 100%);
+  mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 42%, transparent 100%);
+  opacity: 0.9;
   pointer-events: none;
 }
 
@@ -657,9 +664,7 @@ h1 {
   gap: 11px;
   padding: 14px;
   border-radius: 18px;
-  background: color-mix(in srgb, var(--apple-bg-elevated) 80%, transparent);
-  backdrop-filter: blur(18px) saturate(160%);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  background: color-mix(in srgb, var(--apple-bg-elevated) 90%, transparent);
   border: 0.5px solid color-mix(in srgb, var(--apple-label) 8%, transparent);
   box-shadow: var(--apple-shadow-1);
   transition:
@@ -741,6 +746,14 @@ h1 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 14px;
+  scroll-margin-top: 72px;
+}
+
+.grid.sites-flash .card {
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--accent) 50%, transparent),
+    var(--apple-shadow-2);
 }
 
 .card {

@@ -39,7 +39,8 @@
 │  ├─ esim/                 # esims.json / guides.json / referrals.json / refresh-report.json
 │  ├─ sms/                  # platforms.json / link-status.json / live-prices.json / referrals.json
 │  ├─ vps/                  # deals.json / link-status.json / referrals.json
-│  └─ cards/                # cards.json（港卡 / 国际卡 / 邀请码，人工维护）
+│  ├─ cards/                # cards.json（港卡 / 国际卡 / 邀请码，人工维护）
+│  └─ portal/               # summary.json（门户统计摘要，sync-data 生成）
 ├─ public/                  # favicon、manifest、robots、_headers、.nojekyll、data/（构建前同步）
 ├─ scripts/
 │  ├─ refresh-esim.mjs      # eSIM 链接核查
@@ -48,7 +49,7 @@
 │  ├─ refresh-all.mjs       # 统一刷新 eSIM / 接码 / VPS 数据
 │  ├─ validate-data.mjs     # 统一校验各页面的数据
 │  ├─ validate-cards.mjs    # 校验港卡 / 国际卡数据
-│  ├─ sync-data.mjs         # 把 data/sms/*.json 同步到 public/data 供运行时拉取
+│  ├─ sync-data.mjs         # 同步 data/sms 到 public/data，并生成门户 summary.json
 │  ├─ build-vps-data.mjs    # 从 legacy/vps-summary.html 重新提取 VPS 数据
 │  └─ preview.mjs           # 本地预览 .output/public
 ├─ legacy/                  # 三个旧版单文件 HTML（仅作对照）
