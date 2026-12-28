@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 统一校验三个站点的数据文件。
+ * 统一校验各站点的数据文件。
  */
 import { spawnSync } from 'node:child_process'
 import { dirname, resolve } from 'node:path'

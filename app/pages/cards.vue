@@ -2,7 +2,7 @@
 import { CATEGORY_KEYS } from '~/lib/cards/catalog'
 import type { CardCategory } from '~/lib/types/cards'
 
-const title = '港卡 / 国际卡汇总 · 出海三件套'
+const title = '港卡 / 国际卡汇总 · 出海补给站'
 const description =
   '港卡、虚拟银行、新加坡卡、国内 0 年费国际卡与 U 卡汇总：含邀请码、开户条件、管理费要点与官网来源。'
 

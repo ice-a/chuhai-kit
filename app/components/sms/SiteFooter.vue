@@ -14,7 +14,7 @@
             <a v-for="item in SITE.nav" :key="item.href" :href="item.href" class="hover:text-ink">
               {{ item.label }}
             </a>
-            <NuxtLink to="/" class="hover:text-ink">出海三件套</NuxtLink>
+            <NuxtLink to="/" class="hover:text-ink">出海补给站</NuxtLink>
           </nav>
           <a
             href="#top"

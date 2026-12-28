@@ -9,12 +9,12 @@ import vpsLinks from '~~/data/vps/link-status.json'
 import cardsData from '~~/data/cards/cards.json'
 
 useHead({
-  title: '出海三件套 · eSIM / 接码平台 / VPS / 港卡',
+  title: '出海补给站 · eSIM / 接码 / VPS / 港卡',
   meta: [
     {
       name: 'description',
       content:
-        '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总与港卡 / 国际卡汇总的统一入口，每天自动核查链接与价格并更新。',
+        '出海补给站：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总与港卡 / 国际卡汇总的统一入口，每天自动核查链接与价格并更新。',
     },
   ],
 })
@@ -94,14 +94,14 @@ const cards = {
         <span class="brand">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="m12 3 9 5-9 5-9-5 9-5Z" />
-              <path d="m3 12 9 5 9-5" />
-              <path d="m3 16 9 5 9-5" />
+              <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
+              <path d="m3 8 9 5 9-5" />
+              <path d="M12 13v8" />
             </svg>
           </span>
           <span class="brand-text">
-            <span class="brand-name">出海三件套</span>
-            <span class="brand-sub">CHUHAI KIT</span>
+            <span class="brand-name">出海补给站</span>
+            <span class="brand-sub">CHUHAI SUPPLY</span>
           </span>
         </span>
         <div class="nav-actions">
@@ -148,19 +148,91 @@ const cards = {
 
     <main class="page">
       <section class="hero">
-        <span class="eyebrow">
-          <span class="pulse" aria-hidden="true"></span>
-          每日自动更新
-          <span class="sep" aria-hidden="true">·</span>
-          <time>{{ updatedAt }}</time>
-        </span>
-        <h1>出海<span class="grad">三件套</span></h1>
-        <p class="sub">
-          eSIM 流量、接码号码、便宜 VPS，外加港卡 / 国际卡与 U 卡：统一入口，每天自动核查链接与公开价格并部署。
-        </p>
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="pulse" aria-hidden="true"></span>
+            每日 06:00 自动更新
+            <span class="sep" aria-hidden="true">·</span>
+            <time>{{ updatedAt }}</time>
+          </span>
+          <h1>出海<span class="grad">补给站</span></h1>
+          <p class="sub">
+            eSIM 流量、接码号码、便宜 VPS、港卡 / 国际卡与 U 卡——出海路上需要的，一站备齐。
+          </p>
+          <div class="hero-actions">
+            <a class="hero-btn" href="#sites">
+              浏览全部工具
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M6 13l6 6 6-6" />
+              </svg>
+            </a>
+            <span class="hero-note">4 个分类 · 一站备齐</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="tiles">
+            <NuxtLink class="tile tile-esim" to="/esim">
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18" />
+                  <path d="M12 3a14 14 0 0 1 0 18" />
+                  <path d="M12 3a14 14 0 0 0 0 18" />
+                </svg>
+              </span>
+              <span class="tile-text">
+                <b>eSIM 流量</b>
+                <small>{{ esim.count }} 家服务商</small>
+              </span>
+            </NuxtLink>
+
+            <NuxtLink class="tile tile-sms" to="/sms">
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" />
+                  <path d="M8 9h8M8 13h5" />
+                </svg>
+              </span>
+              <span class="tile-text">
+                <b>接码号码</b>
+                <small>{{ sms.count }} 家平台</small>
+              </span>
+            </NuxtLink>
+
+            <NuxtLink class="tile tile-vps" to="/vps">
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="7" rx="2" />
+                  <rect x="3" y="13" width="18" height="7" rx="2" />
+                  <path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6" />
+                </svg>
+              </span>
+              <span class="tile-text">
+                <b>便宜 VPS</b>
+                <small>{{ vps.count }} 家商家</small>
+              </span>
+            </NuxtLink>
+
+            <NuxtLink class="tile tile-cards" to="/cards">
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="5" width="19" height="14" rx="3" />
+                  <path d="M2.5 10h19" />
+                  <path d="M6.5 15h4" />
+                </svg>
+              </span>
+              <span class="tile-text">
+                <b>港卡 / 国际卡</b>
+                <small>{{ cards.count }} 张卡</small>
+              </span>
+            </NuxtLink>
+          </div>
+        </div>
       </section>
 
-      <section class="grid" aria-label="站点入口">
+      <section id="sites" class="grid" aria-label="站点入口">
         <NuxtLink class="card card-esim" to="/esim">
           <div class="card-top">
             <span class="icon" aria-hidden="true">
@@ -264,7 +336,7 @@ const cards = {
 
       <footer>
         <span>每日 06:00（北京时间）自动刷新数据并重新部署 · 信息仅供参考，以各官网为准</span>
-        <span>© {{ year }} 出海三件套</span>
+        <span>© {{ year }} 出海补给站</span>
       </footer>
     </main>
   </div>
@@ -281,11 +353,17 @@ const cards = {
   line-height: 1.6;
   color: var(--apple-label);
   background-color: var(--apple-bg);
-  background-image: radial-gradient(
-    1100px 520px at 50% -260px,
-    color-mix(in srgb, var(--apple-blue) 9%, transparent),
-    transparent 70%
-  );
+  background-image:
+    radial-gradient(
+      900px 480px at 12% -10%,
+      color-mix(in srgb, var(--apple-blue) 12%, transparent),
+      transparent 70%
+    ),
+    radial-gradient(
+      820px 460px at 92% 0%,
+      color-mix(in srgb, var(--apple-purple) 10%, transparent),
+      transparent 70%
+    );
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -349,8 +427,8 @@ const cards = {
   flex: none;
   border-radius: 9px;
   color: #fff;
-  background: linear-gradient(180deg, #4da2ff 0%, #007aff 100%);
-  box-shadow: 0 4px 12px -4px rgba(0, 122, 255, 0.55);
+  background: linear-gradient(180deg, #5ac8fa 0%, #007aff 55%, #5856d6 100%);
+  box-shadow: 0 4px 12px -4px rgba(88, 86, 214, 0.55);
 }
 
 .brand-mark svg {
@@ -440,12 +518,19 @@ const cards = {
   width: 100%;
   max-width: 1080px;
   margin-inline: auto;
-  padding: clamp(40px, 6vw, 72px) clamp(16px, 3vw, 28px) 40px;
+  padding: clamp(36px, 5vw, 64px) clamp(16px, 3vw, 28px) 40px;
 }
 
 .hero {
-  text-align: center;
-  margin-bottom: clamp(28px, 5vw, 44px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 56px);
+  margin-bottom: clamp(36px, 5vw, 56px);
+}
+
+.hero-copy {
+  min-width: 0;
 }
 
 .eyebrow {
@@ -473,26 +558,183 @@ const cards = {
 }
 
 h1 {
-  margin-top: 20px;
-  font-size: clamp(36px, 6vw, 54px);
-  line-height: 1.08;
+  margin-top: 18px;
+  font-size: clamp(40px, 6.4vw, 64px);
+  line-height: 1.05;
   font-weight: 700;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.035em;
 }
 
 .grad {
-  background: linear-gradient(100deg, var(--apple-blue) 0%, var(--apple-indigo) 100%);
+  background: linear-gradient(100deg, var(--apple-blue) 0%, var(--apple-indigo) 52%, var(--apple-purple) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .sub {
-  max-width: 620px;
-  margin: 16px auto 0;
+  max-width: 480px;
+  margin: 16px 0 0;
   color: var(--apple-label-2);
   font-size: clamp(14px, 1.5vw, 16px);
-  line-height: 1.65;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-top: 26px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: var(--apple-blue);
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 600;
+  box-shadow: 0 10px 22px -10px color-mix(in srgb, var(--apple-blue) 75%, transparent);
+  transition:
+    transform 0.16s ease,
+    box-shadow 0.16s ease,
+    filter 0.16s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+  box-shadow: 0 14px 26px -10px color-mix(in srgb, var(--apple-blue) 80%, transparent);
+}
+
+.hero-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.hero-note {
+  color: var(--apple-label-3);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.hero-visual {
+  position: relative;
+  min-width: 0;
+}
+
+.hero-glow {
+  position: absolute;
+  inset: -36px -28px;
+  z-index: 0;
+  background:
+    radial-gradient(200px 170px at 18% 18%, color-mix(in srgb, var(--apple-blue) 30%, transparent), transparent 70%),
+    radial-gradient(200px 170px at 86% 22%, color-mix(in srgb, var(--apple-green) 24%, transparent), transparent 70%),
+    radial-gradient(200px 170px at 16% 84%, color-mix(in srgb, var(--apple-orange) 26%, transparent), transparent 70%),
+    radial-gradient(200px 170px at 86% 86%, color-mix(in srgb, var(--apple-purple) 28%, transparent), transparent 70%);
+  filter: blur(30px);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.tiles {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tile {
+  --tile-accent: var(--apple-blue);
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--apple-bg-elevated) 80%, transparent);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 0.5px solid color-mix(in srgb, var(--apple-label) 8%, transparent);
+  box-shadow: var(--apple-shadow-1);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.tile:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--apple-shadow-2);
+}
+
+.tile:nth-child(even) {
+  margin-top: 18px;
+}
+
+.tile-esim {
+  --tile-accent: var(--apple-blue);
+}
+
+.tile-sms {
+  --tile-accent: var(--apple-green);
+}
+
+.tile-vps {
+  --tile-accent: var(--apple-orange);
+}
+
+.tile-cards {
+  --tile-accent: var(--apple-purple);
+}
+
+.tile-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 11px;
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--tile-accent) 78%, #fff) 0%,
+    var(--tile-accent) 100%
+  );
+  box-shadow: 0 6px 14px -6px color-mix(in srgb, var(--tile-accent) 65%, transparent);
+}
+
+.tile-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.tile-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.tile-text b {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tile-text small {
+  margin-top: 2px;
+  color: var(--apple-label-3);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .grid {
@@ -668,6 +910,55 @@ footer {
   gap: 8px 20px;
   color: var(--apple-label-3);
   font-size: 12px;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .sub {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 440px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .tile {
+    padding: 12px;
+    gap: 9px;
+    border-radius: 16px;
+  }
+
+  .tile-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+
+  .tile-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .tile-text b {
+    font-size: 13px;
+  }
+
+  .tile-text small {
+    font-size: 11px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

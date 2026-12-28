@@ -1,4 +1,4 @@
-# 出海三件套（eSIM / 接码平台 / VPS / 港卡）
+# 出海补给站（eSIM / 接码平台 / VPS / 港卡）
 
 一个 Nuxt 4 静态站点，把几个汇总页面合并在一起，统一维护、每天定时更新：
 
@@ -45,7 +45,7 @@
 │  ├─ refresh-esim.mjs      # eSIM 链接核查
 │  ├─ refresh-sms.mjs       # 接码链接核查 + 实时价格
 │  ├─ refresh-vps.mjs       # VPS 链接核查
-│  ├─ refresh-all.mjs       # 统一刷新三个页面
+│  ├─ refresh-all.mjs       # 统一刷新 eSIM / 接码 / VPS 数据
 │  ├─ validate-data.mjs     # 统一校验各页面的数据
 │  ├─ validate-cards.mjs    # 校验港卡 / 国际卡数据
 │  ├─ sync-data.mjs         # 把 data/sms/*.json 同步到 public/data 供运行时拉取
@@ -66,7 +66,7 @@ pnpm install          # 安装依赖
 pnpm dev              # 本地开发 http://localhost:3000
 pnpm build            # 静态生成到 .output/public（会先同步 sms 数据到 public/data）
 pnpm preview          # 本地预览 .output/public（http://127.0.0.1:4173）
-pnpm refresh          # 手动刷新三个页面的数据
+pnpm refresh          # 手动刷新 eSIM / 接码 / VPS 的数据
 pnpm validate         # 校验各页面的数据
 pnpm typecheck        # 类型检查
 ```
@@ -75,7 +75,7 @@ pnpm typecheck        # 类型检查
 
 `.github/workflows/daily.yml` 每天 **北京时间 06:00**（`0 22 * * *` UTC）自动执行，也可以在 Actions 页面手动触发：
 
-1. `pnpm refresh` 依次刷新三个页面数据：
+1. `pnpm refresh` 依次刷新 eSIM / 接码 / VPS 数据：
    - eSIM：核查 88 家官网链接（状态码、跳转、标题变化）→ 更新 `data/esim/esims.json` 的 `lastChecked` 与 `data/esim/refresh-report.json`
    - 接码：核查 172 家平台链接 + 抓取 5SIM / OnlineSim 公开实时价格 → 更新 `data/sms/link-status.json`、`data/sms/live-prices.json`
    - VPS：核查 99 家商家官网链接 → 更新 `data/vps/link-status.json`
@@ -103,7 +103,7 @@ pnpm typecheck        # 类型检查
 
 ## 推广码 / 推广链接
 
-三个页面都支持在各自 `data/*/referrals.json` 里配置推广码 / 推广链接（key 分别是服务商 `id`、平台 `id`、商家 `name`）：
+各页面都支持在各自 `data/*/referrals.json` 里配置推广码 / 推广链接（key 分别是服务商 `id`、平台 `id`、商家 `name`）：
 
 - `data/esim/referrals.json`
 - `data/sms/referrals.json`
@@ -111,14 +111,14 @@ pnpm typecheck        # 类型检查
 
 填 `url`（你的推广链接）或 `code` + `codeParam`（自动拼到链接后，如 `?ref=你的推广码`）即可；启用后卡片显示「专属优惠」徽标、推广码复制和「使用推广链接」按钮，套餐 / 价格条目也会变成可点击链接并携带推广码跳转。
 
-点击条目时的跳转规则（三个页面一致）：
+点击条目时的跳转规则（各页面一致）：
 
 1. 条目自带 `url` → 跳该条目的商品页；
 2. 否则用所属服务商 / 商家 / 平台的 `productUrl`（商品页）；
 3. 都没有时回退到 `url`（官网 / 来源页）；
 4. 若推广配置了 `code` + `codeParam`，会在上述商品页链接后自动拼上 `?codeParam=code`；`url` 推广链接用于卡片上的「使用推广链接」按钮（以及没有商品页时的回退）。
 
-### 推广码写法（三个页面通用）
+### 推广码写法（各页面通用）
 
 - `url` 填你的推广/联盟链接，非空即视为「已启用」；也可以写带 `{code}` 占位符的模板，如 `https://example.com/?ref={code}`，构建时用 `code` 替换。
 - 只有推广码、没有现成链接：填 `code` + `codeParam`（参数名，如 `ref`、`aff`、`referral_code`），站点会自动在商品页链接后拼上 `?codeParam=code`。
@@ -129,7 +129,7 @@ pnpm typecheck        # 类型检查
 
 ## 商品链接（点击条目跳转到该商品）
 
-三个页面的套餐 / 价格条目都支持跳转到「该商品」的页面，而不是只跳服务商首页：
+各页面的套餐 / 价格条目都支持跳转到「该商品」的页面，而不是只跳服务商首页：
 
 - 服务商 / 商家 / 平台级：可选字段 `productUrl`，填该商家商品页 / 定价页 / 下单页；不填时回退到 `url`（官网 / 来源页）。
 - 条目级：`plans` / `highlights` 的每一项可以是纯字符串，也可以是 `{ "text": "套餐文案", "url": "该套餐的商品页" }`；条目 `url` 优先于 `productUrl`。

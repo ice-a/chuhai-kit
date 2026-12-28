@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 统一刷新三个站点的数据：
+ * 统一刷新 eSIM / 接码 / VPS 三个站点的数据：
  *   1. eSIM 全网汇总：链接核查 → data/esim/esims.json + data/esim/refresh-report.json
  *   2. 接码雷达：链接核查 + 实时价格 → data/sms/link-status.json + data/sms/live-prices.json，并同步到 public/data
  *   3. 便宜 VPS 全网汇总：链接核查 → data/vps/link-status.json

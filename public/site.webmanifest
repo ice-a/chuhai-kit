@@ -1,7 +1,7 @@
 {
-  "name": "出海三件套 · eSIM / 接码平台 / VPS",
-  "short_name": "出海三件套",
-  "description": "出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与公开价格并更新。",
+  "name": "出海补给站 · eSIM / 接码 / VPS / 港卡",
+  "short_name": "出海补给站",
+  "description": "出海补给站：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总与港卡 / 国际卡汇总的统一入口，每天自动核查链接与公开价格并更新。",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f2f2f7",
