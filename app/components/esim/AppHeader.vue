@@ -14,10 +14,6 @@ const checkTitle = computed(() => {
   return `最近核查：${formatDateTime(props.lastRefreshAt)}（Asia/Shanghai）`
 })
 
-function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: 'smooth' })
-}
-
 onMounted(() => {
   mounted.value = true
 })
@@ -26,23 +22,23 @@ onMounted(() => {
 <template>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="brand" aria-label="eSIM 全网汇总 首页" @click.prevent="scrollToTop">
-        <span class="brand-mark">
-          <EsimAppIcon name="wifi" />
+      <NuxtLink class="brand" to="/" aria-label="返回出海补给站首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
+            <path d="m3 8 9 5 9-5" />
+            <path d="M12 13v8" />
+          </svg>
         </span>
         <span class="brand-text">
-          <strong>eSIM 全网汇总</strong>
-          <small>流量 · 短信 · 通话</small>
+          <strong>出海补给站</strong>
+          <small>CHUHAI SUPPLY</small>
         </span>
-      </a>
+      </NuxtLink>
 
       <SiteSwitcher current="esim" />
 
       <div class="header-actions">
-        <NuxtLink class="portal-link" to="/" title="返回出海补给站首页">
-          <EsimAppIcon name="layers" />
-          <span>出海补给站</span>
-        </NuxtLink>
         <span class="check-pill" :title="checkTitle">
           <span class="pulse-dot" aria-hidden="true"></span>
           <span class="check-label">每日自动核查</span>
@@ -99,9 +95,13 @@ onMounted(() => {
   flex: none;
   border-radius: 9px;
   color: #fff;
-  font-size: 18px;
-  background: linear-gradient(180deg, #4da2ff 0%, #007aff 100%);
-  box-shadow: 0 4px 12px -4px rgba(0, 122, 255, 0.55);
+  background: linear-gradient(180deg, #5ac8fa 0%, #007aff 55%, #5856d6 100%);
+  box-shadow: 0 4px 12px -4px rgba(88, 86, 214, 0.55);
+}
+
+.brand-mark svg {
+  width: 18px;
+  height: 18px;
 }
 
 .brand-text {
@@ -119,9 +119,11 @@ onMounted(() => {
 }
 
 .brand-text small {
-  font-size: 11px;
+  margin-top: 2px;
+  font-size: 9px;
+  font-weight: 600;
   color: var(--text-3);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.18em;
   white-space: nowrap;
 }
 
@@ -132,7 +134,6 @@ onMounted(() => {
   flex: none;
 }
 
-.portal-link,
 .check-pill {
   display: inline-flex;
   align-items: center;
@@ -148,15 +149,6 @@ onMounted(() => {
   transition:
     color 0.16s ease,
     background 0.16s ease;
-}
-
-.portal-link:hover {
-  color: var(--text);
-  background: color-mix(in srgb, var(--text) 10%, transparent);
-}
-
-.portal-link .app-icon {
-  font-size: 14px;
 }
 
 .pulse-dot {
@@ -179,17 +171,8 @@ onMounted(() => {
 }
 
 @media (max-width: 640px) {
-  .brand-text small {
-    display: none;
-  }
   .check-pill {
     display: none;
-  }
-  .portal-link span {
-    display: none;
-  }
-  .portal-link {
-    padding: 0 10px;
   }
 }
 </style>

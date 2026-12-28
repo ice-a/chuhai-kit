@@ -19,10 +19,6 @@ function statIcon(key: string): string {
   return ICONS[key] ?? ICONS.all ?? ''
 }
 
-function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: 'smooth' })
-}
-
 onMounted(() => {
   mounted.value = true
 })
@@ -32,19 +28,21 @@ onMounted(() => {
   <header class="site-head">
     <div class="nav">
       <div class="nav-in">
-        <a class="brand" href="#top" aria-label="便宜 VPS 全网汇总 首页" @click.prevent="scrollToTop">
+        <NuxtLink class="brand" to="/" aria-label="返回出海补给站首页">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="7" rx="2" />
-              <rect x="3" y="13" width="18" height="7" rx="2" />
-              <path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6" />
+              <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
+              <path d="m3 8 9 5 9-5" />
+              <path d="M12 13v8" />
             </svg>
           </span>
-          <span class="brand-name">便宜 VPS 汇总</span>
-        </a>
+          <span class="brand-text">
+            <span class="brand-name">出海补给站</span>
+            <span class="brand-sub">CHUHAI SUPPLY</span>
+          </span>
+        </NuxtLink>
         <SiteSwitcher current="vps" />
         <div class="nav-actions">
-          <NuxtLink class="nav-link" to="/" title="返回出海补给站首页">出海补给站</NuxtLink>
           <button
             class="icon-btn"
             type="button"

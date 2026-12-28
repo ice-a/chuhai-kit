@@ -22,10 +22,6 @@ function statIcon(key: string): string {
   return ICONS[key] ?? ICONS.all ?? ''
 }
 
-function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: 'smooth' })
-}
-
 onMounted(() => {
   mounted.value = true
 })
@@ -35,19 +31,21 @@ onMounted(() => {
   <header class="site-head">
     <div class="nav">
       <div class="nav-in">
-        <a class="brand" href="#top" aria-label="港卡 / 国际卡汇总 首页" @click.prevent="scrollToTop">
+        <NuxtLink class="brand" to="/" aria-label="返回出海补给站首页">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2.5" y="5" width="19" height="14" rx="3" />
-              <path d="M2.5 10h19" />
-              <path d="M6.5 15h4" />
+              <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
+              <path d="m3 8 9 5 9-5" />
+              <path d="M12 13v8" />
             </svg>
           </span>
-          <span class="brand-name">港卡 / 国际卡汇总</span>
-        </a>
+          <span class="brand-text">
+            <span class="brand-name">出海补给站</span>
+            <span class="brand-sub">CHUHAI SUPPLY</span>
+          </span>
+        </NuxtLink>
         <SiteSwitcher current="cards" />
         <div class="nav-actions">
-          <NuxtLink class="nav-link" to="/" title="返回出海补给站首页">出海补给站</NuxtLink>
           <button
             class="icon-btn"
             type="button"

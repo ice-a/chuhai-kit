@@ -72,6 +72,10 @@ const cards = {
   date: portalSummary.cards.date || '—',
 }
 
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' })
+}
+
 const sitesFlash = ref(false)
 let flashTimer: ReturnType<typeof setTimeout> | undefined
 
@@ -98,7 +102,7 @@ onBeforeUnmount(() => {
   <div class="portal">
     <header class="nav">
       <div class="nav-in">
-        <span class="brand">
+        <NuxtLink class="brand" to="/" aria-label="出海补给站 首页" @click="scrollToTop">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
@@ -110,7 +114,7 @@ onBeforeUnmount(() => {
             <span class="brand-name">出海补给站</span>
             <span class="brand-sub">CHUHAI SUPPLY</span>
           </span>
-        </span>
+        </NuxtLink>
         <div class="nav-actions">
           <span class="updated">
             <span class="pulse" aria-hidden="true"></span>
