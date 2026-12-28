@@ -36,6 +36,8 @@ onMounted(() => {
         </span>
       </a>
 
+      <SiteSwitcher current="esim" />
+
       <div class="header-actions">
         <NuxtLink class="portal-link" to="/" title="返回出海补给站首页">
           <EsimAppIcon name="layers" />
@@ -180,23 +182,14 @@ onMounted(() => {
   .brand-text small {
     display: none;
   }
-  .check-label {
-    display: none;
-  }
   .check-pill {
-    padding: 0 10px;
+    display: none;
   }
   .portal-link span {
     display: none;
   }
   .portal-link {
     padding: 0 10px;
-  }
-}
-
-@media (max-width: 380px) {
-  .check-pill {
-    display: none;
   }
 }
 </style>

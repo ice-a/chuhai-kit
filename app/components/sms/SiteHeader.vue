@@ -5,7 +5,7 @@
         <SmsAppLogo />
       </a>
 
-      <nav class="hidden items-center gap-0.5 md:flex" aria-label="页面导航">
+      <nav class="hidden items-center gap-0.5 lg:flex" aria-label="页面导航">
         <a
           v-for="item in SITE.nav"
           :key="item.href"
@@ -22,16 +22,11 @@
         </NuxtLink>
       </nav>
 
+      <SiteSwitcher current="sms" />
+
       <div class="flex items-center gap-1.5">
-        <NuxtLink
-          to="/"
-          class="rounded-full bg-surface-2 px-2.5 py-1 text-xs font-medium text-ink-2 transition-colors hover:text-ink md:hidden"
-          title="返回出海补给站首页"
-        >
-          ← 补给站
-        </NuxtLink>
         <span
-          class="mr-1 hidden items-center gap-1.5 text-xs text-ink-3 lg:inline-flex"
+          class="mr-1 hidden items-center gap-1.5 text-xs text-ink-3 xl:inline-flex"
           :title="lastUpdated ? `最近更新：${formatDateTime(lastUpdated)}` : '等待更新'"
         >
           <Clock3 class="h-3.5 w-3.5" />

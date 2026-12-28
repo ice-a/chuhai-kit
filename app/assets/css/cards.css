@@ -865,6 +865,10 @@ html.dark .site-cards {
 }
 
 @media (max-width: 640px) {
+  .site-cards .brand-name {
+    display: none;
+  }
+
   .site-cards .grid {
     grid-template-columns: 1fr;
   }

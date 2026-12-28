@@ -45,6 +45,7 @@ onMounted(() => {
           </span>
           <span class="brand-name">港卡 / 国际卡汇总</span>
         </a>
+        <SiteSwitcher current="cards" />
         <div class="nav-actions">
           <NuxtLink class="nav-link" to="/" title="返回出海补给站首页">出海补给站</NuxtLink>
           <button

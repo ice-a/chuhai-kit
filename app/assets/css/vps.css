@@ -1021,6 +1021,10 @@ html.dark .site-vps {
 }
 
 @media (max-width: 640px) {
+  .site-vps .brand-name {
+    display: none;
+  }
+
   .site-vps .grid {
     grid-template-columns: 1fr;
   }
