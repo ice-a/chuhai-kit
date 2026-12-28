@@ -8,12 +8,12 @@ import vpsData from '~~/data/vps/deals.json'
 import vpsLinks from '~~/data/vps/link-status.json'
 
 useHead({
-  title: 'FDE 汇总站 · eSIM / 接码平台 / VPS',
+  title: '出海三件套 · eSIM / 接码平台 / VPS',
   meta: [
     {
       name: 'description',
       content:
-        'eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与价格并更新。',
+        '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与价格并更新。',
     },
   ],
 })
@@ -92,7 +92,10 @@ const vps = {
               <path d="m3 16 9 5 9-5" />
             </svg>
           </span>
-          <span class="brand-name">FDE 汇总站</span>
+          <span class="brand-text">
+            <span class="brand-name">出海三件套</span>
+            <span class="brand-sub">CHUHAI KIT</span>
+          </span>
         </span>
         <div class="nav-actions">
           <span class="updated">
@@ -144,9 +147,9 @@ const vps = {
           <span class="sep" aria-hidden="true">·</span>
           <time>{{ updatedAt }}</time>
         </span>
-        <h1>FDE <span class="grad">汇总站</span></h1>
+        <h1>出海<span class="grad">三件套</span></h1>
         <p class="sub">
-          eSIM、接码平台、便宜 VPS 三个站点合并维护：每天自动核查链接与公开价格，统一构建并部署。
+          eSIM 流量、接码号码、便宜 VPS，出海三件套一站备齐：每天自动核查链接与公开价格，统一构建并部署。
         </p>
       </section>
 
@@ -229,7 +232,7 @@ const vps = {
 
       <footer>
         <span>每日 06:00（北京时间）自动刷新数据并重新部署 · 信息仅供参考，以各官网为准</span>
-        <span>© {{ year }} FDE 汇总站</span>
+        <span>© {{ year }} 出海三件套</span>
       </footer>
     </main>
   </div>
@@ -323,10 +326,26 @@ const vps = {
   height: 17px;
 }
 
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  min-width: 0;
+}
+
 .brand-name {
   font-size: 15px;
   font-weight: 600;
   letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.brand-sub {
+  margin-top: 2px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--apple-label-3);
   white-space: nowrap;
 }
 

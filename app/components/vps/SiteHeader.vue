@@ -43,7 +43,7 @@ onMounted(() => {
           <span class="brand-name">便宜 VPS 汇总</span>
         </a>
         <div class="nav-actions">
-          <NuxtLink class="nav-link" to="/" title="返回全部汇总">全部汇总</NuxtLink>
+          <NuxtLink class="nav-link" to="/" title="返回出海三件套首页">出海三件套</NuxtLink>
           <button
             class="icon-btn"
             type="button"

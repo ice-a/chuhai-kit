@@ -3,9 +3,9 @@ import tailwindcss from '@tailwindcss/vite'
 const rawBase = process.env.NUXT_APP_BASE_URL || '/'
 const baseURL = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
 
-const title = 'FDE 汇总站 · eSIM / 接码平台 / VPS'
+const title = '出海三件套 · eSIM / 接码平台 / VPS'
 const description =
-  'eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与公开价格并更新。'
+  '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与公开价格并更新。'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-28',

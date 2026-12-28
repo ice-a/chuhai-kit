@@ -4,7 +4,7 @@ import type { NuxtError } from '#app'
 const props = defineProps<{ error: NuxtError }>()
 
 useHead({
-  title: `${props.error.statusCode || 404} · 页面未找到 · FDE 汇总站`,
+  title: `${props.error.statusCode || 404} · 页面未找到 · 出海三件套`,
 })
 
 function goHome() {

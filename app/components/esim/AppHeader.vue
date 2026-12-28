@@ -37,9 +37,9 @@ onMounted(() => {
       </a>
 
       <div class="header-actions">
-        <NuxtLink class="portal-link" to="/" title="返回全部汇总">
+        <NuxtLink class="portal-link" to="/" title="返回出海三件套首页">
           <EsimAppIcon name="layers" />
-          <span>全部汇总</span>
+          <span>出海三件套</span>
         </NuxtLink>
         <span class="check-pill" :title="checkTitle">
           <span class="pulse-dot" aria-hidden="true"></span>

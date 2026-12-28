@@ -18,7 +18,7 @@
           to="/"
           class="rounded-lg px-3 py-1.5 text-[13px] font-medium text-ink-2 transition-colors hover:bg-surface-2 hover:text-ink"
         >
-          全部汇总
+          出海三件套
         </NuxtLink>
       </nav>
 
@@ -26,9 +26,9 @@
         <NuxtLink
           to="/"
           class="rounded-full bg-surface-2 px-2.5 py-1 text-xs font-medium text-ink-2 transition-colors hover:text-ink md:hidden"
-          title="返回全部汇总"
+          title="返回出海三件套首页"
         >
-          ← 汇总
+          ← 三件套
         </NuxtLink>
         <span
           class="mr-1 hidden items-center gap-1.5 text-xs text-ink-3 lg:inline-flex"
