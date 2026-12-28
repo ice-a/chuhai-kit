@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 门户首页 | `/` | 汇总三个页面的数量、链接健康度与最近更新时间 |
 | eSIM 全网汇总 | `/esim` | 88 家服务商，每日核查官网链接 |
-| 接码雷达 | `/sms` | 155 家接码平台，每日核查链接 + 抓取 5SIM / OnlineSim 公开价格 |
+| 接码雷达 | `/sms` | 172 家接码平台，每日核查链接 + 抓取 5SIM / OnlineSim 公开价格 |
 | 便宜 VPS 全网汇总 | `/vps` | 99 家 VPS 商家，每日核查官网链接（价格人工维护） |
 
 ## 目录结构
@@ -71,7 +71,7 @@ pnpm typecheck        # 类型检查
 
 1. `pnpm refresh` 依次刷新三个页面数据：
    - eSIM：核查 88 家官网链接（状态码、跳转、标题变化）→ 更新 `data/esim/esims.json` 的 `lastChecked` 与 `data/esim/refresh-report.json`
-   - 接码：核查 155 家平台链接 + 抓取 5SIM / OnlineSim 公开实时价格 → 更新 `data/sms/link-status.json`、`data/sms/live-prices.json`
+   - 接码：核查 172 家平台链接 + 抓取 5SIM / OnlineSim 公开实时价格 → 更新 `data/sms/link-status.json`、`data/sms/live-prices.json`
    - VPS：核查 99 家商家官网链接 → 更新 `data/vps/link-status.json`
    - 单个页面刷新失败不会中断其他页面；全部失败时任务失败
 2. `pnpm validate` 校验三个页面的数据
@@ -154,8 +154,8 @@ pnpm typecheck        # 类型检查
 
 ### 接码（`data/sms/`）
 
-- `platforms.json`：155 家平台（人工维护）。字段：`id`、`name`、`category`（`foreign` / `domestic` / `free`）、`caps`（`alipay` / `rent` / `api`）、`kind`、`status`（`active` / `warning` / `discontinued`）、`statusLabel`、`summary`、`highlights`（每项为字符串或 `{ text, url }`）、`note`、`url`、`productUrl`（可选，商品页）。
-- `referrals.json`：推广码 / 推广链接配置（key 是平台 `id`，已预置 155 家）。
+- `platforms.json`：172 家平台（人工维护）。字段：`id`、`name`、`category`（`foreign` / `domestic` / `free`）、`caps`（`alipay` / `rent` / `api`）、`kind`、`status`（`active` / `warning` / `discontinued`）、`statusLabel`、`summary`、`highlights`（每项为字符串或 `{ text, url }`）、`note`、`url`、`productUrl`（可选，商品页）。
+- `referrals.json`：推广码 / 推广链接配置（key 是平台 `id`，已预置 172 家）。
 - `link-status.json`、`live-prices.json`：脚本生成。
 
 ### VPS（`data/vps/`）

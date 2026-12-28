@@ -3,7 +3,7 @@
     <div class="flex flex-wrap items-end justify-between gap-3">
       <div>
         <p class="eyebrow">快速选型</p>
-        <h2 class="section-title">不想翻 155 家？先看这四条结论</h2>
+        <h2 class="section-title">不想翻 {{ total }} 家？先看这四条结论</h2>
       </div>
       <p class="text-xs text-ink-3">按使用场景给出的速查建议，详细价格见下方平台卡片</p>
     </div>
@@ -27,6 +27,8 @@
 <script setup lang="ts">
 import { Flag, Gift, Globe2, ShieldAlert } from 'lucide-vue-next'
 import { GUIDES } from '~/lib/sms/site'
+
+defineProps<{ total: number }>()
 
 const iconMap = {
   globe: Globe2,

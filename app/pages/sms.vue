@@ -12,7 +12,7 @@
         @select-category="selectCategory"
       />
 
-      <SmsGuideSection />
+      <SmsGuideSection :total="platforms.length" />
 
       <SmsLivePricesSection :live-prices="livePrices" />
 
@@ -48,13 +48,13 @@ useHead({
     {
       name: 'description',
       content:
-        '接码平台汇总：155 家国外付费、国内接码与免费公开/长租/开发短信服务，含价格速览、支付方式、长租与 API 能力筛选，每日自动核查链接与公开实时价格。',
+        '接码平台汇总：170+ 家国外付费、国内接码与免费公开/长租/开发短信服务，含价格速览、支付方式、长租与 API 能力筛选，每日自动核查链接与公开实时价格。',
     },
     { property: 'og:title', content: '接码平台汇总 · 国外付费 / 国内平台 / 免费公开' },
     {
       property: 'og:description',
       content:
-        '接码平台汇总：155 家国外付费、国内接码与免费公开/长租/开发短信服务，含价格速览、支付方式、长租与 API 能力筛选，每日自动核查链接与公开实时价格。',
+        '接码平台汇总：170+ 家国外付费、国内接码与免费公开/长租/开发短信服务，含价格速览、支付方式、长租与 API 能力筛选，每日自动核查链接与公开实时价格。',
     },
   ],
 })

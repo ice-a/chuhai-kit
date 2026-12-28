@@ -336,7 +336,7 @@
     },
     {
       "id": "cn-1611f769",
-      "name": "千川/白鲸接码",
+      "name": "千川/白鲸接码（qc86）",
       "category": "domestic",
       "caps": [
         "alipay"
@@ -349,8 +349,8 @@
         "约¥0.19/条起，最高档¥50/条",
         "微信/支付宝"
       ],
-      "note": "价格区间极宽，低价多回收号；官网URL未核到",
-      "url": "https://www.kuajing168.cn/44687.html"
+      "note": "官网 qc86.shop（白鲸）；价格区间极宽，低价多回收号",
+      "url": "https://www.qc86.shop/"
     },
     {
       "id": "e-eomsg",
@@ -644,12 +644,12 @@
       "kind": null,
       "status": "warning",
       "statusLabel": "注意",
-      "summary": ".com已停运域名待售，同名仿站多",
+      "summary": ".info 在营（Cloudflare 拦截自动访问），.com 已停运域名待售",
       "highlights": [
-        "免费（.cc/.info等在营说法）"
+        "免费（.info 在营）"
       ],
-      "note": "勿向停运域名付款",
-      "url": "https://Receivesmsonline.com/"
+      "note": "勿访问已停运的 .com 域名；公开短信全网可见",
+      "url": "https://receive-sms-online.info/"
     },
     {
       "id": "numberbarn",
@@ -1331,7 +1331,7 @@
     },
     {
       "id": "cn-8c10f2ad",
-      "name": "豪猪接码",
+      "name": "豪猪接码（好助码）",
       "category": "domestic",
       "caps": [
         "api"
@@ -1343,8 +1343,8 @@
       "highlights": [
         "第三方约0.5元/条，官网价需登录"
       ],
-      "note": "冒充客服私下充值诈骗多，只走平台内",
-      "url": "http://h5.haozhuma.com/reg.html?action=hejiwang01"
+      "note": "网页版 my.haozhuma.com；冒充客服私下充值诈骗多，只走平台内",
+      "url": "https://my.haozhuma.com/"
     },
     {
       "id": "cn-1480936a",
@@ -1680,7 +1680,7 @@
     },
     {
       "id": "asms-ai",
-      "name": "asms.ai",
+      "name": "AnonymSMS（asms.ai）",
       "category": "free",
       "caps": [
         "rent",
@@ -1749,17 +1749,22 @@
     {
       "id": "dogesms",
       "name": "DogeSMS",
-      "category": "free",
-      "caps": [],
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
       "kind": null,
       "status": "active",
       "statusLabel": null,
-      "summary": "无广告免注册，仅3国",
+      "summary": "180+ 国 3400+ 服务，固定定价，20 分钟无码自动退款",
       "highlights": [
-        "免费公开号"
+        "180+ 国家 / 3400+ 服务",
+        "REST API + OAuth2 + Webhook",
+        "支持中/英/俄文"
       ],
-      "note": "第三方实测排名第一；国家少",
-      "url": "https://medium.com/@garedafsyipw/top-20-free-sms-receive-websites-in-2027-tested-ced1b3a52115"
+      "note": "付费接码；收不到码 20 分钟自动退款；支持一次性与长期租号",
+      "url": "https://www.dogesms.com/zh-CN"
     },
     {
       "id": "receive-smss",
@@ -1769,13 +1774,13 @@
       "kind": null,
       "status": "active",
       "statusLabel": null,
-      "summary": "50+国收件箱活跃",
+      "summary": "美/加/英/欧洲免费公开号，短信 24 小时删除",
       "highlights": [
-        "免费"
+        "免费",
+        "短信 24 小时删除"
       ],
-      "note": "广告重同名站多认域名",
-      "url": "https://medium.com/@garedafsyipw/top-20-free-sms-receive-websites-in-2027-tested-ced1b3a52115",
-      "productUrl": "https://receive-smss.com/"
+      "note": "无需注册；广告重同名站多认域名",
+      "url": "https://receive-smss.com/"
     },
     {
       "id": "textnow",
@@ -1919,7 +1924,7 @@
       ],
       "note": "开通需美国非VoIP号验证；闲置约3月回收",
       "url": "https://onlinenumber.io/guides/best-online-phone-number",
-      "productUrl": "https://workspace.google.com/products/voice/"
+      "productUrl": "https://voice.google.com/"
     },
     {
       "id": "talkatone",
@@ -2749,6 +2754,307 @@
       "note": "印度发送需DLT注册",
       "url": "https://apidocs-sms.kaleyra.com/",
       "productUrl": "https://www.tatacommunications.com/kaleyra"
+    },
+    {
+      "id": "sms-bus",
+      "name": "SMS-Bus",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "70+ 国家/地区，按条或按月租号",
+      "highlights": [
+        "按条计费 / 按月租号",
+        "提供 API",
+        "支持多国号码"
+      ],
+      "note": "付费接码；按条或按月租用，价格以官网为准",
+      "url": "https://sms-bus.com/"
+    },
+    {
+      "id": "sms-act",
+      "name": "SMS-Act",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "160+ 国 600+ 应用，统一 8 credits/条，失败自动退",
+      "highlights": [
+        "160+ 国家 / 600+ 应用",
+        "统一 8 credits/条",
+        "失败自动退 credits"
+      ],
+      "note": "一次性号码约 15 分钟有效；无长租、无中国大陆号、不支持 Telegram；Stripe 支付",
+      "url": "https://sms-act.net/"
+    },
+    {
+      "id": "textr",
+      "name": "Textr（Textrapp）",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "US/CA/NL/UK/SE 本地号，小而精",
+      "highlights": [
+        "多国本地号码",
+        "付费订阅",
+        "支持通话与短信"
+      ],
+      "note": "Textr Go 提供本地号码与通话；价格以官网为准",
+      "url": "https://textrapp.com/"
+    },
+    {
+      "id": "sms-activate-guru",
+      "name": "SMS-Activate.guru",
+      "category": "foreign",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "非原版",
+      "summary": "非原版 SMS-Activate，免费+付费混合",
+      "highlights": [
+        "免费 + 付费方案",
+        "自动退款（自称）"
+      ],
+      "note": "与原版 SMS-Activate 无关，注意仿冒风险；勿大额充值",
+      "url": "https://sms-activate.guru/"
+    },
+    {
+      "id": "pingme",
+      "name": "PingMe",
+      "category": "foreign",
+      "caps": [
+        "rent"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "US/UK/CA/AU/HK 本地号，$1.99/月起",
+      "highlights": [
+        "标准号 $1.99/月起",
+        "一次性验证号 $1.79 起",
+        "验证失败不扣费"
+      ],
+      "note": "支持通话/短信/OTP；一次性号用完即失效",
+      "url": "https://pingme.tel/"
+    },
+    {
+      "id": "mobilesms",
+      "name": "MobileSMS.io",
+      "category": "foreign",
+      "caps": [
+        "rent",
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "真实 SIM 非 VoIP，一次性或长租，$5 起充",
+      "highlights": [
+        "一次性号 / 长租",
+        "真实 SIM 非 VoIP",
+        "7 天退款保证"
+      ],
+      "note": "按条计费，$5 最低充值；提供 API",
+      "url": "https://mobilesms.io/"
+    },
+    {
+      "id": "smss-biz",
+      "name": "SMSS.biz",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开号 + 付费私有号，非 VoIP，150+ 国",
+      "highlights": [
+        "免费临时号",
+        "付费私有号（非 VoIP）",
+        "另有旅行 eSIM"
+      ],
+      "note": "免费号短信公开可见；付费号价格以官网为准",
+      "url": "https://smss.biz/"
+    },
+    {
+      "id": "receive-sms-free",
+      "name": "Receive-SMS-Free",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "免费公开号，美/英/法等，无需注册",
+      "highlights": [
+        "免费",
+        "无需注册"
+      ],
+      "note": "公开短信全网可见，勿绑重要账号",
+      "url": "https://receive-sms-free.cc/"
+    },
+    {
+      "id": "temporary-phone-number",
+      "name": "Temporary Phone Number",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "十几国免费公开号，无需注册，不支持中文",
+      "highlights": [
+        "免费",
+        "不支持中文"
+      ],
+      "note": "公开短信全网可见；勿绑重要账号",
+      "url": "https://temporary-phone-number.com/"
+    },
+    {
+      "id": "jiemahao",
+      "name": "接码号",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "中文免费公开号，美/英/泰/港等，短信 7 天后删除",
+      "highlights": [
+        "免费",
+        "短信 7 天后删除",
+        "支持中文"
+      ],
+      "note": "无需注册；公开短信全网可见，勿绑重要账号",
+      "url": "https://jiemahao.com/"
+    },
+    {
+      "id": "smstome",
+      "name": "SMSTome",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "美/加/英/法/芬/瑞典免费公开号，短信 2–3 天删除",
+      "highlights": [
+        "免费",
+        "短信 2–3 天删除"
+      ],
+      "note": "无需注册；公开短信全网可见",
+      "url": "https://smstome.com/"
+    },
+    {
+      "id": "smsreceivefree",
+      "name": "SMSReceiveFree",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "访问异常",
+      "summary": "美/加免费公开号，短信 7 天删除",
+      "highlights": [
+        "免费",
+        "短信 7 天删除"
+      ],
+      "note": "当前域名解析异常，可能已停运或地区受限；公开短信全网可见",
+      "url": "https://smsreceivefree.com/"
+    },
+    {
+      "id": "oksms",
+      "name": "OKSMS",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "英/加/美免费公开号，无需注册",
+      "highlights": [
+        "免费",
+        "美/加/英号码"
+      ],
+      "note": "无需注册；公开短信全网可见",
+      "url": "https://oksms.org/"
+    },
+    {
+      "id": "receivesms",
+      "name": "ReceiveSMS",
+      "category": "free",
+      "caps": [],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "美/加/瑞典/英少量免费公开号，无需注册",
+      "highlights": [
+        "免费"
+      ],
+      "note": "无需注册；公开短信全网可见",
+      "url": "https://www.receivesms.org/"
+    },
+    {
+      "id": "esimplus",
+      "name": "eSIM Plus 临时号",
+      "category": "free",
+      "caps": [
+        "rent"
+      ],
+      "kind": "虚拟号",
+      "status": "active",
+      "statusLabel": null,
+      "summary": "33 国免费公开号 + 付费私有虚拟号",
+      "highlights": [
+        "免费公开号（33 国）",
+        "私有虚拟号（付费）"
+      ],
+      "note": "公开号短信全网可见；eSIM Plus 旗下，另有 eSIM 套餐",
+      "url": "https://esimplus.me/temporary-numbers"
+    },
+    {
+      "id": "my531",
+      "name": "531接码（他信）",
+      "category": "domestic",
+      "caps": [
+        "api"
+      ],
+      "kind": null,
+      "status": "active",
+      "statusLabel": null,
+      "summary": "531 接码网页端与 API 接口",
+      "highlights": [
+        "网页端 a.my531.com",
+        {
+          "text": "API 接口 api.my531.com",
+          "url": "http://api.my531.com/"
+        }
+      ],
+      "note": "他信/531 接码；提供 Windows/Android 客户端与 API 文档；仅小额充值",
+      "url": "https://a.my531.com/"
+    },
+    {
+      "id": "d1jiema",
+      "name": "第一接码 / ejiema（易码）",
+      "category": "domestic",
+      "caps": [],
+      "kind": null,
+      "status": "warning",
+      "statusLabel": "存疑",
+      "summary": "易码系接码站，d1jiema / ejiema 双域名",
+      "highlights": [
+        {
+          "text": "第一接码注册（含邀请参数）",
+          "url": "http://www.d1jiema.com/appweb/signUp.html?inviter=xhmjqqj"
+        },
+        {
+          "text": "ejiema 注册（含邀请参数）",
+          "url": "http://www.ejiema.com/appweb/signUp.html?inviter=xor16lg"
+        }
+      ],
+      "note": "与 2019 年被查的易码同名，现站多为换壳仿冒，勿大额充值；链接含邀请参数",
+      "url": "http://www.d1jiema.com/appweb/signUp.html?inviter=xhmjqqj"
     }
   ]
 }
