@@ -3,9 +3,9 @@ import tailwindcss from '@tailwindcss/vite'
 const rawBase = process.env.NUXT_APP_BASE_URL || '/'
 const baseURL = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
 
-const title = '出海三件套 · eSIM / 接码平台 / VPS'
+const title = '出海三件套 · eSIM / 接码 / VPS / 港卡'
 const description =
-  '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与公开价格并更新。'
+  '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总与港卡 / 国际卡汇总的统一入口，每天自动核查链接与公开价格并更新。'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-28',
@@ -15,7 +15,7 @@ export default defineNuxtConfig({
     preset: 'static',
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/esim', '/sms', '/vps'],
+      routes: ['/', '/esim', '/sms', '/vps', '/cards'],
     },
   },
   app: {
@@ -54,6 +54,7 @@ export default defineNuxtConfig({
     '~/assets/css/esim.css',
     '~/assets/css/sms.css',
     '~/assets/css/vps.css',
+    '~/assets/css/cards.css',
   ],
   vite: {
     plugins: [tailwindcss()],

@@ -6,14 +6,15 @@ import smsLinks from '~~/data/sms/link-status.json'
 import smsPrices from '~~/data/sms/live-prices.json'
 import vpsData from '~~/data/vps/deals.json'
 import vpsLinks from '~~/data/vps/link-status.json'
+import cardsData from '~~/data/cards/cards.json'
 
 useHead({
-  title: '出海三件套 · eSIM / 接码平台 / VPS',
+  title: '出海三件套 · eSIM / 接码平台 / VPS / 港卡',
   meta: [
     {
       name: 'description',
       content:
-        '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总三个站点的统一入口，每天自动核查链接与价格并更新。',
+        '出海三件套：eSIM 全网汇总、接码雷达、便宜 VPS 全网汇总与港卡 / 国际卡汇总的统一入口，每天自动核查链接与价格并更新。',
     },
   ],
 })
@@ -77,6 +78,12 @@ const vps = {
   count: vpsData.deals.length,
   health: health(vpsLinks.summary, vpsData.deals.length),
   date: vpsData.updatedAt || '—',
+}
+
+const cards = {
+  count: cardsData.cards.length,
+  invites: cardsData.cards.filter((c) => c.inviteCode).length,
+  date: cardsData.meta.lastUpdated || '—',
 }
 </script>
 
@@ -149,7 +156,7 @@ const vps = {
         </span>
         <h1>出海<span class="grad">三件套</span></h1>
         <p class="sub">
-          eSIM 流量、接码号码、便宜 VPS，出海三件套一站备齐：每天自动核查链接与公开价格，统一构建并部署。
+          eSIM 流量、接码号码、便宜 VPS，外加港卡 / 国际卡与 U 卡：统一入口，每天自动核查链接与公开价格并部署。
         </p>
       </section>
 
@@ -223,6 +230,31 @@ const vps = {
           </div>
           <span class="cta">
             进入 VPS 汇总
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 6 6 6-6 6" />
+            </svg>
+          </span>
+        </NuxtLink>
+
+        <NuxtLink class="card card-cards" to="/cards">
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="5" width="19" height="14" rx="3" />
+                <path d="M2.5 10h19" />
+                <path d="M6.5 15h4" />
+              </svg>
+            </span>
+            <span class="count"><b>{{ cards.count }}</b> 张卡</span>
+          </div>
+          <h2>港卡 / 国际卡</h2>
+          <p>港卡、虚拟银行、新加坡卡、国内 0 年费国际卡与 U 卡，含邀请码、开户条件与管理费要点。</p>
+          <div class="meta">
+            <span class="pill"><span class="dot" aria-hidden="true"></span>{{ cards.invites }} 个邀请码</span>
+            <span class="pill">整理于 {{ cards.date }}</span>
+          </div>
+          <span class="cta">
+            进入港卡汇总
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m9 6 6 6-6 6" />
             </svg>
@@ -465,7 +497,7 @@ h1 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 14px;
 }
 
@@ -508,6 +540,12 @@ h1 {
   --accent: var(--orange);
   --accent-soft: color-mix(in srgb, var(--orange) 14%, transparent);
   --accent-text: color-mix(in srgb, var(--orange) 78%, var(--apple-label));
+}
+
+.card-cards {
+  --accent: var(--apple-purple);
+  --accent-soft: color-mix(in srgb, var(--apple-purple) 14%, transparent);
+  --accent-text: color-mix(in srgb, var(--apple-purple) 78%, var(--apple-label));
 }
 
 .card-top {

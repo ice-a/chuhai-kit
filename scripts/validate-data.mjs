@@ -12,6 +12,7 @@ const CHECKS = [
   { key: 'esim', label: 'eSIM 全网汇总', args: ['scripts/refresh-esim.mjs', '--validate-only'] },
   { key: 'sms', label: '接码雷达', args: ['scripts/refresh-sms.mjs', '--validate-only'] },
   { key: 'vps', label: '便宜 VPS 全网汇总', args: ['scripts/refresh-vps.mjs', '--validate-only'] },
+  { key: 'cards', label: '港卡 / 国际卡汇总', args: ['scripts/validate-cards.mjs'] },
 ]
 
 let failed = 0

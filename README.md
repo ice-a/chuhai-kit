@@ -1,13 +1,14 @@
-# 出海三件套（eSIM / 接码平台 / VPS）
+# 出海三件套（eSIM / 接码平台 / VPS / 港卡）
 
-一个 Nuxt 4 静态站点，把三个汇总页面合并在一起，统一维护、每天定时更新：
+一个 Nuxt 4 静态站点，把几个汇总页面合并在一起，统一维护、每天定时更新：
 
 | 页面 | 路由 | 数据 |
 | --- | --- | --- |
-| 门户首页 | `/` | 汇总三个页面的数量、链接健康度与最近更新时间 |
+| 门户首页 | `/` | 汇总各页面的数量、链接健康度与最近更新时间 |
 | eSIM 全网汇总 | `/esim` | 88 家服务商，每日核查官网链接 |
 | 接码雷达 | `/sms` | 172 家接码平台，每日核查链接 + 抓取 5SIM / OnlineSim 公开价格 |
 | 便宜 VPS 全网汇总 | `/vps` | 99 家 VPS 商家，每日核查官网链接（价格人工维护） |
+| 港卡 / 国际卡汇总 | `/cards` | 19 张卡（港卡 / 虚拟银行 / 新加坡卡 / 国内 0 年费国际卡 / U 卡），含 5 个邀请码（人工整理） |
 
 ## 目录结构
 
@@ -18,30 +19,35 @@
 │  │  ├─ index.vue          # 门户首页
 │  │  ├─ esim.vue           # eSIM 全网汇总
 │  │  ├─ sms.vue            # 接码雷达
-│  │  └─ vps.vue            # 便宜 VPS 全网汇总
+│  │  ├─ vps.vue            # 便宜 VPS 全网汇总
+│  │  └─ cards.vue          # 港卡 / 国际卡汇总
 │  ├─ components/
 │  │  ├─ esim/              # eSIM 页面组件
 │  │  ├─ sms/               # 接码页面组件
-│  │  └─ vps/               # VPS 页面组件
-│  ├─ composables/          # useEsimTheme / useEsimFavorites / useSmsCatalog / useSmsTheme / useSmsToast / useSmsReferrals / useVpsDeals ...
+│  │  ├─ vps/               # VPS 页面组件
+│  │  └─ cards/             # 港卡页面组件
+│  ├─ composables/          # useEsimTheme / useEsimFavorites / useSmsCatalog / useSmsTheme / useSmsToast / useSmsReferrals / useVpsDeals / useCardsData ...
 │  ├─ lib/
 │  │  ├─ esim/              # eSIM 工具函数
 │  │  ├─ sms/               # 接码工具函数与站点文案
 │  │  ├─ vps/               # VPS 工具函数
-│  │  └─ types/             # 三个页面的类型定义
+│  │  ├─ cards/             # 港卡分类常量
+│  │  └─ types/             # 各页面的类型定义
 │  ├─ plugins/              # preserve-url.client.ts
-│  └─ assets/css/           # base / esim / sms / vps 样式（各自作用域隔离）
+│  └─ assets/css/           # base / esim / sms / vps / cards 样式（各自作用域隔离）
 ├─ data/
 │  ├─ esim/                 # esims.json / guides.json / referrals.json / refresh-report.json
 │  ├─ sms/                  # platforms.json / link-status.json / live-prices.json / referrals.json
-│  └─ vps/                  # deals.json / link-status.json / referrals.json
+│  ├─ vps/                  # deals.json / link-status.json / referrals.json
+│  └─ cards/                # cards.json（港卡 / 国际卡 / 邀请码，人工维护）
 ├─ public/                  # favicon、manifest、robots、_headers、.nojekyll、data/（构建前同步）
 ├─ scripts/
 │  ├─ refresh-esim.mjs      # eSIM 链接核查
 │  ├─ refresh-sms.mjs       # 接码链接核查 + 实时价格
 │  ├─ refresh-vps.mjs       # VPS 链接核查
 │  ├─ refresh-all.mjs       # 统一刷新三个页面
-│  ├─ validate-data.mjs     # 统一校验三个页面的数据
+│  ├─ validate-data.mjs     # 统一校验各页面的数据
+│  ├─ validate-cards.mjs    # 校验港卡 / 国际卡数据
 │  ├─ sync-data.mjs         # 把 data/sms/*.json 同步到 public/data 供运行时拉取
 │  ├─ build-vps-data.mjs    # 从 legacy/vps-summary.html 重新提取 VPS 数据
 │  └─ preview.mjs           # 本地预览 .output/public
@@ -61,7 +67,7 @@ pnpm dev              # 本地开发 http://localhost:3000
 pnpm build            # 静态生成到 .output/public（会先同步 sms 数据到 public/data）
 pnpm preview          # 本地预览 .output/public（http://127.0.0.1:4173）
 pnpm refresh          # 手动刷新三个页面的数据
-pnpm validate         # 校验三个页面的数据
+pnpm validate         # 校验各页面的数据
 pnpm typecheck        # 类型检查
 ```
 
@@ -74,7 +80,7 @@ pnpm typecheck        # 类型检查
    - 接码：核查 172 家平台链接 + 抓取 5SIM / OnlineSim 公开实时价格 → 更新 `data/sms/link-status.json`、`data/sms/live-prices.json`
    - VPS：核查 99 家商家官网链接 → 更新 `data/vps/link-status.json`
    - 单个页面刷新失败不会中断其他页面；全部失败时任务失败
-2. `pnpm validate` 校验三个页面的数据
+2. `pnpm validate` 校验各页面的数据（含港卡 / 国际卡）
 3. 把刷新后的数据提交回仓库（`chore(data): daily refresh YYYY-MM-DD`）
 4. `pnpm build` 构建整个站点到 `.output/public`
 5. 部署 `.output/public` 到 GitHub Pages
@@ -90,9 +96,10 @@ pnpm typecheck        # 类型检查
    - eSIM：`https://<用户名>.github.io/<仓库名>/esim/`
    - 接码：`https://<用户名>.github.io/<仓库名>/sms/`
    - VPS：`https://<用户名>.github.io/<仓库名>/vps/`
+   - 港卡 / 国际卡：`https://<用户名>.github.io/<仓库名>/cards/`
 4. workflow 通过 `actions/configure-pages` 自动获取部署子路径并传给 `NUXT_APP_BASE_URL`，无需手改配置。
 
-> 如果部署到用户 / 组织主页仓库（`<用户名>.github.io`），子路径为空，站点会直接部署在 `/esim/`、`/sms/`、`/vps/`。
+> 如果部署到用户 / 组织主页仓库（`<用户名>.github.io`），子路径为空，站点会直接部署在 `/esim/`、`/sms/`、`/vps/`、`/cards/`。
 
 ## 推广码 / 推广链接
 
@@ -163,5 +170,11 @@ pnpm typecheck        # 类型检查
 - `deals.json`：99 家商家（人工维护）。字段：`name`、`category`（`cheap` / `asia` / `cloud`）、`caps`（`a` 支付宝 / `f` 有免费 / `h` 香港机房）、`tagline`、`plans`（每项为字符串或 `{ text, url }`）、`notes`、`url`、`productUrl`（可选，商品页）、`status`（`warn` / `dead` / `null`）、`statusLabel`。
 - `referrals.json`：推广码 / 推广链接配置（key 是商家 `name`，已预置 99 家）。
 - `link-status.json`：脚本生成。
+
+### 港卡 / 国际卡（`data/cards/`）
+
+- `cards.json`：19 张卡（人工维护）。`category`：`hk` 港卡（有实体卡）/ `virtual` 虚拟银行 / `sg` 新加坡卡 / `cn` 国内国际卡（0 年费）/ `u` U 卡；字段：`id`、`name`、`category`、`tagline`、`inviteCode`（邀请码，可为 `null`）、`highlights`（每项为字符串或 `{ text, url }`）、`note`、`url`、`productUrl`（可选）。
+- 邀请码直接写在对应卡片的 `inviteCode` 字段，页面会展示并支持一键复制；`pnpm validate` 会校验分类、字段与链接格式。
+- 港卡数据为人工整理，不参与每日自动刷新；修改后提交推送即可重新构建部署。
 
 日常改数据只需编辑 `data/` 下对应 JSON，提交推送即可；每日定时任务会自动刷新链接状态并重新部署。

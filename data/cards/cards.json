@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "title": "港卡 / 国际卡汇总",
+    "subtitle": "港卡、虚拟银行、新加坡卡、国内 0 年费国际卡与 U 卡，含邀请码、开户条件与管理费要点。",
+    "lastUpdated": "2026-12-28",
+    "note": "开户条件、管理费与奖励以银行 / 平台最新公告为准；邀请码为推荐人提供，使用前请确认活动规则与奖励门槛。"
+  },
+  "categories": {
+    "hk": {
+      "label": "港卡（有实体卡）",
+      "short": "港卡"
+    },
+    "virtual": {
+      "label": "虚拟银行",
+      "short": "虚拟银行"
+    },
+    "sg": {
+      "label": "新加坡卡",
+      "short": "新加坡卡"
+    },
+    "cn": {
+      "label": "国内国际卡（0 年费）",
+      "short": "国内国际卡"
+    },
+    "u": {
+      "label": "U 卡",
+      "short": "U 卡"
+    }
+  },
+  "cards": [
+    {
+      "id": "za-bank",
+      "name": "ZA Bank（众安银行）",
+      "category": "hk",
+      "tagline": "香港虚拟银行，有实体卡，需在香港开户",
+      "inviteCode": "DF5367",
+      "highlights": ["虚拟银行", "有实体卡", "需要在香港才可以开"],
+      "note": "虚拟银行，有实体卡，需要在香港才可以开。",
+      "url": "https://bank.za.group/"
+    },
+    {
+      "id": "hsbc-hk",
+      "name": "汇丰银行（HSBC One）",
+      "category": "hk",
+      "tagline": "实体银行，有实体卡，需在香港开户",
+      "inviteCode": "G5A9UE",
+      "highlights": [
+        "汇丰 One",
+        "实体银行，有实体卡",
+        "需要在香港才可以开",
+        "2026-01-01 后开户：每月 1 万等值港币免管理费，否则 100 港币/月；此前开户不需要"
+      ],
+      "note": "汇丰 One，实体银行，有实体卡，需要在香港才可以开。2026 年 1 月 1 日后开的每月要有 1 万等值港币才可以免管理费，没有的话 100 港币；此前开的不需要。",
+      "url": "https://www.hsbc.com.hk/"
+    },
+    {
+      "id": "elebank",
+      "name": "大象银行（原天星银行 / 象象银行）",
+      "category": "hk",
+      "tagline": "虚拟银行，有实体卡，需在香港开户",
+      "inviteCode": null,
+      "highlights": [
+        "天星银行 → 象象银行 → 大象银行",
+        "虚拟银行，有实体卡",
+        "需要在香港才可以开",
+        "目前开户需 10 万港币境外资产证明；此前开户不需要"
+      ],
+      "note": "虚拟银行，有实体卡，需要在香港才可以开。目前开户需要 10 万港币的境外资产证明，此前开的不需要。",
+      "url": "https://www.elebank.com/"
+    },
+    {
+      "id": "hangseng",
+      "name": "恒生银行",
+      "category": "hk",
+      "tagline": "汇丰控股银行，有实体卡，需在香港开户",
+      "inviteCode": "25YHCD",
+      "highlights": [
+        "汇丰控股银行，有实体卡",
+        "需要在香港才可以开",
+        "消息称 2027 年 4 月后开卡：每月 1 万等值港币免管理费，否则有管理费；此前开户不需要",
+        "内地买高铁票返现 8%–12%"
+      ],
+      "note": "汇丰控股银行，有实体卡，需要在香港才可以开。消息说 2027 年 4 月后开卡也要和汇丰一样每月要有等值 1 万港币才可以免管理费，没有的话有管理费，此前开的不需要；内地买高铁票有返现 8% 还是 12%。",
+      "url": "https://www.hangseng.com/"
+    },
+    {
+      "id": "ccb-asia",
+      "name": "建行亚洲",
+      "category": "hk",
+      "tagline": "能正常开，有时候会有奖励",
+      "inviteCode": null,
+      "highlights": ["可正常开户", "偶尔有开户奖励"],
+      "note": "能正常开，有时候会有奖励。",
+      "url": "https://www.asia.ccb.com/"
+    },
+    {
+      "id": "ant-bank-hk",
+      "name": "香港蚂蚁（蚂蚁银行香港）",
+      "category": "virtual",
+      "tagline": "蚂蚁银行（香港），虚拟银行",
+      "inviteCode": null,
+      "highlights": ["虚拟银行", "蚂蚁集团旗下"],
+      "note": "蚂蚁银行（香港），虚拟银行；开户以 App 指引为准。",
+      "url": "https://www.antbank.hk/"
+    },
+    {
+      "id": "ant-bank-mo",
+      "name": "澳门蚂蚁（蚂蚁银行澳门）",
+      "category": "virtual",
+      "tagline": "使用邀请码可领约 300 奖励",
+      "inviteCode": "LPTSTX2U",
+      "highlights": ["邀请码可领约 300 奖励", "港币存 3000，存 3 天左右即送"],
+      "note": "使用邀请码可以领取大概 300 的奖励（港币存 3000，存 3 天左右就送了）。",
+      "url": "https://www.antbank.mo/"
+    },
+    {
+      "id": "ping-an-digital-bank",
+      "name": "平安数字银行",
+      "category": "virtual",
+      "tagline": "达标可领 300，新用户 20% 存款利率约 7 天",
+      "inviteCode": "RUCI7V",
+      "highlights": ["达标可领 300", "新用户 20% 存款利率（约 7 天）"],
+      "note": "达标可以领 300，新用户有 20% 存款利率 7 天左右。",
+      "url": "https://www.pingandb.com/"
+    },
+    {
+      "id": "wise",
+      "name": "Wise",
+      "category": "virtual",
+      "tagline": "多币种账户，可作为中转",
+      "inviteCode": null,
+      "highlights": ["多币种", "可作中转"],
+      "note": "很多币种，可以作为中转。",
+      "url": "https://wise.com/"
+    },
+    {
+      "id": "starryblu",
+      "name": "Starryblu",
+      "category": "sg",
+      "tagline": "新加坡电子钱包 / 卡，超过 90 天 0 交易会被注销",
+      "inviteCode": null,
+      "highlights": ["新加坡卡", "超过 90 天 0 交易会被注销"],
+      "note": "超过 90 天 0 交易会被注销。",
+      "url": "https://www.starryblu.com/"
+    },
+    {
+      "id": "cmb-mastercard",
+      "name": "招行万事网联普卡",
+      "category": "cn",
+      "tagline": "0 年费，国内支付国际支付",
+      "inviteCode": null,
+      "highlights": ["0 年费", "万事网联"],
+      "note": "国内支付国际支付的卡，0 年费。",
+      "url": "https://www.cmbchina.com/"
+    },
+    {
+      "id": "citic-pixiu-gold",
+      "name": "中信貔貅卡金卡",
+      "category": "cn",
+      "tagline": "0 年费",
+      "inviteCode": null,
+      "highlights": ["0 年费", "金卡"],
+      "note": "0 年费。",
+      "url": "https://www.citicbank.com/"
+    },
+    {
+      "id": "citic-amex-gold",
+      "name": "中信运通金卡",
+      "category": "cn",
+      "tagline": "0 年费，美国运通",
+      "inviteCode": null,
+      "highlights": ["0 年费", "美国运通"],
+      "note": "0 年费。",
+      "url": "https://www.citicbank.com/"
+    },
+    {
+      "id": "boc-all-currency",
+      "name": "中行全币种卡",
+      "category": "cn",
+      "tagline": "0 年费，全币种",
+      "inviteCode": null,
+      "highlights": ["0 年费", "全币种"],
+      "note": "0 年费。",
+      "url": "https://www.boc.cn/"
+    },
+    {
+      "id": "boc-bilibili",
+      "name": "中行哔哩哔哩联名卡",
+      "category": "cn",
+      "tagline": "0 年费，Visa / 万事达",
+      "inviteCode": null,
+      "highlights": ["0 年费", "Visa / 万事达", "哔哩哔哩联名"],
+      "note": "0 年费；Visa、万事达两个版本。",
+      "url": "https://www.boc.cn/"
+    },
+    {
+      "id": "bitget-card",
+      "name": "Bitget 虚拟卡",
+      "category": "u",
+      "tagline": "需要护照认证，最低 10 U",
+      "inviteCode": null,
+      "highlights": ["需护照认证", "最低 10 U"],
+      "note": "目前需要护照认证和最低 10 U。",
+      "url": "https://www.bitget.com/"
+    },
+    {
+      "id": "gate-card",
+      "name": "Gate",
+      "category": "u",
+      "tagline": "U 卡",
+      "inviteCode": null,
+      "highlights": ["U 卡"],
+      "note": "U 卡；具体开卡条件以平台为准。",
+      "url": "https://www.gate.com/"
+    },
+    {
+      "id": "bybit-card",
+      "name": "Bybit",
+      "category": "u",
+      "tagline": "U 卡",
+      "inviteCode": null,
+      "highlights": ["U 卡"],
+      "note": "U 卡；具体开卡条件以平台为准。",
+      "url": "https://www.bybit.com/"
+    },
+    {
+      "id": "safepal-card",
+      "name": "SafePal（safepay）",
+      "category": "u",
+      "tagline": "U 卡 / 万事达卡",
+      "inviteCode": null,
+      "highlights": ["U 卡", "SafePal 钱包内申请"],
+      "note": "SafePal 钱包内可申请万事达卡；以官方说明为准。",
+      "url": "https://www.safepal.com/"
+    }
+  ]
+}
