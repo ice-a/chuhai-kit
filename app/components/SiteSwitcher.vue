@@ -76,99 +76,97 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <nav ref="root" class="site-switcher" aria-label="切换其他子站">
-    <div class="sw-inline">
-      <NuxtLink
-        v-for="item in items"
-        :key="item.key"
-        class="sw-item"
-        :class="{ on: item.key === current }"
-        :to="item.href"
-        :aria-current="item.key === current ? 'page' : undefined"
-        :title="item.full"
+  <nav ref="root" class="site-switcher" aria-label="切换到其他子站">
+    <button
+      ref="trigger"
+      type="button"
+      class="sw-trigger"
+      :aria-expanded="open"
+      aria-haspopup="menu"
+      aria-controls="site-switcher-menu"
+      :title="`切换到其他子站（当前：${currentItem.full}）`"
+      @click="open = !open"
+    >
+      <svg
+        class="sw-swap"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.9"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
       >
-        <span class="sw-dot" :style="{ background: item.color }" aria-hidden="true"></span>
-        <span>{{ item.label }}</span>
-      </NuxtLink>
-    </div>
+        <path d="M7 4 3 8l4 4" />
+        <path d="M3 8h14" />
+        <path d="m17 20 4-4-4-4" />
+        <path d="M21 16H7" />
+      </svg>
+      <span class="sw-label">切换到其他</span>
+      <svg
+        class="sw-chevron"
+        :class="{ open }"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="m6 9 6 6 6-6" />
+      </svg>
+    </button>
 
-    <div class="sw-mobile">
-      <button
-        ref="trigger"
-        type="button"
-        class="sw-trigger"
-        :aria-expanded="open"
-        aria-haspopup="menu"
-        aria-controls="site-switcher-menu"
-        :title="`切换子站（当前：${currentItem.full}）`"
-        @click="open = !open"
-      >
-        <span class="sw-dot" :style="{ background: currentItem.color }" aria-hidden="true"></span>
-        <span>{{ currentItem.label }}</span>
-        <svg
-          class="sw-chevron"
-          :class="{ open }"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+    <Transition name="sw-pop">
+      <div v-if="open" id="site-switcher-menu" class="sw-menu" role="menu">
+        <span class="sw-menu-title">切换到其他子站</span>
+        <NuxtLink
+          v-for="item in items"
+          :key="item.key"
+          class="sw-menu-item"
+          :class="{ on: item.key === current }"
+          :to="item.href"
+          role="menuitem"
+          :aria-current="item.key === current ? 'page' : undefined"
+          @click="open = false"
         >
-          <path d="m6 9 6 6 6-6" />
-        </svg>
-      </button>
-
-      <Transition name="sw-pop">
-        <div v-if="open" id="site-switcher-menu" class="sw-menu" role="menu">
-          <NuxtLink
-            v-for="item in items"
-            :key="item.key"
-            class="sw-menu-item"
-            :class="{ on: item.key === current }"
-            :to="item.href"
-            role="menuitem"
-            :aria-current="item.key === current ? 'page' : undefined"
-            @click="open = false"
+          <span class="sw-dot" :style="{ background: item.color }" aria-hidden="true"></span>
+          <span class="sw-menu-text">
+            <b>{{ item.full }}</b>
+            <small>{{ item.desc }}</small>
+          </span>
+          <svg
+            v-if="item.key === current"
+            class="sw-check"
+            :style="{ color: item.color }"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
           >
-            <span class="sw-dot" :style="{ background: item.color }" aria-hidden="true"></span>
-            <span class="sw-menu-text">
-              <b>{{ item.full }}</b>
-              <small>{{ item.desc }}</small>
-            </span>
-            <svg
-              v-if="item.key === current"
-              class="sw-check"
-              :style="{ color: item.color }"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.4"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 12 4.5 4.5L19 7" />
+            <path d="m5 12 4.5 4.5L19 7" />
+          </svg>
+        </NuxtLink>
+        <div class="sw-divider" role="separator"></div>
+        <NuxtLink class="sw-menu-item sw-home" to="/" role="menuitem" @click="open = false">
+          <span class="sw-home-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
+              <path d="m3 8 9 5 9-5" />
+              <path d="M12 13v8" />
             </svg>
-          </NuxtLink>
-          <div class="sw-divider" role="separator"></div>
-          <NuxtLink class="sw-menu-item sw-home" to="/" role="menuitem" @click="open = false">
-            <span class="sw-home-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
-                <path d="m3 8 9 5 9-5" />
-                <path d="M12 13v8" />
-              </svg>
-            </span>
-            <span class="sw-menu-text">
-              <b>出海补给站首页</b>
-              <small>全部工具入口</small>
-            </span>
-          </NuxtLink>
-        </div>
-      </Transition>
-    </div>
+          </span>
+          <span class="sw-menu-text">
+            <b>出海补给站首页</b>
+            <small>全部工具入口</small>
+          </span>
+        </NuxtLink>
+      </div>
+    </Transition>
   </nav>
 </template>
 
@@ -177,8 +175,6 @@ onBeforeUnmount(() => {
   --sw-text: #000000;
   --sw-dim: rgba(60, 60, 67, 0.68);
   --sw-bg: rgba(118, 118, 128, 0.12);
-  --sw-active-bg: #ffffff;
-  --sw-active-text: #000000;
   --sw-hover: rgba(0, 0, 0, 0.05);
   --sw-active-soft: rgba(0, 122, 255, 0.1);
   --sw-menu-bg: #ffffff;
@@ -198,8 +194,6 @@ html.dark .site-switcher {
   --sw-text: #ffffff;
   --sw-dim: rgba(235, 235, 245, 0.62);
   --sw-bg: rgba(118, 118, 128, 0.24);
-  --sw-active-bg: #636366;
-  --sw-active-text: #ffffff;
   --sw-hover: rgba(255, 255, 255, 0.08);
   --sw-active-soft: rgba(10, 132, 255, 0.18);
   --sw-menu-bg: #2c2c2e;
@@ -233,70 +227,12 @@ html.dark .site-switcher {
   outline-offset: 2px;
 }
 
-.sw-inline {
-  display: none;
-  align-items: center;
-  gap: 2px;
-  padding: 3px;
-  border-radius: 999px;
-  background: var(--sw-bg);
-}
-
-.sw-item {
+.site-switcher .sw-trigger {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  height: 30px;
-  padding: 0 11px;
-  border-radius: 999px;
-  color: var(--sw-dim);
-  font-size: 12.5px;
-  font-weight: 500;
-  line-height: 1;
-  white-space: nowrap;
-  transition:
-    color 0.16s ease,
-    background 0.16s ease;
-}
-
-.sw-item:hover {
-  color: var(--sw-text);
-  background: var(--sw-hover);
-}
-
-.sw-item.on {
-  background: var(--sw-active-bg);
-  color: var(--sw-active-text);
-  font-weight: 600;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
-}
-
-.sw-dot {
-  width: 6px;
-  height: 6px;
-  flex: none;
-  border-radius: 50%;
-}
-
-.sw-item:not(.on) .sw-dot {
-  opacity: 0.55;
-}
-
-.sw-item:hover .sw-dot {
-  opacity: 1;
-}
-
-.sw-mobile {
-  position: relative;
-  display: block;
-}
-
-.sw-trigger {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
+  gap: 6px;
   height: 34px;
-  padding: 0 10px;
+  padding: 0 12px;
   border-radius: 999px;
   background: var(--sw-bg);
   color: var(--sw-text);
@@ -307,13 +243,21 @@ html.dark .site-switcher {
   transition: background 0.16s ease;
 }
 
-.sw-trigger:hover {
+.site-switcher .sw-trigger:hover {
   background: var(--sw-hover);
+}
+
+.sw-swap {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  color: var(--sw-dim);
 }
 
 .sw-chevron {
   width: 13px;
   height: 13px;
+  flex: none;
   color: var(--sw-dim);
   transition: transform 0.18s ease;
 }
@@ -340,6 +284,14 @@ html.dark .site-switcher {
   gap: 2px;
 }
 
+.sw-menu-title {
+  padding: 6px 10px 4px;
+  color: var(--sw-dim);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
 .sw-menu-item {
   display: flex;
   align-items: center;
@@ -356,6 +308,13 @@ html.dark .site-switcher {
 
 .sw-menu-item.on {
   background: var(--sw-active-soft);
+}
+
+.sw-dot {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
 }
 
 .sw-menu-text {
@@ -419,13 +378,14 @@ html.dark .site-switcher {
   transform: translateX(-50%) translateY(-4px) scale(0.98);
 }
 
-@media (min-width: 1024px) {
-  .sw-inline {
-    display: inline-flex;
+@media (max-width: 639px) {
+  .sw-label {
+    display: none;
   }
 
-  .sw-mobile {
-    display: none;
+  .site-switcher .sw-trigger {
+    padding: 0 10px;
+    gap: 5px;
   }
 }
 
