@@ -14,7 +14,7 @@
         </span>
         <span class="flex flex-col leading-none">
           <span class="text-[15px] font-semibold tracking-tight text-ink">出海补给站</span>
-          <span class="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-ink-3">CHUHAI SUPPLY</span>
+          <span class="brand-sub mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-ink-3">CHUHAI SUPPLY</span>
         </span>
       </NuxtLink>
 
@@ -54,6 +54,21 @@
           <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m16 18 6-6-6-6" />
             <path d="m8 6-6 6 6 6" />
+          </svg>
+        </a>
+        <a
+          href="https://020417.xyz"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn h-[34px] w-[34px]"
+          aria-label="博客 020417.xyz"
+          title="博客 · 020417.xyz"
+        >
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18" />
+            <path d="M12 3a14 14 0 0 1 0 18" />
+            <path d="M12 3a14 14 0 0 0 0 18" />
           </svg>
         </a>
       </div>

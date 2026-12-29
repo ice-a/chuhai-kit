@@ -986,6 +986,21 @@ html.dark .site-cards {
   }
 }
 
+@media (max-width: 340px) {
+  .site-cards .brand-sub {
+    display: none;
+  }
+
+  .site-cards .nav-actions {
+    gap: 6px;
+  }
+
+  .site-cards .nav-actions .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .site-cards *,
   .site-cards *::before,

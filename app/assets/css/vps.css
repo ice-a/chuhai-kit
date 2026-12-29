@@ -1137,3 +1137,18 @@ html.dark .site-vps {
     margin-left: 0;
   }
 }
+
+@media (max-width: 340px) {
+  .site-vps .brand-sub {
+    display: none;
+  }
+
+  .site-vps .nav-actions {
+    gap: 6px;
+  }
+
+  .site-vps .nav-actions .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+}

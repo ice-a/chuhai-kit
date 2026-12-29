@@ -61,6 +61,21 @@ onMounted(() => {
             <path d="m8 6-6 6 6 6" />
           </svg>
         </a>
+        <a
+          class="icon-btn blog-btn"
+          href="https://020417.xyz"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="博客 020417.xyz"
+          title="博客 · 020417.xyz"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18" />
+            <path d="M12 3a14 14 0 0 1 0 18" />
+            <path d="M12 3a14 14 0 0 0 0 18" />
+          </svg>
+        </a>
       </div>
     </div>
   </header>
@@ -162,7 +177,8 @@ onMounted(() => {
 }
 
 .gh-btn svg,
-.repo-btn svg {
+.repo-btn svg,
+.blog-btn svg {
   width: 16px;
   height: 16px;
 }
@@ -194,6 +210,19 @@ onMounted(() => {
 @media (max-width: 640px) {
   .site-header {
     padding: 8px 12px;
+  }
+}
+
+@media (max-width: 340px) {
+  .brand-text small {
+    display: none;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .header-actions .icon-btn {
+    width: 30px;
+    height: 30px;
   }
 }
 </style>

@@ -175,6 +175,21 @@ onBeforeUnmount(() => {
               <path d="m8 6-6 6 6 6" />
             </svg>
           </a>
+          <a
+            class="icon-btn blog-btn"
+            href="https://020417.xyz"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="博客 020417.xyz"
+            title="博客 · 020417.xyz"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18" />
+              <path d="M12 3a14 14 0 0 1 0 18" />
+              <path d="M12 3a14 14 0 0 0 0 18" />
+            </svg>
+          </a>
         </div>
       </div>
     </header>
@@ -1000,6 +1015,21 @@ footer {
     order: 3;
     flex: 1 0 100%;
     width: 100%;
+  }
+}
+
+@media (max-width: 340px) {
+  .brand-sub {
+    display: none;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .icon-btn {
+    width: 30px;
+    height: 30px;
   }
 }
 

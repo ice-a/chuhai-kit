@@ -524,6 +524,21 @@
   }
 }
 
+@media (max-width: 340px) {
+  .site-sms .glass-bar .brand-sub {
+    display: none;
+  }
+
+  .site-sms .glass-bar .header-actions {
+    gap: 6px;
+  }
+
+  .site-sms .glass-bar .header-actions .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .site-sms *,
   .site-sms *::before,
