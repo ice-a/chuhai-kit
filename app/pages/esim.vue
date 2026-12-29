@@ -7,21 +7,33 @@ import {
   ALL_CAPABILITIES,
   CAPABILITY_META,
   CATEGORY_META,
+  DAYS_OPTIONS,
+  PRICE_OPTIONS,
+  REGION_OPTIONS,
   SORT_OPTIONS,
   hasActiveReferral,
   isCapability,
   isCategory,
+  isDaysRange,
+  isPriceRange,
+  isRegionKey,
   isSortKey,
   normalizePlanItem,
 } from '~/lib/esim/catalog'
+import { parseEsimPlans } from '~/lib/portal/parse'
+import { getPriceStat, getValueStat } from '~/lib/portal/stats'
+import type { CompareItem } from '~/lib/portal/sites'
 import type {
   Capability,
   Category,
+  DaysRange,
   EsimData,
   GuidesData,
+  PriceRange,
   Provider,
   ReferralMap,
   RefreshReport,
+  RegionKey,
   SortKey,
 } from '~/lib/types/esim'
 
@@ -51,6 +63,11 @@ const category = ref<Category | 'all'>('all')
 const caps = ref<Capability[]>([])
 const favoritesOnly = ref(false)
 const sort = ref<SortKey>('default')
+const price = ref<PriceRange>('all')
+const region = ref<RegionKey>('all')
+const days = ref<DaysRange>('all')
+const linkOk = ref(false)
+const promoOnly = ref(false)
 const mounted = ref(false)
 
 const {
@@ -59,7 +76,12 @@ const {
   toggle: toggleFavorite,
   isFavorite,
 } = useEsimFavorites()
+const { ids: compareIds, load: loadCompare } = useCompare('esim')
 const { init: initTheme } = useEsimTheme()
+
+const parsedPlans = computed(
+  () => new Map(data.providers.map((provider) => [provider.id, parseEsimPlans(provider.plans)])),
+)
 
 const counts = computed<Record<Category | 'all', number>>(() => {
   const result: Record<Category | 'all', number> = {
@@ -83,6 +105,21 @@ const filtered = computed(() => {
     if (activeCaps.length && !activeCaps.every((cap) => provider.capabilities.includes(cap))) {
       return false
     }
+    const stats = parsedPlans.value.get(provider.id)
+    if (price.value !== 'all') {
+      const min = stats?.minUsd
+      if (min == null) return false
+      if (price.value === 'high' ? min <= 20 : min > Number(price.value)) return false
+    }
+    if (region.value !== 'all' && !(stats?.regions ?? []).includes(region.value)) return false
+    if (days.value !== 'all') {
+      const list = stats?.days ?? []
+      if (days.value === 'short' && !list.some((d) => d <= 7)) return false
+      if (days.value === 'mid' && !list.some((d) => d >= 8 && d <= 30)) return false
+      if (days.value === 'long' && !list.some((d) => d > 30)) return false
+    }
+    if (linkOk.value && report.results[provider.id]?.status !== 'ok') return false
+    if (promoOnly.value && !hasActiveReferral(referrals[provider.id])) return false
     if (needle) {
       const haystack = [
         provider.name,
@@ -110,6 +147,12 @@ const filtered = computed(() => {
     list = [...list].sort(
       (a, b) => referralRank(a) - referralRank(b) || b.plans.length - a.plans.length,
     )
+  } else if (sort.value === 'value') {
+    const score = (provider: Provider) => {
+      const stats = parsedPlans.value.get(provider.id)
+      return stats?.minUsdPerGb ?? stats?.minUsdPerDay ?? Number.POSITIVE_INFINITY
+    }
+    list = [...list].sort((a, b) => score(a) - score(b))
   } else {
     list = [...list].sort((a, b) => referralRank(a) - referralRank(b))
   }
@@ -119,6 +162,51 @@ const filtered = computed(() => {
 const visibleReferralCount = computed(
   () => filtered.value.filter((provider) => hasActiveReferral(referrals[provider.id])).length,
 )
+
+function linkLabel(id: string): string {
+  const link = report.results[id]
+  if (!link) return '待核查'
+  if (link.status === 'ok') return link.titleChanged ? '页面有变化' : '链接正常'
+  if (link.status === 'blocked') return '站点限制核查'
+  return '本次未连上'
+}
+
+const compareItems = computed<CompareItem[]>(() => {
+  const map = new Map(data.providers.map((provider) => [provider.id, provider]))
+  return compareIds.value
+    .map((id) => map.get(id))
+    .filter((provider): provider is Provider => Boolean(provider))
+    .map((provider) => {
+      const referral = referrals[provider.id]
+      const active = hasActiveReferral(referral)
+      return {
+        id: provider.id,
+        name: provider.name,
+        subtitle: provider.tagline,
+        url: provider.url,
+        rows: [
+          { label: '分类', value: CATEGORY_META[provider.category].label },
+          {
+            label: '能力',
+            value:
+              provider.capabilities.map((cap) => CAPABILITY_META[cap].label).join(' / ') || '—',
+          },
+          {
+            label: '参考套餐',
+            value: provider.plans.map((plan) => normalizePlanItem(plan).text).join('；'),
+          },
+          { label: '说明', value: provider.note },
+          { label: '链接状态', value: linkLabel(provider.id) },
+          {
+            label: '推广码',
+            value: active ? referral?.code?.trim() || referral?.label?.trim() || '有专属优惠' : '—',
+          },
+          { label: '性价比', value: getValueStat('esim', provider.id)?.label ?? '—' },
+          { label: '今日最低', value: getPriceStat('esim', provider.id)?.latestText ?? '—' },
+        ],
+      }
+    })
+})
 
 interface ActiveChip {
   key: string
@@ -155,6 +243,54 @@ const activeChips = computed<ActiveChip[]>(() => {
       },
     })
   }
+  if (price.value !== 'all') {
+    const label = PRICE_OPTIONS.find((opt) => opt.value === price.value)?.label || price.value
+    chips.push({
+      key: 'price',
+      label: `价格：${label}`,
+      clear: () => {
+        price.value = 'all'
+      },
+    })
+  }
+  if (region.value !== 'all') {
+    const label = REGION_OPTIONS.find((opt) => opt.value === region.value)?.label || region.value
+    chips.push({
+      key: 'region',
+      label: `覆盖：${label}`,
+      clear: () => {
+        region.value = 'all'
+      },
+    })
+  }
+  if (days.value !== 'all') {
+    const label = DAYS_OPTIONS.find((opt) => opt.value === days.value)?.label || days.value
+    chips.push({
+      key: 'days',
+      label: `天数：${label}`,
+      clear: () => {
+        days.value = 'all'
+      },
+    })
+  }
+  if (linkOk.value) {
+    chips.push({
+      key: 'linkOk',
+      label: '仅看链接正常',
+      clear: () => {
+        linkOk.value = false
+      },
+    })
+  }
+  if (promoOnly.value) {
+    chips.push({
+      key: 'promoOnly',
+      label: '仅看带推广码',
+      clear: () => {
+        promoOnly.value = false
+      },
+    })
+  }
   if (q.value.trim()) {
     chips.push({
       key: 'q',
@@ -185,6 +321,11 @@ function resetFilters() {
   caps.value = []
   favoritesOnly.value = false
   sort.value = 'default'
+  price.value = 'all'
+  region.value = 'all'
+  days.value = 'all'
+  linkOk.value = false
+  promoOnly.value = false
 }
 
 function selectCategory(next: Category | 'all') {
@@ -202,17 +343,27 @@ function queryValue(value: unknown): string {
 
 function applyQuery() {
   const qParam = queryValue(route.query.q)
-  if (qParam) q.value = qParam
+  q.value = qParam
   const catParam = queryValue(route.query.cat)
-  if (isCategory(catParam)) category.value = catParam
+  category.value = isCategory(catParam) ? catParam : 'all'
   const capsParam = queryValue(route.query.caps)
   if (capsParam) {
     const parsed = capsParam.split(',').filter(isCapability)
     caps.value = ALL_CAPABILITIES.filter((cap) => parsed.includes(cap))
+  } else {
+    caps.value = []
   }
-  if (queryValue(route.query.fav) === '1') favoritesOnly.value = true
+  favoritesOnly.value = queryValue(route.query.fav) === '1'
   const sortParam = queryValue(route.query.sort)
-  if (isSortKey(sortParam)) sort.value = sortParam
+  sort.value = isSortKey(sortParam) ? sortParam : 'default'
+  const priceParam = queryValue(route.query.price)
+  price.value = isPriceRange(priceParam) ? priceParam : 'all'
+  const regionParam = queryValue(route.query.region)
+  region.value = isRegionKey(regionParam) ? regionParam : 'all'
+  const daysParam = queryValue(route.query.days)
+  days.value = isDaysRange(daysParam) ? daysParam : 'all'
+  linkOk.value = queryValue(route.query.link) === '1'
+  promoOnly.value = queryValue(route.query.promo) === '1'
 }
 
 function syncQuery() {
@@ -223,15 +374,28 @@ function syncQuery() {
   if (caps.value.length) params.set('caps', caps.value.join(','))
   if (favoritesOnly.value) params.set('fav', '1')
   if (sort.value !== 'default') params.set('sort', sort.value)
+  if (price.value !== 'all') params.set('price', price.value)
+  if (region.value !== 'all') params.set('region', region.value)
+  if (days.value !== 'all') params.set('days', days.value)
+  if (linkOk.value) params.set('link', '1')
+  if (promoOnly.value) params.set('promo', '1')
   const query = params.toString()
   const url = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`
   window.history.replaceState(window.history.state, '', url)
 }
 
 watch(
-  [q, category, caps, favoritesOnly, sort],
+  [q, category, caps, favoritesOnly, sort, price, region, days, linkOk, promoOnly],
   () => {
     if (mounted.value) syncQuery()
+  },
+  { deep: true },
+)
+
+watch(
+  () => route.query,
+  () => {
+    if (mounted.value) applyQuery()
   },
   { deep: true },
 )
@@ -239,6 +403,7 @@ watch(
 onMounted(async () => {
   initTheme()
   loadFavorites()
+  loadCompare()
   await router.isReady()
   applyQuery()
   mounted.value = true
@@ -263,6 +428,11 @@ onMounted(async () => {
         v-model:caps="caps"
         v-model:favoritesOnly="favoritesOnly"
         v-model:sort="sort"
+        v-model:price="price"
+        v-model:region="region"
+        v-model:days="days"
+        v-model:linkOk="linkOk"
+        v-model:promoOnly="promoOnly"
         :counts="counts"
         :favorite-count="favorites.length"
       />
@@ -344,6 +514,8 @@ onMounted(async () => {
       :reading-guide="guides.readingGuide"
       :mainland-tips="guides.mainlandTips"
     />
+
+    <CompareBar site="esim" :items="compareItems" />
   </div>
 </template>
 

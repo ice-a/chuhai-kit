@@ -524,7 +524,7 @@
   }
 }
 
-@media (max-width: 340px) {
+@media (max-width: 420px) {
   .site-sms .glass-bar .brand-sub {
     display: none;
   }
@@ -536,6 +536,12 @@
   .site-sms .glass-bar .header-actions .icon-btn {
     width: 30px;
     height: 30px;
+  }
+}
+
+@media (max-width: 340px) {
+  .site-sms .glass-bar .brand-text {
+    display: none;
   }
 }
 

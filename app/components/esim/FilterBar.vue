@@ -4,9 +4,19 @@ import {
   ALL_CATEGORIES,
   CAPABILITY_META,
   CATEGORY_META,
+  DAYS_OPTIONS,
+  PRICE_OPTIONS,
+  REGION_OPTIONS,
   SORT_OPTIONS,
 } from '~/lib/esim/catalog'
-import type { Capability, Category, SortKey } from '~/lib/types/esim'
+import type {
+  Capability,
+  Category,
+  DaysRange,
+  PriceRange,
+  RegionKey,
+  SortKey,
+} from '~/lib/types/esim'
 
 const props = defineProps<{
   q: string
@@ -14,6 +24,11 @@ const props = defineProps<{
   caps: Capability[]
   favoritesOnly: boolean
   sort: SortKey
+  price: PriceRange
+  region: RegionKey
+  days: DaysRange
+  linkOk: boolean
+  promoOnly: boolean
   counts: Record<Category | 'all', number>
   favoriteCount: number
 }>()
@@ -24,6 +39,11 @@ const emit = defineEmits<{
   'update:caps': [value: Capability[]]
   'update:favoritesOnly': [value: boolean]
   'update:sort': [value: SortKey]
+  'update:price': [value: PriceRange]
+  'update:region': [value: RegionKey]
+  'update:days': [value: DaysRange]
+  'update:linkOk': [value: boolean]
+  'update:promoOnly': [value: boolean]
 }>()
 
 const searchInput = ref<HTMLInputElement | null>(null)
@@ -164,6 +184,67 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
             <span>{{ CAPABILITY_META[cap].label }}</span>
           </button>
         </div>
+      </div>
+
+      <div class="filter-row filter-row-extra">
+        <span class="extra-label">
+          <EsimAppIcon name="filter" />
+          更多
+        </span>
+        <label class="extra-select">
+          <span class="sr-only">价格区间</span>
+          <select
+            :value="props.price"
+            @change="emit('update:price', ($event.target as HTMLSelectElement).value as PriceRange)"
+          >
+            <option v-for="opt in PRICE_OPTIONS" :key="opt.value" :value="opt.value">
+              {{ opt.label }}
+            </option>
+          </select>
+          <EsimAppIcon name="chevron-down" class="select-chevron" />
+        </label>
+        <label class="extra-select">
+          <span class="sr-only">覆盖地区</span>
+          <select
+            :value="props.region"
+            @change="emit('update:region', ($event.target as HTMLSelectElement).value as RegionKey)"
+          >
+            <option v-for="opt in REGION_OPTIONS" :key="opt.value" :value="opt.value">
+              {{ opt.label }}
+            </option>
+          </select>
+          <EsimAppIcon name="chevron-down" class="select-chevron" />
+        </label>
+        <label class="extra-select">
+          <span class="sr-only">套餐天数</span>
+          <select
+            :value="props.days"
+            @change="emit('update:days', ($event.target as HTMLSelectElement).value as DaysRange)"
+          >
+            <option v-for="opt in DAYS_OPTIONS" :key="opt.value" :value="opt.value">
+              {{ opt.label }}
+            </option>
+          </select>
+          <EsimAppIcon name="chevron-down" class="select-chevron" />
+        </label>
+        <button
+          type="button"
+          class="extra-toggle"
+          :class="{ active: props.linkOk }"
+          :aria-pressed="props.linkOk"
+          @click="emit('update:linkOk', !props.linkOk)"
+        >
+          仅看链接正常
+        </button>
+        <button
+          type="button"
+          class="extra-toggle"
+          :class="{ active: props.promoOnly }"
+          :aria-pressed="props.promoOnly"
+          @click="emit('update:promoOnly', !props.promoOnly)"
+        >
+          仅看带推广码
+        </button>
       </div>
     </div>
   </div>
@@ -497,6 +578,84 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 }
 
 .cap-chip.active {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.filter-row-extra {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.extra-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 2px;
+  color: var(--text-3);
+  font-size: 12px;
+}
+
+.extra-select {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 8px 0 10px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  color: var(--text-2);
+  font-size: 12.5px;
+  transition: background 0.16s ease;
+}
+
+.extra-select:hover {
+  background: color-mix(in srgb, var(--text) 10%, transparent);
+}
+
+.extra-select select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  padding: 0 16px 0 0;
+  cursor: pointer;
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+
+.extra-select .select-chevron {
+  right: 6px;
+  font-size: 12px;
+}
+
+.extra-toggle {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--bg-soft);
+  color: var(--text-2);
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    color 0.16s ease,
+    background 0.16s ease;
+}
+
+.extra-toggle:hover {
+  color: var(--text);
+}
+
+.extra-toggle.active {
   background: var(--accent-soft);
   color: var(--accent-text);
   font-weight: 600;

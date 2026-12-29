@@ -13,6 +13,7 @@ import {
   resolveReferralUrl,
   tokenizePlan,
 } from '~/lib/esim/catalog'
+import { getPriceStat, getValueStat } from '~/lib/portal/stats'
 import type { LinkResult, Provider, Referral } from '~/lib/types/esim'
 
 const props = defineProps<{
@@ -28,6 +29,10 @@ const emit = defineEmits<{
 
 const categoryMeta = computed(() => CATEGORY_META[props.provider.category])
 const initial = computed(() => providerInitial(props.provider.name))
+const priceStat = computed(() => getPriceStat('esim', props.provider.id))
+const valueStat = computed(() => getValueStat('esim', props.provider.id))
+const { has: isComparing, toggle: toggleCompare, isFull: compareFull } = useCompare('esim')
+const comparing = computed(() => isComparing(props.provider.id))
 
 const statusInfo = computed(() => {
   const link = props.link
@@ -144,20 +149,35 @@ onBeforeUnmount(() => {
               <EsimAppIcon name="gift" />
               {{ referralLabel }}
             </span>
+            <PriceBadge :stat="priceStat" />
+            <ValueBadge :stat="valueStat" />
           </div>
         </div>
       </div>
-      <button
-        type="button"
-        class="fav-btn"
-        :class="{ active: props.favorite }"
-        :aria-pressed="props.favorite"
-        :aria-label="props.favorite ? `取消收藏 ${props.provider.name}` : `收藏 ${props.provider.name}`"
-        :title="props.favorite ? '取消收藏' : '收藏'"
-        @click="emit('toggle-favorite', props.provider.id)"
-      >
-        <EsimAppIcon name="star" />
-      </button>
+      <div class="card-actions">
+        <button
+          type="button"
+          class="compare-btn"
+          :class="{ active: comparing }"
+          :aria-pressed="comparing"
+          :aria-label="comparing ? `移出对比 ${props.provider.name}` : `加入对比 ${props.provider.name}`"
+          :title="comparing ? '移出对比' : compareFull ? '最多对比 4 项' : '加入对比'"
+          @click="toggleCompare(props.provider.id)"
+        >
+          <EsimAppIcon name="compare" />
+        </button>
+        <button
+          type="button"
+          class="fav-btn"
+          :class="{ active: props.favorite }"
+          :aria-pressed="props.favorite"
+          :aria-label="props.favorite ? `取消收藏 ${props.provider.name}` : `收藏 ${props.provider.name}`"
+          :title="props.favorite ? '取消收藏' : '收藏'"
+          @click="emit('toggle-favorite', props.provider.id)"
+        >
+          <EsimAppIcon name="star" />
+        </button>
+      </div>
     </header>
 
     <p class="tagline">{{ props.provider.tagline }}</p>
@@ -243,15 +263,18 @@ onBeforeUnmount(() => {
         <span>{{ statusInfo.label }}</span>
         <span v-if="checkedLabel" class="checked-at">· {{ checkedLabel }}</span>
       </span>
-      <a
-        class="source-link"
-        :href="props.provider.url"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        官网 / 来源
-        <EsimAppIcon name="arrow-up-right" />
-      </a>
+      <div class="foot-right">
+        <FeedbackLink site="esim" :name="props.provider.name" :url="props.provider.url" />
+        <a
+          class="source-link"
+          :href="props.provider.url"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          官网 / 来源
+          <EsimAppIcon name="arrow-up-right" />
+        </a>
+      </div>
     </footer>
   </article>
 </template>
@@ -265,6 +288,7 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  min-width: 0;
   padding: 22px;
   border-radius: var(--radius-lg);
   border: 0.5px solid var(--border);
@@ -385,7 +409,15 @@ onBeforeUnmount(() => {
   font-size: 12px;
 }
 
-.fav-btn {
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
+
+.fav-btn,
+.compare-btn {
   display: grid;
   place-items: center;
   width: 34px;
@@ -406,7 +438,13 @@ onBeforeUnmount(() => {
   color: var(--amber);
 }
 
-.fav-btn:active {
+.compare-btn:hover {
+  background: var(--bg-soft);
+  color: var(--accent-text);
+}
+
+.fav-btn:active,
+.compare-btn:active {
   transform: scale(0.92);
 }
 
@@ -417,6 +455,18 @@ onBeforeUnmount(() => {
 
 .fav-btn.active .app-icon {
   fill: currentColor;
+}
+
+.compare-btn.active {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.foot-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .tagline {

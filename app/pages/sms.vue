@@ -21,12 +21,17 @@
         v-model:caps="filters.caps"
         v-model:hide-discontinued="filters.hideDiscontinued"
         v-model:sort="filters.sort"
+        v-model:price="filters.price"
+        v-model:link-ok="filters.linkOk"
+        v-model:promo-only="filters.promoOnly"
+        v-model:favorites-only="filters.favoritesOnly"
         :platforms="filteredPlatforms"
         :total="platforms.length"
         :stats="stats"
         :link-status="linkStatus"
         :price-checked-at="meta.priceCheckedAt"
         :refreshing="refreshing"
+        :favorite-count="favorites.sms.length"
         @refresh="handleRefresh"
       />
 
@@ -35,13 +40,18 @@
 
     <SmsSiteFooter :last-updated="lastUpdated" :price-checked-at="meta.priceCheckedAt" />
     <SmsToastHost />
+    <CompareBar site="sms" :items="compareItems" />
   </div>
 </template>
 
 <script setup lang="ts">
+import { parseSmsHighlights } from '~/lib/portal/parse'
+import { getPriceStat, getValueStat } from '~/lib/portal/stats'
+import type { CompareItem } from '~/lib/portal/sites'
 import { filterPlatforms } from '~/lib/sms/catalog'
 import { formatDateTime, todayInShanghai } from '~/lib/sms/format'
-import type { Capability, CatalogFilters } from '~/lib/types/sms'
+import { CAP_META, CATEGORY_META, LINK_STATE_META } from '~/lib/sms/site'
+import type { Capability, CatalogFilters, Platform, PriceRange } from '~/lib/types/sms'
 
 useHead({
   title: '接码平台汇总 · 国外付费 / 国内平台 / 免费公开',
@@ -63,6 +73,9 @@ useHead({
 const { platforms, meta, linkStatus, livePrices, refreshing, lastUpdated, refresh } = useSmsCatalog()
 const { show: showToast } = useSmsToast()
 const { syncThemeFromDom } = useSmsTheme()
+const referrals = useSmsReferrals()
+const { favorites, load: loadFavorites } = useFavorites()
+const { ids: compareIds, load: loadCompare } = useCompare('sms')
 
 const filters = reactive<CatalogFilters>({
   category: 'all',
@@ -70,6 +83,10 @@ const filters = reactive<CatalogFilters>({
   caps: [],
   hideDiscontinued: false,
   sort: 'default',
+  price: 'all',
+  linkOk: false,
+  promoOnly: false,
+  favoritesOnly: false,
 })
 
 const stats = computed(() => {
@@ -84,7 +101,54 @@ const stats = computed(() => {
   }
 })
 
-const filteredPlatforms = computed(() => filterPlatforms(platforms.value, filters))
+const filteredPlatforms = computed(() =>
+  filterPlatforms(platforms.value, filters, {
+    linkStatus: linkStatus.value,
+    referrals,
+    favorites: favorites.value.sms,
+  }),
+)
+
+const compareItems = computed<CompareItem[]>(() => {
+  const map = new Map(platforms.value.map((platform) => [platform.id, platform]))
+  return compareIds.value
+    .map((id) => map.get(id))
+    .filter((platform): platform is Platform => Boolean(platform))
+    .map((platform) => {
+      const link = linkStatus.value?.results?.[platform.id]
+      const linkMeta = link ? LINK_STATE_META[link.state] : null
+      const price = parseSmsHighlights(platform.highlights)
+      const referral = referrals[platform.id]
+      return {
+        id: platform.id,
+        name: platform.name,
+        subtitle: platform.summary,
+        url: platform.url,
+        rows: [
+          { label: '分类', value: CATEGORY_META[platform.category].label },
+          {
+            label: '能力',
+            value: platform.caps.map((cap) => CAP_META[cap].label).join(' / ') || '—',
+          },
+          { label: '状态', value: platform.statusLabel || (platform.status === 'active' ? '正常' : platform.status) },
+          {
+            label: '亮点 / 价格',
+            value: platform.highlights
+              .map((item) => (typeof item === 'string' ? item : item.text))
+              .join('；'),
+          },
+          { label: '说明', value: platform.note },
+          { label: '链接状态', value: linkMeta?.label ?? '未核查' },
+          {
+            label: '推广码',
+            value: referral?.code?.trim() || referral?.label?.trim() || '—',
+          },
+          { label: '性价比', value: getValueStat('sms', platform.id)?.label ?? '—' },
+          { label: '今日最低', value: getPriceStat('sms', platform.id)?.latestText ?? price.minText ?? '—' },
+        ],
+      }
+    })
+})
 
 function scrollToId(id: string) {
   const target = document.getElementById(id)
@@ -123,7 +187,16 @@ function readFiltersFromUrl() {
   }
   if (params.get('active') === '1') filters.hideDiscontinued = true
   const sort = params.get('sort')
-  if (sort === 'default' || sort === 'name' || sort === 'category') filters.sort = sort
+  if (sort === 'default' || sort === 'name' || sort === 'category' || sort === 'price') {
+    filters.sort = sort
+  }
+  const price = params.get('price')
+  if (price === 'all' || price === 'low' || price === 'mid' || price === 'high') {
+    filters.price = price as PriceRange
+  }
+  filters.linkOk = params.get('link') === '1'
+  filters.promoOnly = params.get('promo') === '1'
+  filters.favoritesOnly = params.get('fav') === '1'
 }
 
 let syncTimer: ReturnType<typeof setTimeout> | null = null
@@ -137,6 +210,10 @@ function syncFiltersToUrl() {
     if (filters.caps.length) params.set('caps', filters.caps.join(','))
     if (filters.hideDiscontinued) params.set('active', '1')
     if (filters.sort !== 'default') params.set('sort', filters.sort)
+    if (filters.price !== 'all') params.set('price', filters.price)
+    if (filters.linkOk) params.set('link', '1')
+    if (filters.promoOnly) params.set('promo', '1')
+    if (filters.favoritesOnly) params.set('fav', '1')
     const queryString = params.toString()
     const url = `${window.location.pathname}${queryString ? `?${queryString}` : ''}${window.location.hash}`
     window.history.replaceState(window.history.state, '', url)
@@ -147,6 +224,8 @@ watch(filters, syncFiltersToUrl, { deep: true })
 
 onMounted(() => {
   syncThemeFromDom()
+  loadFavorites()
+  loadCompare()
   readFiltersFromUrl()
   syncFiltersToUrl()
 

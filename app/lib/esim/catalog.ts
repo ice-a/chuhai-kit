@@ -1,4 +1,14 @@
-import type { Capability, Category, LinkStatus, PlanItem, Referral, SortKey } from '~/lib/types/esim'
+import type {
+  Capability,
+  Category,
+  DaysRange,
+  LinkStatus,
+  PlanItem,
+  PriceRange,
+  Referral,
+  RegionKey,
+  SortKey,
+} from '~/lib/types/esim'
 
 export const ALL_CATEGORIES: Array<Category | 'all'> = ['all', 'data', 'real', 'virtual']
 export const ALL_CAPABILITIES: Capability[] = ['data', 'sms', 'voice']
@@ -30,7 +40,53 @@ export const SORT_OPTIONS: Array<{ value: SortKey; label: string }> = [
   { value: 'default', label: '默认排序（推广优先）' },
   { value: 'name', label: '名称 A–Z' },
   { value: 'plans', label: '套餐数多 → 少' },
+  { value: 'value', label: '性价比优先（$/GB 低 → 高）' },
 ]
+
+export const PRICE_OPTIONS: Array<{ value: PriceRange; label: string }> = [
+  { value: 'all', label: '价格不限' },
+  { value: '5', label: '≤ $5' },
+  { value: '10', label: '≤ $10' },
+  { value: '20', label: '≤ $20' },
+  { value: 'high', label: '> $20' },
+]
+
+export const DAYS_OPTIONS: Array<{ value: DaysRange; label: string }> = [
+  { value: 'all', label: '天数不限' },
+  { value: 'short', label: '≤ 7 天' },
+  { value: 'mid', label: '8–30 天' },
+  { value: 'long', label: '> 30 天' },
+]
+
+export const REGION_OPTIONS: Array<{ value: RegionKey; label: string }> = [
+  { value: 'all', label: '覆盖不限' },
+  { value: 'global', label: '全球' },
+  { value: 'china', label: '含中国' },
+  { value: 'asia', label: '亚洲' },
+  { value: 'japan', label: '日本' },
+  { value: 'usa', label: '美国' },
+  { value: 'europe', label: '欧洲' },
+]
+
+export function isPriceRange(value: string | null): value is PriceRange {
+  return value === 'all' || value === '5' || value === '10' || value === '20' || value === 'high'
+}
+
+export function isDaysRange(value: string | null): value is DaysRange {
+  return value === 'all' || value === 'short' || value === 'mid' || value === 'long'
+}
+
+export function isRegionKey(value: string | null): value is RegionKey {
+  return (
+    value === 'all' ||
+    value === 'global' ||
+    value === 'china' ||
+    value === 'asia' ||
+    value === 'japan' ||
+    value === 'usa' ||
+    value === 'europe'
+  )
+}
 
 export function isHttpUrl(value: unknown): value is string {
   if (typeof value !== 'string' || !value.trim()) return false
@@ -119,7 +175,7 @@ export function isCapability(value: string): value is Capability {
 }
 
 export function isSortKey(value: string | null): value is SortKey {
-  return value === 'default' || value === 'name' || value === 'plans'
+  return value === 'default' || value === 'name' || value === 'plans' || value === 'value'
 }
 
 const PRICE_RE =

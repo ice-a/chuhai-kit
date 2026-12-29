@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import portalSummary from '~~/data/portal/summary.json'
+import { getPriceStats } from '~/lib/portal/stats'
+import { formatUsd, generalFeedbackUrl, SITE_META } from '~/lib/portal/sites'
 
 useHead({
   title: '出海补给站 · eSIM / 接码 / VPS / 港卡',
@@ -12,13 +14,92 @@ useHead({
   ],
 })
 
-const { theme, init, toggle } = useAppTheme()
-const mounted = ref(false)
+const { init } = useAppTheme()
+const { openSearch } = useGlobalSearch()
+const { openDrawer } = useFavoritesUI()
+const { total: favTotal, load: loadFavorites } = useFavorites()
 
 onMounted(() => {
   init()
-  mounted.value = true
+  loadFavorites()
 })
+
+const priceStats = getPriceStats()
+const trackedCount =
+  Object.keys(priceStats.sites.esim).length +
+  Object.keys(priceStats.sites.sms).length +
+  Object.keys(priceStats.sites.vps).length
+const esimTracked = Object.keys(priceStats.sites.esim).length
+const smsTracked = Object.keys(priceStats.sites.sms).length
+const vpsTracked = Object.keys(priceStats.sites.vps).length
+
+const scenarios = [
+  {
+    key: 'verify',
+    title: '注册海外服务 / 收验证码',
+    desc: '需要一个能收短信的号码？先看接码平台，再看真号码 eSIM。',
+    color: '#34c759',
+    soft: 'rgba(52, 199, 89, 0.14)',
+    icon: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/><path d="M8 9h8M8 13h5"/>',
+    links: [
+      { label: '接码 · 支持 API', to: '/sms?cat=foreign&caps=api' },
+      { label: '接码 · 可长租', to: '/sms?cat=foreign&caps=rent' },
+      { label: 'eSIM · 真号码', to: '/esim?cat=real' },
+    ],
+  },
+  {
+    key: 'travel',
+    title: '出国旅行上网',
+    desc: '按目的地和天数挑流量 eSIM，先看低价档，再看全球/亚洲覆盖。',
+    color: '#007aff',
+    soft: 'rgba(0, 122, 255, 0.12)',
+    icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/>',
+    links: [
+      { label: '流量 eSIM · ≤$10', to: '/esim?cat=data&price=10' },
+      { label: '短期 ≤7 天', to: '/esim?cat=data&days=short' },
+      { label: '全球覆盖', to: '/esim?region=global' },
+    ],
+  },
+  {
+    key: 'server',
+    title: '建站 / 跑服务',
+    desc: '预算优先看国际超便宜，需要稳定线路看亚洲优化，要发票/生态看大厂云。',
+    color: '#ff9500',
+    soft: 'rgba(255, 149, 0, 0.14)',
+    icon: '<rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/>',
+    links: [
+      { label: '超便宜 · ≤$10/月', to: '/vps?cat=cheap&price=10' },
+      { label: '支持支付宝', to: '/vps?caps=a' },
+      { label: '亚洲优化', to: '/vps?cat=asia' },
+    ],
+  },
+  {
+    key: 'card',
+    title: '开港卡 / 海外消费',
+    desc: '需要实体卡、邀请码或不想赴港？按条件筛一遍再决定。',
+    color: '#af52de',
+    soft: 'rgba(175, 82, 222, 0.14)',
+    icon: '<rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/>',
+    links: [
+      { label: '港卡 / 虚拟银行', to: '/cards?cat=hk' },
+      { label: '有实体卡', to: '/cards?physical=1' },
+      { label: '带邀请码', to: '/cards?invite=1' },
+    ],
+  },
+  {
+    key: 'keep',
+    title: '长期养号 / 保号',
+    desc: '需要长期收码就看可长租的接码平台，或能长期保号的真号码 eSIM。',
+    color: '#5856d6',
+    soft: 'rgba(88, 86, 214, 0.12)',
+    icon: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/>',
+    links: [
+      { label: '接码 · 可长租', to: '/sms?caps=rent' },
+      { label: 'eSIM · 真号码 + 短信', to: '/esim?cat=real&caps=sms' },
+      { label: 'eSIM · 虚拟号码', to: '/esim?cat=virtual' },
+    ],
+  },
+]
 
 function formatDateTime(iso?: string | null): string {
   if (!iso) return '—'
@@ -100,101 +181,11 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="portal">
-    <header class="nav">
-      <div class="nav-in">
-        <NuxtLink class="brand" to="/" aria-label="出海补给站 首页" @click="scrollToTop">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
-              <path d="m3 8 9 5 9-5" />
-              <path d="M12 13v8" />
-            </svg>
-          </span>
-          <span class="brand-text">
-            <span class="brand-name">出海补给站</span>
-            <span class="brand-sub">CHUHAI SUPPLY</span>
-          </span>
-        </NuxtLink>
-        <SiteSwitcher />
-        <div class="nav-actions">
-          <button
-            class="icon-btn"
-            type="button"
-            :aria-label="theme === 'dark' ? '切换到浅色主题' : '切换到深色主题'"
-            :title="theme === 'dark' ? '切换到浅色主题' : '切换到深色主题'"
-            @click="toggle"
-          >
-            <svg
-              v-if="mounted && theme === 'dark'"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
-            </svg>
-            <svg
-              v-else
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
-            </svg>
-          </button>
-          <a
-            class="icon-btn gh-btn"
-            href="https://github.com/ice-a"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub · ice-a"
-            title="GitHub · ice-a"
-          >
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
-            </svg>
-          </a>
-          <a
-            class="icon-btn repo-btn"
-            href="https://github.com/ice-a/chuhai-kit"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="项目仓库 ice-a/chuhai-kit"
-            title="项目仓库 · ice-a/chuhai-kit"
-          >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m16 18 6-6-6-6" />
-              <path d="m8 6-6 6 6 6" />
-            </svg>
-          </a>
-          <a
-            class="icon-btn blog-btn"
-            href="https://020417.xyz"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="博客 020417.xyz"
-            title="博客 · 020417.xyz"
-          >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9" />
-              <path d="M3 12h18" />
-              <path d="M12 3a14 14 0 0 1 0 18" />
-              <path d="M12 3a14 14 0 0 0 0 18" />
-            </svg>
-          </a>
-        </div>
-      </div>
-    </header>
+    <PortalHeader />
 
     <main class="page">
+      <SharedFavoritesBanner />
+
       <section class="hero">
         <div class="hero-copy">
           <span class="eyebrow">
@@ -207,6 +198,14 @@ onBeforeUnmount(() => {
           <p class="sub">
             eSIM 流量、接码号码、便宜 VPS、港卡 / 国际卡与 U 卡——出海路上需要的，一站备齐。
           </p>
+          <button type="button" class="hero-search" @click="openSearch">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <span>搜索 eSIM / 接码 / VPS / 港卡…</span>
+            <kbd>⌘K</kbd>
+          </button>
           <div class="hero-actions">
             <a class="hero-btn" href="#sites" @click.prevent="browseAll">
               浏览全部工具
@@ -214,6 +213,13 @@ onBeforeUnmount(() => {
                 <path d="M12 5v14M6 13l6 6 6-6" />
               </svg>
             </a>
+            <button type="button" class="hero-btn ghost" @click="openDrawer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />
+              </svg>
+              我的清单
+              <span v-if="favTotal > 0" class="hero-count">{{ favTotal }}</span>
+            </button>
             <span class="hero-note">4 个分类 · 一站备齐</span>
           </div>
         </div>
@@ -382,9 +388,94 @@ onBeforeUnmount(() => {
         </NuxtLink>
       </section>
 
+      <section class="scenarios" aria-labelledby="scenarios-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">场景向导</p>
+            <h2 id="scenarios-title">我要做什么？</h2>
+            <p class="section-sub">按需求直接跳到对应站点，并自动带上筛选条件。</p>
+          </div>
+        </div>
+        <div class="scenario-grid">
+          <article
+            v-for="scenario in scenarios"
+            :key="scenario.key"
+            class="scenario"
+            :style="{ '--scenario-color': scenario.color, '--scenario-soft': scenario.soft }"
+          >
+            <div class="scenario-top">
+              <span class="scenario-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" v-html="scenario.icon" />
+              </span>
+              <h3>{{ scenario.title }}</h3>
+            </div>
+            <p>{{ scenario.desc }}</p>
+            <div class="scenario-links">
+              <NuxtLink v-for="link in scenario.links" :key="link.to" class="scenario-link" :to="link.to">
+                {{ link.label }}
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 6 6 6-6 6" />
+                </svg>
+              </NuxtLink>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="track" aria-labelledby="track-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">价格追踪</p>
+            <h2 id="track-title">每天记录价格，降价一眼看到</h2>
+            <p class="section-sub">
+              已追踪 {{ trackedCount }} 个条目 · 已记录 {{ priceStats.days }} 天<template v-if="priceStats.firstDate">（{{ priceStats.firstDate }} 起）</template>
+            </p>
+          </div>
+          <NuxtLink class="track-link" to="/changelog">
+            查看更新日志
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 6 6 6-6 6" />
+            </svg>
+          </NuxtLink>
+        </div>
+
+        <div v-if="priceStats.drops.length" class="track-list">
+          <NuxtLink
+            v-for="drop in priceStats.drops.slice(0, 6)"
+            :key="`${drop.site}:${drop.id}`"
+            class="track-item"
+            :to="{ path: SITE_META[drop.site].href, query: { q: drop.name } }"
+          >
+            <span class="track-site">{{ SITE_META[drop.site].short }}</span>
+            <b>{{ drop.name }}</b>
+            <span class="track-change">{{ drop.fromText }} → {{ drop.toText }}</span>
+            <span class="track-down">↓ {{ formatUsd(drop.change) }}</span>
+          </NuxtLink>
+        </div>
+        <div v-else class="track-empty">
+          <span class="track-empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+          </span>
+          <div>
+            <b>价格基线已建立</b>
+            <p>
+              今日已记录 eSIM {{ esimTracked }} · 接码 {{ smsTracked }} · VPS {{ vpsTracked }} 个价格。明天 06:00 刷新后，这里会显示降价与涨价，卡片上也会出现「近 7 天最低」。
+            </p>
+          </div>
+        </div>
+      </section>
+
       <footer>
         <span>每日 06:00（北京时间）自动刷新数据并重新部署 · 信息仅供参考，以各官网为准</span>
-        <span>© {{ year }} 出海补给站</span>
+        <span class="foot-links">
+          <NuxtLink to="/changelog">更新日志</NuxtLink>
+          <a :href="generalFeedbackUrl()" target="_blank" rel="noopener noreferrer">数据纠错 / 反馈</a>
+          <span>© {{ year }} 出海补给站</span>
+        </span>
       </footer>
     </main>
   </div>
@@ -435,128 +526,12 @@ onBeforeUnmount(() => {
   margin: 0;
 }
 
-.nav {
-  position: sticky;
-  top: 0;
-  z-index: 60;
-  padding: 10px clamp(12px, 3vw, 24px);
-  background: transparent;
-  pointer-events: none;
-}
-
-.nav-in {
-  width: 100%;
-  max-width: 1120px;
-  height: 56px;
-  margin-inline: auto;
-  padding: 0 10px 0 14px;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 12px;
-  border-radius: 999px;
-  background: var(--apple-material);
-  backdrop-filter: var(--apple-blur);
-  -webkit-backdrop-filter: var(--apple-blur);
-  border: 0.5px solid var(--apple-glass-border);
-  box-shadow: var(--apple-glass-shadow), var(--apple-glass-highlight);
-  pointer-events: auto;
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  flex: none;
-  justify-self: start;
-  min-width: 0;
-}
-
-.nav-in :deep(.site-switcher) {
-  justify-self: center;
-}
-
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  flex: none;
-  border-radius: 9px;
-  color: #fff;
-  background: linear-gradient(180deg, #5ac8fa 0%, #007aff 55%, #5856d6 100%);
-  box-shadow: 0 4px 12px -4px rgba(88, 86, 214, 0.55);
-}
-
-.brand-mark svg {
-  width: 17px;
-  height: 17px;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-  min-width: 0;
-}
-
-.brand-name {
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-}
-
-.brand-sub {
-  margin-top: 2px;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  color: var(--apple-label-3);
-  white-space: nowrap;
-}
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex: none;
-  justify-self: end;
-}
-
 .pulse {
   width: 7px;
   height: 7px;
   border-radius: 50%;
   background: var(--apple-green);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--apple-green) 22%, transparent);
-}
-
-.icon-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  border: 0;
-  background: var(--apple-fill-3);
-  color: var(--apple-label-2);
-  cursor: pointer;
-  transition:
-    color 0.16s ease,
-    background 0.16s ease;
-}
-
-.icon-btn:hover {
-  color: var(--apple-label);
-  background: color-mix(in srgb, var(--apple-label) 10%, transparent);
-}
-
-.icon-btn svg {
-  width: 16px;
-  height: 16px;
 }
 
 .page {
@@ -667,6 +642,86 @@ h1 {
   color: var(--apple-label-3);
   font-size: 12.5px;
   font-weight: 500;
+}
+
+.hero-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(420px, 100%);
+  height: 44px;
+  margin-top: 20px;
+  padding: 0 12px 0 14px;
+  border: 0.5px solid var(--apple-separator);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--apple-bg-elevated) 88%, transparent);
+  color: var(--apple-label-2);
+  font-family: inherit;
+  font-size: 13.5px;
+  text-align: left;
+  box-shadow: var(--apple-shadow-1);
+  cursor: pointer;
+  transition:
+    box-shadow 0.18s var(--apple-ease),
+    transform 0.18s var(--apple-ease);
+}
+
+.hero-search:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--apple-shadow-2);
+}
+
+.hero-search svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--apple-label-3);
+}
+
+.hero-search span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-search kbd {
+  flex: none;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--apple-fill-3);
+  color: var(--apple-label-3);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.hero-btn.ghost {
+  background: var(--apple-bg-elevated);
+  color: var(--apple-label);
+  border: 0.5px solid var(--apple-separator);
+  box-shadow: var(--apple-shadow-1);
+}
+
+.hero-btn.ghost:hover {
+  background: var(--apple-bg-elevated);
+  box-shadow: var(--apple-shadow-2);
+  filter: none;
+}
+
+.hero-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--apple-blue) 14%, transparent);
+  color: var(--apple-blue);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
 .hero-visual {
@@ -953,6 +1008,268 @@ h1 {
   transform: translateX(3px);
 }
 
+.scenarios,
+.track {
+  margin-top: clamp(36px, 5vw, 56px);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.section-head .eyebrow {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--apple-blue);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.section-head h2 {
+  margin: 6px 0 0;
+  font-size: clamp(22px, 2.8vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.section-sub {
+  margin: 5px 0 0;
+  color: var(--apple-label-3);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.scenario {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 18px;
+  border-radius: 20px;
+  background: var(--apple-bg-elevated);
+  border: 0.5px solid var(--apple-separator);
+  box-shadow: var(--apple-shadow-1);
+  transition:
+    transform 0.2s var(--apple-ease),
+    box-shadow 0.2s var(--apple-ease);
+}
+
+.scenario:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--apple-shadow-2);
+}
+
+.scenario-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.scenario-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 10px;
+  background: var(--scenario-soft);
+  color: var(--scenario-color);
+}
+
+.scenario-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.scenario h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.scenario p {
+  margin: 0;
+  color: var(--apple-label-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.scenario-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.scenario-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--apple-fill-3);
+  color: var(--apple-label-2);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    color 0.15s ease,
+    background 0.15s ease;
+}
+
+.scenario-link:hover {
+  background: var(--scenario-soft);
+  color: var(--scenario-color);
+}
+
+.scenario-link svg {
+  width: 11px;
+  height: 11px;
+}
+
+.track-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--apple-fill-3);
+  color: var(--apple-label-2);
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color 0.15s ease,
+    background 0.15s ease;
+}
+
+.track-link:hover {
+  color: var(--apple-label);
+  background: var(--apple-fill-2);
+}
+
+.track-link svg {
+  width: 12px;
+  height: 12px;
+}
+
+.track-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 8px;
+}
+
+.track-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--apple-bg-elevated);
+  border: 0.5px solid var(--apple-separator);
+  box-shadow: var(--apple-shadow-1);
+  text-decoration: none;
+  min-width: 0;
+  transition:
+    transform 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.track-item:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--apple-shadow-2);
+}
+
+.track-site {
+  flex: none;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--apple-fill-3);
+  color: var(--apple-label-2);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.track-item b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.track-change {
+  margin-left: auto;
+  flex: none;
+  color: var(--apple-label-3);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.track-down {
+  flex: none;
+  color: var(--apple-green);
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.track-empty {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--apple-bg-elevated);
+  border: 0.5px solid var(--apple-separator);
+  box-shadow: var(--apple-shadow-1);
+}
+
+.track-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--apple-blue) 12%, transparent);
+  color: var(--apple-blue);
+}
+
+.track-empty-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.track-empty b {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.track-empty p {
+  margin: 3px 0 0;
+  color: var(--apple-label-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
 footer {
   margin-top: clamp(32px, 5vw, 48px);
   padding-top: 20px;
@@ -963,6 +1280,23 @@ footer {
   gap: 8px 20px;
   color: var(--apple-label-3);
   font-size: 12px;
+}
+
+.foot-links {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+
+.foot-links a {
+  color: var(--apple-label-2);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.foot-links a:hover {
+  color: var(--apple-blue);
 }
 
 @media (max-width: 860px) {
@@ -976,6 +1310,10 @@ footer {
     margin-inline: auto;
   }
 
+  .hero-search {
+    margin-inline: auto;
+  }
+
   .hero-actions {
     justify-content: center;
   }
@@ -984,52 +1322,6 @@ footer {
     width: 100%;
     max-width: 440px;
     margin-inline: auto;
-  }
-}
-
-@media (max-width: 1023px) {
-  .nav {
-    padding: 8px 12px;
-  }
-
-  .nav-in {
-    display: flex;
-    flex-wrap: wrap;
-    height: auto;
-    min-height: 52px;
-    padding: 8px 10px 8px 12px;
-    gap: 6px 10px;
-    border-radius: 24px;
-  }
-
-  .brand {
-    order: 1;
-  }
-
-  .nav-actions {
-    order: 2;
-    margin-left: auto;
-  }
-
-  .nav-in :deep(.site-switcher) {
-    order: 3;
-    flex: 1 0 100%;
-    width: 100%;
-  }
-}
-
-@media (max-width: 340px) {
-  .brand-sub {
-    display: none;
-  }
-
-  .nav-actions {
-    gap: 6px;
-  }
-
-  .icon-btn {
-    width: 30px;
-    height: 30px;
   }
 }
 

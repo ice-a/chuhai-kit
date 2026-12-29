@@ -1,9 +1,12 @@
 <script setup lang="ts">
 const { theme, toggle } = useEsimTheme()
+const { total: favTotal, load: loadFavorites } = useFavorites()
+const { openDrawer } = useFavoritesUI()
 const mounted = ref(false)
 
 onMounted(() => {
   mounted.value = true
+  loadFavorites()
 })
 </script>
 
@@ -27,6 +30,18 @@ onMounted(() => {
       <SiteSwitcher current="esim" />
 
       <div class="header-actions">
+        <button
+          class="icon-btn list-btn"
+          type="button"
+          :aria-label="`我的清单（${favTotal}）`"
+          :title="`我的清单（${favTotal}）`"
+          @click="openDrawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />
+          </svg>
+          <span v-if="favTotal > 0" class="fav-count">{{ favTotal > 99 ? '99+' : favTotal }}</span>
+        </button>
         <button
           class="icon-btn theme-btn"
           type="button"
@@ -176,11 +191,35 @@ onMounted(() => {
   font-size: 16px;
 }
 
+.list-btn {
+  position: relative;
+}
+
+.list-btn svg,
 .gh-btn svg,
 .repo-btn svg,
 .blog-btn svg {
   width: 16px;
   height: 16px;
+}
+
+.fav-count {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  display: grid;
+  place-items: center;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: var(--apple-red);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 0 0 1.5px var(--apple-bg-elevated);
 }
 
 @media (max-width: 1023px) {
@@ -213,7 +252,7 @@ onMounted(() => {
   }
 }
 
-@media (max-width: 340px) {
+@media (max-width: 420px) {
   .brand-text small {
     display: none;
   }
@@ -223,6 +262,12 @@ onMounted(() => {
   .header-actions .icon-btn {
     width: 30px;
     height: 30px;
+  }
+}
+
+@media (max-width: 340px) {
+  .brand-text {
+    display: none;
   }
 }
 </style>

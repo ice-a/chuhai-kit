@@ -15,7 +15,7 @@ export default defineNuxtConfig({
     preset: 'static',
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/esim', '/sms', '/vps', '/cards'],
+      routes: ['/', '/esim', '/sms', '/vps', '/cards', '/changelog'],
     },
   },
   app: {

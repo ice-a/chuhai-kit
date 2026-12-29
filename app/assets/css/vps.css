@@ -240,6 +240,29 @@ html.dark .site-vps {
   height: 16px;
 }
 
+.site-vps .list-btn {
+  position: relative;
+}
+
+.site-vps .fav-count {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  display: grid;
+  place-items: center;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: var(--apple-red);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 0 0 1.5px var(--apple-bg-elevated);
+}
+
 /* ── 头部 ─────────────────────────────── */
 
 .site-vps .hero {
@@ -659,6 +682,11 @@ html.dark .site-vps {
   justify-content: space-between;
   gap: 10px;
   align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.site-vps .card-heading {
+  min-width: 0;
 }
 
 .site-vps .card-name {
@@ -1138,7 +1166,7 @@ html.dark .site-vps {
   }
 }
 
-@media (max-width: 340px) {
+@media (max-width: 420px) {
   .site-vps .brand-sub {
     display: none;
   }
@@ -1150,5 +1178,11 @@ html.dark .site-vps {
   .site-vps .nav-actions .icon-btn {
     width: 30px;
     height: 30px;
+  }
+}
+
+@media (max-width: 340px) {
+  .site-vps .brand-text {
+    display: none;
   }
 }

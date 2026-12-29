@@ -1,0 +1,87 @@
+{
+  "site": "cards",
+  "snapshots": [
+    {
+      "date": "2026-12-29",
+      "capturedAt": "2026-12-29T02:07:34.596Z",
+      "items": {
+        "za-bank": {
+          "name": "ZA Bank（众安银行）",
+          "inviteCode": "DF5367"
+        },
+        "hsbc-hk": {
+          "name": "汇丰银行（HSBC One）",
+          "inviteCode": "G5A9UE"
+        },
+        "elebank": {
+          "name": "大象银行（原天星银行 / 象象银行）",
+          "inviteCode": null
+        },
+        "hangseng": {
+          "name": "恒生银行",
+          "inviteCode": "25YHCD"
+        },
+        "ccb-asia": {
+          "name": "建行亚洲",
+          "inviteCode": null
+        },
+        "ant-bank-hk": {
+          "name": "香港蚂蚁（蚂蚁银行香港）",
+          "inviteCode": null
+        },
+        "ant-bank-mo": {
+          "name": "澳门蚂蚁（蚂蚁银行澳门）",
+          "inviteCode": "LPTSTX2U"
+        },
+        "ping-an-digital-bank": {
+          "name": "平安数字银行",
+          "inviteCode": "RUCI7V"
+        },
+        "wise": {
+          "name": "Wise",
+          "inviteCode": null
+        },
+        "starryblu": {
+          "name": "Starryblu",
+          "inviteCode": null
+        },
+        "cmb-mastercard": {
+          "name": "招行万事网联普卡",
+          "inviteCode": null
+        },
+        "citic-pixiu-gold": {
+          "name": "中信貔貅卡金卡",
+          "inviteCode": null
+        },
+        "citic-amex-gold": {
+          "name": "中信运通金卡",
+          "inviteCode": null
+        },
+        "boc-all-currency": {
+          "name": "中行全币种卡",
+          "inviteCode": null
+        },
+        "boc-bilibili": {
+          "name": "中行哔哩哔哩联名卡",
+          "inviteCode": null
+        },
+        "bitget-card": {
+          "name": "Bitget 虚拟卡",
+          "inviteCode": null
+        },
+        "gate-card": {
+          "name": "Gate",
+          "inviteCode": null
+        },
+        "bybit-card": {
+          "name": "Bybit",
+          "inviteCode": null
+        },
+        "safepal-card": {
+          "name": "SafePal（safepay）",
+          "inviteCode": null
+        }
+      }
+    }
+  ]
+}

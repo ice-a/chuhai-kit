@@ -12,7 +12,7 @@
             <path d="M12 13v8" />
           </svg>
         </span>
-        <span class="flex flex-col leading-none">
+        <span class="brand-text flex flex-col leading-none">
           <span class="text-[15px] font-semibold tracking-tight text-ink">出海补给站</span>
           <span class="brand-sub mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-ink-3">CHUHAI SUPPLY</span>
         </span>
@@ -21,6 +21,21 @@
       <SiteSwitcher current="sms" />
 
       <div class="header-actions flex items-center gap-1.5">
+        <button
+          type="button"
+          class="icon-btn list-btn relative h-[34px] w-[34px]"
+          :aria-label="`我的清单（${favTotal}）`"
+          :title="`我的清单（${favTotal}）`"
+          @click="openDrawer"
+        >
+          <Bookmark class="h-4 w-4" />
+          <span
+            v-if="favTotal > 0"
+            class="absolute -right-0.5 -top-0.5 grid h-[15px] min-w-[15px] place-items-center rounded-full bg-[var(--apple-red)] px-1 text-[9px] font-bold leading-none text-white"
+          >
+            {{ favTotal > 99 ? '99+' : favTotal }}
+          </span>
+        </button>
         <button
           type="button"
           class="icon-btn h-[34px] w-[34px]"
@@ -77,7 +92,13 @@
 </template>
 
 <script setup lang="ts">
-import { Moon, Sun } from 'lucide-vue-next'
+import { Bookmark, Moon, Sun } from 'lucide-vue-next'
 
 const { isDark, toggleTheme } = useSmsTheme()
+const { total: favTotal, load: loadFavorites } = useFavorites()
+const { openDrawer } = useFavoritesUI()
+
+onMounted(() => {
+  loadFavorites()
+})
 </script>

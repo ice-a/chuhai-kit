@@ -1,7 +1,10 @@
 export type Category = 'data' | 'real' | 'virtual'
 export type Capability = 'data' | 'sms' | 'voice'
 export type LinkStatus = 'ok' | 'blocked' | 'error' | 'unknown'
-export type SortKey = 'default' | 'name' | 'plans'
+export type SortKey = 'default' | 'name' | 'plans' | 'value'
+export type PriceRange = 'all' | '5' | '10' | '20' | 'high'
+export type DaysRange = 'all' | 'short' | 'mid' | 'long'
+export type RegionKey = 'all' | 'global' | 'china' | 'asia' | 'japan' | 'usa' | 'europe'
 
 export interface PlanItemObject {
   text: string

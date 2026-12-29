@@ -7,6 +7,8 @@ defineProps<{
 
 const data = useCardsData()
 const { theme, toggle } = useAppTheme()
+const { total: favTotal, load: loadFavorites } = useFavorites()
+const { openDrawer } = useFavoritesUI()
 const mounted = ref(false)
 
 const ICONS: Record<string, string> = {
@@ -24,6 +26,7 @@ function statIcon(key: string): string {
 
 onMounted(() => {
   mounted.value = true
+  loadFavorites()
 })
 </script>
 
@@ -46,6 +49,18 @@ onMounted(() => {
         </NuxtLink>
         <SiteSwitcher current="cards" />
         <div class="nav-actions">
+          <button
+            class="icon-btn list-btn"
+            type="button"
+            :aria-label="`我的清单（${favTotal}）`"
+            :title="`我的清单（${favTotal}）`"
+            @click="openDrawer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />
+            </svg>
+            <span v-if="favTotal > 0" class="fav-count">{{ favTotal > 99 ? '99+' : favTotal }}</span>
+          </button>
           <button
             class="icon-btn"
             type="button"

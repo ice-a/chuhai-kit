@@ -2,6 +2,10 @@ export type CategoryKey = 'cheap' | 'asia' | 'cloud'
 export type CapKey = 'a' | 'f' | 'h'
 export type DealStatus = 'warn' | 'dead'
 export type LinkState = 'ok' | 'restricted' | 'dead' | 'error' | 'skipped'
+export type PriceRange = 'all' | '10' | '20' | '50' | 'high'
+export type RamRange = 'all' | '1' | '2' | '4' | '8'
+export type DiskRange = 'all' | '20' | '40' | '80' | '160'
+export type TrafficRange = 'all' | '1' | '2' | '5' | 'unlimited'
 
 export interface PlanItemObject {
   text: string

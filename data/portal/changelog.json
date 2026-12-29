@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-29T02:07:34.617Z",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "sites": {
+        "esim": {
+          "total": 88,
+          "baseline": true,
+          "added": [],
+          "removed": [],
+          "priceChanged": [],
+          "statusChanged": [],
+          "inviteChanged": []
+        },
+        "sms": {
+          "total": 172,
+          "baseline": true,
+          "added": [],
+          "removed": [],
+          "priceChanged": [],
+          "statusChanged": [],
+          "inviteChanged": []
+        },
+        "vps": {
+          "total": 99,
+          "baseline": true,
+          "added": [],
+          "removed": [],
+          "priceChanged": [],
+          "statusChanged": [],
+          "inviteChanged": []
+        },
+        "cards": {
+          "total": 19,
+          "baseline": true,
+          "added": [],
+          "removed": [],
+          "priceChanged": [],
+          "statusChanged": [],
+          "inviteChanged": []
+        }
+      }
+    }
+  ]
+}

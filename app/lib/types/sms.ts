@@ -6,7 +6,9 @@ export type PlatformStatus = 'active' | 'warning' | 'discontinued'
 
 export type LinkState = 'ok' | 'restricted' | 'dead' | 'error' | 'skipped'
 
-export type SortKey = 'default' | 'name' | 'category'
+export type SortKey = 'default' | 'name' | 'category' | 'price'
+
+export type PriceRange = 'all' | 'low' | 'mid' | 'high'
 
 export interface HighlightItemObject {
   text: string
@@ -94,6 +96,10 @@ export interface CatalogFilters {
   caps: Capability[]
   hideDiscontinued: boolean
   sort: SortKey
+  price: PriceRange
+  linkOk: boolean
+  promoOnly: boolean
+  favoritesOnly: boolean
 }
 
 export interface Referral {

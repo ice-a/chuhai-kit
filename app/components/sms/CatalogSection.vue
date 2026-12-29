@@ -55,6 +55,7 @@
               <option value="default">默认排序</option>
               <option value="name">名称 A → Z</option>
               <option value="category">按分类分组</option>
+              <option value="price">价格低 → 高</option>
             </select>
             <ChevronDown
               class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-3"
@@ -134,6 +135,69 @@
             {{ CAP_META[cap].label }}
           </button>
         </div>
+      </div>
+
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5 border-t border-line pt-2.5">
+        <label class="relative">
+          <span class="sr-only">价格区间</span>
+          <select
+            v-model="price"
+            class="h-[30px] appearance-none rounded-full border-0 bg-surface-2 pl-3 pr-7 text-xs font-medium text-ink-2 transition-colors hover:text-ink focus:shadow-[0_0_0_2px_var(--accent)] focus:outline-none"
+          >
+            <option value="all">价格不限</option>
+            <option value="low">≤ $0.5</option>
+            <option value="mid">≤ $1</option>
+            <option value="high">&gt; $1</option>
+          </select>
+          <ChevronDown
+            class="pointer-events-none absolute right-2 top-1/2 h-3 w-3 -translate-y-1/2 text-ink-3"
+          />
+        </label>
+        <button
+          type="button"
+          class="inline-flex h-[30px] shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-medium transition-colors"
+          :class="
+            linkOk
+              ? 'bg-accent-soft font-semibold text-accent-ink'
+              : 'bg-surface-2 text-ink-2 hover:text-ink'
+          "
+          :aria-pressed="linkOk"
+          @click="linkOk = !linkOk"
+        >
+          <Check v-if="linkOk" class="h-3 w-3" />
+          仅看链接正常
+        </button>
+        <button
+          type="button"
+          class="inline-flex h-[30px] shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-medium transition-colors"
+          :class="
+            promoOnly
+              ? 'bg-accent-soft font-semibold text-accent-ink'
+              : 'bg-surface-2 text-ink-2 hover:text-ink'
+          "
+          :aria-pressed="promoOnly"
+          @click="promoOnly = !promoOnly"
+        >
+          <Check v-if="promoOnly" class="h-3 w-3" />
+          仅看带推广码
+        </button>
+        <button
+          type="button"
+          class="inline-flex h-[30px] shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-medium transition-colors"
+          :class="
+            favoritesOnly
+              ? 'bg-accent-soft font-semibold text-accent-ink'
+              : 'bg-surface-2 text-ink-2 hover:text-ink'
+          "
+          :aria-pressed="favoritesOnly"
+          @click="favoritesOnly = !favoritesOnly"
+        >
+          <Star class="h-3.5 w-3.5" :class="{ 'fill-current': favoritesOnly }" />
+          只看收藏
+          <span class="tabular rounded-md bg-surface-3 px-1.5 py-0.5 text-[10px]">{{
+            favoriteCount
+          }}</span>
+        </button>
       </div>
     </div>
 
@@ -234,6 +298,7 @@ import {
   RotateCcw,
   Search,
   SearchX,
+  Star,
   Wallet,
   X,
 } from 'lucide-vue-next'
@@ -255,6 +320,7 @@ const props = defineProps<{
   linkStatus: LinkStatusFile | null
   priceCheckedAt: string
   refreshing: boolean
+  favoriteCount: number
 }>()
 
 const emit = defineEmits<{
@@ -266,6 +332,10 @@ const query = defineModel<string>('query', { required: true })
 const caps = defineModel<Capability[]>('caps', { required: true })
 const hideDiscontinued = defineModel<boolean>('hideDiscontinued', { required: true })
 const sort = defineModel<CatalogFilters['sort']>('sort', { required: true })
+const price = defineModel<CatalogFilters['price']>('price', { required: true })
+const linkOk = defineModel<boolean>('linkOk', { required: true })
+const promoOnly = defineModel<boolean>('promoOnly', { required: true })
+const favoritesOnly = defineModel<boolean>('favoritesOnly', { required: true })
 
 const PAGE_SIZE = 36
 
@@ -273,7 +343,7 @@ const visibleCount = ref(PAGE_SIZE)
 const searchInput = ref<HTMLInputElement | null>(null)
 
 watch(
-  [category, query, caps, hideDiscontinued, sort],
+  [category, query, caps, hideDiscontinued, sort, price, linkOk, promoOnly, favoritesOnly],
   () => {
     visibleCount.value = PAGE_SIZE
   },
@@ -290,7 +360,11 @@ const hasActiveFilters = computed(
     query.value.trim() !== '' ||
     caps.value.length > 0 ||
     hideDiscontinued.value ||
-    sort.value !== 'default',
+    sort.value !== 'default' ||
+    price.value !== 'all' ||
+    linkOk.value ||
+    promoOnly.value ||
+    favoritesOnly.value,
 )
 
 const activeFilterCount = computed(() => {
@@ -300,6 +374,10 @@ const activeFilterCount = computed(() => {
   count += caps.value.length
   if (hideDiscontinued.value) count++
   if (sort.value !== 'default') count++
+  if (price.value !== 'all') count++
+  if (linkOk.value) count++
+  if (promoOnly.value) count++
+  if (favoritesOnly.value) count++
   return count
 })
 
@@ -328,6 +406,10 @@ function resetFilters() {
   caps.value = []
   hideDiscontinued.value = false
   sort.value = 'default'
+  price.value = 'all'
+  linkOk.value = false
+  promoOnly.value = false
+  favoritesOnly.value = false
 }
 
 function loadMore() {
@@ -343,8 +425,7 @@ function onKeydown(event: KeyboardEvent) {
       target.tagName === 'SELECT' ||
       target.isContentEditable)
   const isSlash = event.key === '/' && !typing
-  const isCommandK = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k'
-  if (isSlash || isCommandK) {
+  if (isSlash) {
     event.preventDefault()
     searchInput.value?.focus()
     searchInput.value?.select()

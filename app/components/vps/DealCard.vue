@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { LINK_STATE_META } from '~/lib/vps/deals'
+import { getPriceStat, getValueStat } from '~/lib/portal/stats'
 import { formatDateTime, priceParts } from '~/lib/vps/format'
 import { hasActiveReferral, normalizePlanItem, resolveItemUrl, resolveReferralUrl } from '~/lib/vps/referral'
 import type { Deal } from '~/lib/types/vps'
@@ -9,6 +10,12 @@ const props = defineProps<{ deal: Deal }>()
 const data = useVpsDeals()
 const linkStatus = useVpsLinkStatus()
 const referrals = useVpsReferrals()
+const { isFavorite, toggle: toggleFavorite } = useFavorites()
+const { has: isComparing, toggle: toggleCompare, isFull: compareFull } = useCompare('vps')
+const favorite = computed(() => isFavorite('vps', props.deal.name))
+const comparing = computed(() => isComparing(props.deal.name))
+const priceStat = computed(() => getPriceStat('vps', props.deal.name))
+const valueStat = computed(() => getValueStat('vps', props.deal.name))
 
 const category = computed(() => data.categories[props.deal.category])
 
@@ -131,6 +138,8 @@ onBeforeUnmount(() => {
         <span class="badge" :class="`badge-${deal.category}`">
           {{ category.short }}
         </span>
+        <PriceBadge :stat="priceStat" />
+        <ValueBadge :stat="valueStat" />
       </div>
     </div>
 
@@ -210,12 +219,96 @@ onBeforeUnmount(() => {
         <span class="status-dot" aria-hidden="true"></span>
         {{ linkInfo.label }}
       </span>
-      <a class="src" :href="deal.url" target="_blank" rel="noopener">
-        官网 / 来源
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M7 17 17 7M8 7h9v9" />
-        </svg>
-      </a>
+      <div class="foot-right">
+        <button
+          type="button"
+          class="card-tool"
+          :class="{ 'active-compare': comparing }"
+          :aria-pressed="comparing"
+          :aria-label="comparing ? `移出对比 ${deal.name}` : `加入对比 ${deal.name}`"
+          :title="comparing ? '移出对比' : compareFull ? '最多对比 4 项' : '加入对比'"
+          @click="toggleCompare(deal.name)"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="7" height="16" rx="2" />
+            <rect x="14" y="4" width="7" height="16" rx="2" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="card-tool"
+          :class="{ 'active-fav': favorite }"
+          :aria-pressed="favorite"
+          :aria-label="favorite ? `取消收藏 ${deal.name}` : `收藏 ${deal.name}`"
+          :title="favorite ? '取消收藏' : '收藏'"
+          @click="toggleFavorite('vps', deal.name)"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z" />
+          </svg>
+        </button>
+        <FeedbackLink site="vps" :name="deal.name" :url="deal.url" />
+        <a class="src" :href="deal.url" target="_blank" rel="noopener">
+          官网 / 来源
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M8 7h9v9" />
+          </svg>
+        </a>
+      </div>
     </div>
   </article>
 </template>
+
+<style scoped>
+.foot-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.card-tool {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bg-3);
+  color: var(--dim);
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    background 0.15s ease,
+    transform 0.15s ease;
+}
+
+.card-tool:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--text) 10%, transparent);
+}
+
+.card-tool:active {
+  transform: scale(0.92);
+}
+
+.card-tool svg {
+  width: 14px;
+  height: 14px;
+}
+
+.card-tool.active-fav {
+  color: var(--amber);
+  background: var(--amber-soft);
+}
+
+.card-tool.active-fav svg {
+  fill: currentColor;
+}
+
+.card-tool.active-compare {
+  color: var(--accent-2);
+  background: var(--accent-soft);
+}
+</style>

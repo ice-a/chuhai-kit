@@ -47,7 +47,33 @@
             <Gift class="h-3 w-3" />
             {{ referralLabel }}
           </span>
+          <PriceBadge :stat="priceStat" />
+          <ValueBadge :stat="valueStat" />
         </div>
+      </div>
+      <div class="flex shrink-0 items-center gap-1">
+        <button
+          type="button"
+          class="sms-card-btn"
+          :class="{ 'active-compare': comparing }"
+          :aria-pressed="comparing"
+          :aria-label="comparing ? `移出对比 ${platform.name}` : `加入对比 ${platform.name}`"
+          :title="comparing ? '移出对比' : compareFull ? '最多对比 4 项' : '加入对比'"
+          @click="toggleCompare(platform.id)"
+        >
+          <GitCompareArrows class="h-3.5 w-3.5" />
+        </button>
+        <button
+          type="button"
+          class="sms-card-btn"
+          :class="{ 'active-fav': favorite }"
+          :aria-pressed="favorite"
+          :aria-label="favorite ? `取消收藏 ${platform.name}` : `收藏 ${platform.name}`"
+          :title="favorite ? '取消收藏' : '收藏'"
+          @click="toggleFavorite('sms', platform.id)"
+        >
+          <Star class="h-3.5 w-3.5" />
+        </button>
       </div>
     </div>
 
@@ -144,6 +170,7 @@
         </span>
 
         <div class="flex shrink-0 items-center gap-1.5">
+          <FeedbackLink site="sms" :name="platform.name" :url="platform.url" />
           <button
             type="button"
             class="icon-btn h-8 w-8"
@@ -178,10 +205,13 @@ import {
   ExternalLink,
   Flag,
   Gift,
+  GitCompareArrows,
   Globe2,
   Info,
+  Star,
   Wallet,
 } from 'lucide-vue-next'
+import { getPriceStat, getValueStat } from '~/lib/portal/stats'
 import {
   formatDateTime,
   formatShortDate,
@@ -202,6 +232,12 @@ const props = defineProps<{
 
 const { show: showToast } = useSmsToast()
 const referrals = useSmsReferrals()
+const { isFavorite, toggle: toggleFavorite } = useFavorites()
+const { has: isComparing, toggle: toggleCompare, isFull: compareFull } = useCompare('sms')
+const favorite = computed(() => isFavorite('sms', props.platform.id))
+const comparing = computed(() => isComparing(props.platform.id))
+const priceStat = computed(() => getPriceStat('sms', props.platform.id))
+const valueStat = computed(() => getValueStat('sms', props.platform.id))
 
 const referral = computed(() => referrals[props.platform.id])
 const activeReferral = computed(() => (hasActiveReferral(referral.value) ? referral.value : null))
@@ -358,3 +394,45 @@ async function copyLink() {
   }
 }
 </script>
+
+<style scoped>
+.sms-card-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--ink-3);
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    background 0.15s ease,
+    transform 0.15s ease;
+}
+
+.sms-card-btn:hover {
+  color: var(--ink);
+  background: var(--surface-3);
+}
+
+.sms-card-btn:active {
+  transform: scale(0.92);
+}
+
+.sms-card-btn.active-fav {
+  color: var(--apple-orange);
+  background: color-mix(in srgb, var(--apple-orange) 14%, transparent);
+}
+
+.sms-card-btn.active-fav svg {
+  fill: currentColor;
+}
+
+.sms-card-btn.active-compare {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+}
+</style>

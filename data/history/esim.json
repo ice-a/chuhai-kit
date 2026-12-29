@@ -1,0 +1,451 @@
+{
+  "site": "esim",
+  "snapshots": [
+    {
+      "date": "2026-12-29",
+      "capturedAt": "2026-12-29T02:07:34.596Z",
+      "items": {
+        "airalo": {
+          "name": "Airalo",
+          "price": 8.5,
+          "priceText": "$8.50"
+        },
+        "holafly": {
+          "name": "Holafly",
+          "price": 27.5,
+          "priceText": "$27.50"
+        },
+        "saily": {
+          "name": "Saily",
+          "price": 8.99,
+          "priceText": "$8.99"
+        },
+        "nomad": {
+          "name": "Nomad",
+          "price": 18.53,
+          "priceText": "CHF16.40"
+        },
+        "mobimatter": {
+          "name": "MobiMatter",
+          "price": 9.99,
+          "priceText": "$9.99"
+        },
+        "eskimo": {
+          "name": "Eskimo",
+          "price": 14.9,
+          "priceText": "$14.90"
+        },
+        "bnesim": {
+          "name": "BNESIM",
+          "price": 2.69,
+          "priceText": "€2.49"
+        },
+        "yesim": {
+          "name": "Yesim",
+          "price": 1.87,
+          "priceText": "$1.87"
+        },
+        "ubigi": {
+          "name": "Ubigi",
+          "price": 8,
+          "priceText": "$8"
+        },
+        "alosim": {
+          "name": "aloSIM",
+          "price": 9.5,
+          "priceText": "$9.50"
+        },
+        "jetpac": {
+          "name": "Jetpac",
+          "price": 4,
+          "priceText": "$4"
+        },
+        "maya-mobile": {
+          "name": "Maya Mobile",
+          "price": 3.49,
+          "priceText": "$3.49"
+        },
+        "roamless": {
+          "name": "Roamless",
+          "price": 2.45,
+          "priceText": "$2.45"
+        },
+        "gigsky": {
+          "name": "GigSky",
+          "price": 7.99,
+          "priceText": "$7.99"
+        },
+        "flexiroam": {
+          "name": "Flexiroam",
+          "price": 12.4,
+          "priceText": "$12.40"
+        },
+        "esim-io": {
+          "name": "eSIM.io",
+          "price": 14.9,
+          "priceText": "$14.90"
+        },
+        "sparks": {
+          "name": "Sparks",
+          "price": 7.6,
+          "priceText": "$7.60"
+        },
+        "klook-esim": {
+          "name": "Klook eSIM",
+          "price": 2.53,
+          "priceText": "£1.99"
+        },
+        "club-sim": {
+          "name": "Club SIM（csl）",
+          "price": 1.92,
+          "priceText": "HK$15"
+        },
+        "csl-prepaid": {
+          "name": "csl 储值卡",
+          "price": 3.84,
+          "priceText": "HK$30"
+        },
+        "3hk-diy": {
+          "name": "3HK DIY",
+          "price": 6.4,
+          "priceText": "HK$50"
+        },
+        "sosim": {
+          "name": "SoSIM",
+          "price": 4.22,
+          "priceText": "HK$33"
+        },
+        "cmhk": {
+          "name": "中国移动香港 CMHK",
+          "price": 3.84,
+          "priceText": "HK$30"
+        },
+        "smartone": {
+          "name": "SmarTone 数码通",
+          "price": 8.32,
+          "priceText": "HK$65"
+        },
+        "ultra-mobile-paygo": {
+          "name": "Ultra Mobile PayGo",
+          "price": 0.01,
+          "priceText": "$0.01"
+        },
+        "tello": {
+          "name": "Tello",
+          "price": 5,
+          "priceText": "$5"
+        },
+        "us-mobile": {
+          "name": "US Mobile",
+          "price": 6,
+          "priceText": "$6"
+        },
+        "mint-mobile": {
+          "name": "Mint Mobile",
+          "price": 15,
+          "priceText": "$15"
+        },
+        "visible": {
+          "name": "Visible（Verizon）",
+          "price": 25,
+          "priceText": "$25"
+        },
+        "t-mobile-prepaid": {
+          "name": "T-Mobile Prepaid",
+          "price": 15,
+          "priceText": "$15"
+        },
+        "att-prepaid": {
+          "name": "AT&T Prepaid",
+          "price": 25,
+          "priceText": "$25"
+        },
+        "giffgaff": {
+          "name": "giffgaff（英国）",
+          "price": 7.62,
+          "priceText": "£6"
+        },
+        "lebara-uk": {
+          "name": "Lebara UK",
+          "price": 6.35,
+          "priceText": "£5"
+        },
+        "lyca-mobile-uk": {
+          "name": "Lyca Mobile UK",
+          "price": 6.35,
+          "priceText": "£5"
+        },
+        "vodafone-o2-uk": {
+          "name": "Vodafone UK / O2 UK",
+          "price": 12.7,
+          "priceText": "£10"
+        },
+        "orange-travel": {
+          "name": "Orange Travel",
+          "price": 29.99,
+          "priceText": "$29.99"
+        },
+        "mobimatter-bouygues": {
+          "name": "MobiMatter · Bouygues",
+          "price": 40.99,
+          "priceText": "$40.99"
+        },
+        "airalo-discover-plus": {
+          "name": "Airalo Discover+",
+          "price": null,
+          "priceText": null
+        },
+        "germany-aldi-talk": {
+          "name": "德国 ALDI TALK / congstar / fraenk",
+          "price": 5.4,
+          "priceText": "€5"
+        },
+        "netherlands-simyo": {
+          "name": "荷兰 Simyo 等",
+          "price": 10.8,
+          "priceText": "€10"
+        },
+        "saily-phone-number": {
+          "name": "Saily Phone Number",
+          "price": 0.99,
+          "priceText": "$0.99"
+        },
+        "numero-virtual-number": {
+          "name": "Numero Virtual Number",
+          "price": 3.49,
+          "priceText": "$3.49"
+        },
+        "yesim-virtual-number": {
+          "name": "Yesim Virtual Number",
+          "price": 6.6,
+          "priceText": "$6.60"
+        },
+        "bnesim-virtual-number": {
+          "name": "BNESIM Virtual Number",
+          "price": 2.16,
+          "priceText": "€2"
+        },
+        "hushed": {
+          "name": "Hushed",
+          "price": 6.99,
+          "priceText": "$6.99"
+        },
+        "google-voice": {
+          "name": "Google Voice",
+          "price": 0,
+          "priceText": "$0"
+        },
+        "textnow": {
+          "name": "TextNow",
+          "price": 0,
+          "priceText": "$0"
+        },
+        "textfree": {
+          "name": "TextFree（Pinger）",
+          "price": 0,
+          "priceText": "$0"
+        },
+        "talkatone": {
+          "name": "Talkatone",
+          "price": 0,
+          "priceText": "$0"
+        },
+        "2ndline": {
+          "name": "2ndLine / 2ndlyne",
+          "price": 11.99,
+          "priceText": "$11.99"
+        },
+        "burner": {
+          "name": "Burner",
+          "price": 7.99,
+          "priceText": "$7.99"
+        },
+        "mysudo": {
+          "name": "MySudo",
+          "price": 1.99,
+          "priceText": "$1.99"
+        },
+        "dingtone": {
+          "name": "Dingtone",
+          "price": 4.99,
+          "priceText": "$4.99"
+        },
+        "iplum-quo": {
+          "name": "iPlum / Quo（商务）",
+          "price": 8.99,
+          "priceText": "$8.99"
+        },
+        "redteago": {
+          "name": "RedteaGO",
+          "price": 0.7,
+          "priceText": "$0.70"
+        },
+        "instabridge": {
+          "name": "Instabridge",
+          "price": 2,
+          "priceText": "$2"
+        },
+        "global-yo": {
+          "name": "Global Yo",
+          "price": 4.76,
+          "priceText": "$4.76"
+        },
+        "sim-local": {
+          "name": "Sim Local",
+          "price": 4,
+          "priceText": "$4"
+        },
+        "vodafone-travel-esim": {
+          "name": "Vodafone Travel eSIM",
+          "price": 9.5,
+          "priceText": "$9.5"
+        },
+        "cuniq-esim": {
+          "name": "CUniq eSIM（中国联通香港）",
+          "price": 0.64,
+          "priceText": "HK$5"
+        },
+        "freedom-mobile-travel-esim": {
+          "name": "Freedom Mobile Travel eSIM",
+          "price": 6,
+          "priceText": "$6"
+        },
+        "google-fi": {
+          "name": "Google Fi Wireless",
+          "price": 10,
+          "priceText": "$10"
+        },
+        "red-pocket": {
+          "name": "Red Pocket Mobile",
+          "price": 10,
+          "priceText": "$10"
+        },
+        "mobilex": {
+          "name": "MobileX",
+          "price": 3.88,
+          "priceText": "$3.88"
+        },
+        "cricket-wireless": {
+          "name": "Cricket Wireless",
+          "price": 15,
+          "priceText": "$15"
+        },
+        "metro-by-t-mobile": {
+          "name": "Metro by T-Mobile",
+          "price": 15,
+          "priceText": "$15"
+        },
+        "boost-mobile": {
+          "name": "Boost Mobile",
+          "price": 5,
+          "priceText": "$5"
+        },
+        "h2o-wireless": {
+          "name": "H2O Wireless",
+          "price": 16,
+          "priceText": "$16"
+        },
+        "lyca-mobile-us": {
+          "name": "Lyca Mobile US",
+          "price": 7.5,
+          "priceText": "$7.50"
+        },
+        "voxi": {
+          "name": "Voxi（英国）",
+          "price": 12.7,
+          "priceText": "£10"
+        },
+        "smarty": {
+          "name": "SMARTY（英国）",
+          "price": 7.62,
+          "priceText": "£6"
+        },
+        "three-uk": {
+          "name": "Three UK",
+          "price": 12.7,
+          "priceText": "£10"
+        },
+        "1pmobile": {
+          "name": "1pMobile（英国）",
+          "price": 6.35,
+          "priceText": "£5"
+        },
+        "ctexcel-uk": {
+          "name": "CTExcel UK（中国电信英国）",
+          "price": 6.22,
+          "priceText": "£4.90"
+        },
+        "cmlink-uk": {
+          "name": "CMLink UK（中国移动英国）",
+          "price": 3.81,
+          "priceText": "£3"
+        },
+        "mobal": {
+          "name": "Mobal（日本）",
+          "price": 0.14,
+          "priceText": "¥1"
+        },
+        "sakura-mobile": {
+          "name": "Sakura Mobile（日本）",
+          "price": 0.14,
+          "priceText": "¥1"
+        },
+        "povo": {
+          "name": "povo（日本）",
+          "price": 0,
+          "priceText": "¥0"
+        },
+        "public-mobile": {
+          "name": "Public Mobile（加拿大）",
+          "price": 30,
+          "priceText": "$30"
+        },
+        "amaysim": {
+          "name": "Amaysim（澳大利亚）",
+          "price": 12,
+          "priceText": "$12"
+        },
+        "simba": {
+          "name": "Simba（新加坡）",
+          "price": 10,
+          "priceText": "$10"
+        },
+        "textme-up": {
+          "name": "TextMe Up",
+          "price": 2.99,
+          "priceText": "$2.99"
+        },
+        "sonetel": {
+          "name": "Sonetel",
+          "price": 0,
+          "priceText": "$0"
+        },
+        "zadarma": {
+          "name": "Zadarma",
+          "price": 2,
+          "priceText": "$2"
+        },
+        "sideline": {
+          "name": "Sideline",
+          "price": 14.49,
+          "priceText": "$14.49"
+        },
+        "tossable-digits": {
+          "name": "Tossable Digits",
+          "price": 0.12,
+          "priceText": "$0.12"
+        },
+        "numberbarn": {
+          "name": "NumberBarn",
+          "price": 1,
+          "priceText": "$1"
+        },
+        "line2": {
+          "name": "Line2",
+          "price": 7.99,
+          "priceText": "$7.99"
+        }
+      }
+    }
+  ]
+}
