@@ -1,10 +1,10 @@
 .site-esim {
   color-scheme: light;
-  --bg: #f2f2f7;
+  --bg: #f5f5f7;
   --bg-elevated: #ffffff;
   --bg-soft: rgba(118, 118, 128, 0.12);
   --bg-inset: rgba(118, 118, 128, 0.08);
-  --text: #000000;
+  --text: #1d1d1f;
   --text-2: rgba(60, 60, 67, 0.68);
   --text-3: rgba(60, 60, 67, 0.46);
   --border: rgba(60, 60, 67, 0.18);
@@ -37,16 +37,19 @@
   --shadow-lg: 0 24px 60px -24px rgba(0, 0, 0, 0.25);
   --radius-sm: 10px;
   --radius-md: 14px;
-  --radius-lg: 20px;
+  --radius-lg: 24px;
   --radius-xl: 24px;
   --font-sans:
     -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue',
     'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
   --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
-  --header-h: 60px;
+  --header-h: 56px;
   --max-w: 1120px;
-  --material: rgba(255, 255, 255, 0.72);
+  --material: rgba(255, 255, 255, 0.8);
   --seg-active: #ffffff;
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px -16px rgba(0, 0, 0, 0.22);
   position: relative;
   min-height: 100vh;
   font-family: var(--font-sans);
@@ -55,11 +58,10 @@
   color: var(--text);
   background-color: var(--bg);
   background-image: radial-gradient(1100px 520px at 50% -260px, var(--accent-softer), transparent 70%);
-  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 [data-theme='dark'] .site-esim,
@@ -69,7 +71,7 @@ html.dark .site-esim {
   --bg-elevated: #1c1c1e;
   --bg-soft: rgba(118, 118, 128, 0.24);
   --bg-inset: rgba(118, 118, 128, 0.16);
-  --text: #ffffff;
+  --text: #f5f5f7;
   --text-2: rgba(235, 235, 245, 0.62);
   --text-3: rgba(235, 235, 245, 0.42);
   --border: rgba(84, 84, 88, 0.6);
@@ -100,8 +102,11 @@ html.dark .site-esim {
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -14px rgba(0, 0, 0, 0.6);
   --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.45), 0 24px 48px -22px rgba(0, 0, 0, 0.7);
   --shadow-lg: 0 30px 72px -26px rgba(0, 0, 0, 0.8);
-  --material: rgba(28, 28, 30, 0.72);
+  --material: rgba(28, 28, 30, 0.8);
   --seg-active: #636366;
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 36px -18px rgba(0, 0, 0, 0.7);
 }
 
 .site-esim *,
@@ -182,8 +187,8 @@ html.dark .site-esim {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 999px;
   border: 0;
   background: var(--bg-soft);

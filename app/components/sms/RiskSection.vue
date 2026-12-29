@@ -1,10 +1,12 @@
 <template>
   <section id="risk" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6">
-    <div class="relative overflow-hidden rounded-3xl bg-surface p-6 shadow-card sm:p-8">
+    <div class="relative overflow-hidden rounded-[24px] border border-line bg-surface p-6 shadow-card sm:p-8">
       <div class="relative">
         <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <div class="flex items-start gap-3">
-            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-[13px] bg-danger-soft text-danger">
+            <span
+              class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-linear-to-b from-rose-400 to-pink-600 text-white shadow-[0_8px_16px_-8px_rgba(255,45,85,0.7)]"
+            >
               <ShieldAlert class="h-5 w-5" />
             </span>
             <div>

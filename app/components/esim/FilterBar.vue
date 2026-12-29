@@ -74,7 +74,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 
 <template>
   <div class="filter-bar">
-    <div class="container filter-inner">
+    <div class="filter-inner">
       <div class="filter-row filter-row-top">
         <label class="search-box">
           <EsimAppIcon name="search" class="search-icon" />
@@ -172,13 +172,24 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 <style scoped>
 .filter-bar {
   position: sticky;
-  top: var(--header-h);
+  top: 76px;
   z-index: 50;
-  padding: 10px 0;
+  padding: 0 clamp(12px, 3vw, 24px) 10px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.filter-inner {
+  max-width: var(--max-w);
+  margin: auto;
+  padding: 8px 10px;
+  border-radius: 20px;
   background: var(--material);
-  backdrop-filter: var(--apple-blur, saturate(180%) blur(20px));
-  -webkit-backdrop-filter: var(--apple-blur, saturate(180%) blur(20px));
-  border-bottom: 0.5px solid var(--border);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border: 0.5px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  pointer-events: auto;
 }
 
 .filter-row-top {
@@ -193,10 +204,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   align-items: center;
   flex: 1;
   min-width: 0;
-  height: 40px;
+  height: 38px;
   padding: 0 12px;
   gap: 8px;
-  border-radius: 10px;
+  border-radius: 999px;
   border: 0;
   background: var(--bg-soft);
   transition:
@@ -276,9 +287,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 40px;
-  padding: 0 10px;
-  border-radius: 10px;
+  height: 38px;
+  padding: 0 10px 0 12px;
+  border-radius: 999px;
   border: 0;
   background: var(--bg-soft);
   color: var(--text-2);
@@ -319,9 +330,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 40px;
+  height: 38px;
   padding: 0 12px;
-  border-radius: 10px;
+  border-radius: 999px;
   border: 0;
   background: var(--bg-soft);
   color: var(--text-2);
@@ -377,8 +388,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   display: flex;
   align-items: center;
   gap: 2px;
-  padding: 2px;
-  border-radius: 10px;
+  padding: 3px;
+  border-radius: 999px;
   background: var(--bg-soft);
   overflow-x: auto;
   scrollbar-width: none;
@@ -392,9 +403,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 32px;
+  height: 30px;
   padding: 0 12px;
-  border-radius: 8px;
+  border-radius: 999px;
   color: var(--text-2);
   font-size: 13px;
   font-weight: 500;
@@ -467,7 +478,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  height: 32px;
+  height: 30px;
   padding: 0 12px;
   border-radius: 999px;
   border: 0;
@@ -494,6 +505,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 @media (max-width: 820px) {
   .filter-bar {
     position: static;
+    padding: 0 16px 10px;
   }
   .filter-row-top {
     flex-wrap: wrap;
@@ -503,9 +515,18 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   }
   .filter-tools {
     width: 100%;
+    flex-wrap: wrap;
   }
   .sort-select {
-    flex: 1;
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+  .sort-select select {
+    width: 100%;
+    min-width: 0;
+  }
+  .fav-toggle {
+    flex: none;
   }
   .filter-row-bottom {
     align-items: flex-start;
@@ -516,6 +537,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
+    border-radius: 16px;
   }
   .cat-tab {
     justify-content: center;

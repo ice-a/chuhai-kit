@@ -65,7 +65,7 @@ const stats = computed(() => [
 <style scoped>
 .hero {
   position: relative;
-  padding: 56px 0 30px;
+  padding: clamp(40px, 5.5vw, 64px) 0 30px;
 }
 
 .hero-inner {
@@ -76,9 +76,11 @@ const stats = computed(() => [
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 6px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
-  background: var(--bg-soft);
+  background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+  border: 0.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
   color: var(--text-2);
   font-size: 12.5px;
   font-weight: 500;
@@ -97,11 +99,11 @@ const stats = computed(() => [
 }
 
 h1 {
-  margin-top: 18px;
-  font-size: clamp(34px, 6vw, 54px);
-  line-height: 1.08;
+  margin-top: 20px;
+  font-size: clamp(40px, 6.2vw, 64px);
+  line-height: 1.04;
   font-weight: 700;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
 }
 
 .grad {
@@ -112,8 +114,8 @@ h1 {
 }
 
 .hero-sub {
-  max-width: 720px;
-  margin: 14px auto 0;
+  max-width: 680px;
+  margin: 16px auto 0;
   color: var(--text-2);
   font-size: clamp(14px, 1.5vw, 16px);
   line-height: 1.65;
@@ -129,23 +131,23 @@ h1 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
   max-width: 820px;
-  margin: 30px auto 0;
+  margin: 32px auto 0;
 }
 
 .stat-card {
+  --stat-accent: var(--accent);
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 14px 16px;
-  border-radius: 18px;
-  border: 0;
+  padding: 15px 16px;
+  border-radius: 20px;
+  border: 0.5px solid var(--border);
   background: var(--bg-elevated);
   box-shadow: var(--shadow-sm);
   text-align: left;
   transition:
-    transform 0.18s ease,
-    box-shadow 0.18s ease,
-    background 0.18s ease;
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .stat-card:hover {
@@ -154,36 +156,39 @@ h1 {
 }
 
 .stat-card.active {
+  border-color: transparent;
   box-shadow:
     0 0 0 2px var(--accent),
     var(--shadow-sm);
 }
 
+.stat-data {
+  --stat-accent: #30b0c7;
+}
+
+.stat-real {
+  --stat-accent: #34c759;
+}
+
+.stat-virtual {
+  --stat-accent: #af52de;
+}
+
 .stat-icon {
   display: grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   flex: none;
-  border-radius: 11px;
+  border-radius: 12px;
   font-size: 18px;
-  background: var(--accent-soft);
-  color: var(--accent-text);
-}
-
-.stat-data .stat-icon {
-  background: var(--sky-soft);
-  color: var(--sky);
-}
-
-.stat-real .stat-icon {
-  background: var(--teal-soft);
-  color: var(--teal);
-}
-
-.stat-virtual .stat-icon {
-  background: var(--violet-soft);
-  color: var(--violet);
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--stat-accent) 78%, #fff) 0%,
+    var(--stat-accent) 100%
+  );
+  box-shadow: 0 8px 16px -8px color-mix(in srgb, var(--stat-accent) 70%, transparent);
 }
 
 .stat-body {
@@ -214,15 +219,16 @@ h1 {
   .hero-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
-    margin-top: 24px;
+    margin-top: 26px;
   }
   .stat-card {
-    padding: 12px 13px;
+    padding: 13px 14px;
     gap: 10px;
   }
   .stat-icon {
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
     font-size: 16px;
   }
   .stat-body b {

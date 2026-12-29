@@ -62,9 +62,9 @@ defineProps<{
 
 .section-head h2 {
   margin-top: 4px;
-  font-size: clamp(20px, 2.4vw, 24px);
+  font-size: clamp(22px, 2.8vw, 28px);
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 .section-note {
@@ -80,62 +80,62 @@ defineProps<{
 
 .guide-card {
   --tone: var(--accent);
-  --tone-soft: var(--accent-soft);
   position: relative;
-  padding: 18px;
+  padding: 20px;
   border-radius: var(--radius-lg);
-  border: 0;
+  border: 0.5px solid var(--border);
   background: var(--bg-elevated);
   box-shadow: var(--shadow-sm);
   transition:
-    transform 0.18s ease,
-    box-shadow 0.18s ease;
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   animation: esim-fade-up 0.45s ease both;
 }
 
 .guide-card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   box-shadow: var(--shadow-md);
 }
 
 .tone-blue {
-  --tone: var(--sky);
-  --tone-soft: var(--sky-soft);
+  --tone: #007aff;
 }
 .tone-amber {
-  --tone: var(--amber);
-  --tone-soft: var(--amber-soft);
+  --tone: #ff9500;
 }
 .tone-teal {
-  --tone: var(--teal);
-  --tone-soft: var(--teal-soft);
+  --tone: #34c759;
 }
 .tone-rose {
-  --tone: var(--rose);
-  --tone-soft: var(--rose-soft);
+  --tone: #ff375f;
 }
 
 .guide-icon {
   display: inline-grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
-  background: var(--tone-soft);
-  color: var(--tone);
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  color: #fff;
   font-size: 19px;
   line-height: 1;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--tone) 78%, #fff) 0%,
+    var(--tone) 100%
+  );
+  box-shadow: 0 8px 16px -8px color-mix(in srgb, var(--tone) 70%, transparent);
 }
 
 .guide-card h3 {
-  margin-top: 12px;
-  font-size: 15.5px;
+  margin-top: 14px;
+  font-size: 16px;
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
 }
 
 .guide-card p {
-  margin-top: 5px;
+  margin-top: 6px;
   color: var(--text-2);
   font-size: 13px;
   line-height: 1.65;

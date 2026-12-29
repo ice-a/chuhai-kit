@@ -378,7 +378,7 @@ onBeforeUnmount(() => {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .portal ::selection {
@@ -402,23 +402,28 @@ onBeforeUnmount(() => {
   position: sticky;
   top: 0;
   z-index: 60;
-  height: 56px;
-  background: var(--apple-material);
-  backdrop-filter: var(--apple-blur);
-  -webkit-backdrop-filter: var(--apple-blur);
-  border-bottom: 0.5px solid var(--apple-separator);
+  padding: 10px clamp(12px, 3vw, 24px);
+  background: transparent;
+  pointer-events: none;
 }
 
 .nav-in {
   width: 100%;
   max-width: 1080px;
-  height: 100%;
+  height: 56px;
   margin-inline: auto;
-  padding-inline: clamp(16px, 3vw, 28px);
+  padding: 0 10px 0 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  border-radius: 999px;
+  background: var(--apple-material);
+  backdrop-filter: var(--apple-blur);
+  -webkit-backdrop-filter: var(--apple-blur);
+  border: 0.5px solid var(--apple-glass-border);
+  box-shadow: var(--apple-glass-shadow), var(--apple-glass-highlight);
+  pointer-events: auto;
 }
 
 .brand {
@@ -528,7 +533,7 @@ onBeforeUnmount(() => {
   width: 100%;
   max-width: 1080px;
   margin-inline: auto;
-  padding: clamp(36px, 5vw, 64px) clamp(16px, 3vw, 28px) 40px;
+  padding: clamp(28px, 4.5vw, 56px) clamp(16px, 3vw, 28px) 40px;
 }
 
 .hero {
@@ -547,9 +552,10 @@ onBeforeUnmount(() => {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
-  background: var(--apple-bg-elevated);
+  background: color-mix(in srgb, var(--apple-bg-elevated) 82%, transparent);
+  border: 0.5px solid var(--apple-separator);
   color: var(--apple-label-2);
   font-size: 12.5px;
   font-weight: 500;
@@ -568,11 +574,11 @@ onBeforeUnmount(() => {
 }
 
 h1 {
-  margin-top: 18px;
-  font-size: clamp(40px, 6.4vw, 64px);
-  line-height: 1.05;
+  margin-top: 20px;
+  font-size: clamp(42px, 6.8vw, 68px);
+  line-height: 1.03;
   font-weight: 700;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.04em;
 }
 
 .grad {
@@ -665,15 +671,15 @@ h1 {
   --tile-accent: var(--apple-blue);
   display: flex;
   align-items: center;
-  gap: 11px;
-  padding: 14px;
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--apple-bg-elevated) 90%, transparent);
-  border: 0.5px solid color-mix(in srgb, var(--apple-label) 8%, transparent);
+  gap: 12px;
+  padding: 15px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--apple-bg-elevated) 92%, transparent);
+  border: 0.5px solid var(--apple-separator);
   box-shadow: var(--apple-shadow-1);
   transition:
-    transform 0.18s ease,
-    box-shadow 0.18s ease;
+    transform 0.22s var(--apple-ease),
+    box-shadow 0.22s var(--apple-ease);
 }
 
 .tile:hover {
@@ -704,17 +710,17 @@ h1 {
 .tile-icon {
   display: grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   flex: none;
-  border-radius: 11px;
+  border-radius: 12px;
   color: #fff;
   background: linear-gradient(
     180deg,
     color-mix(in srgb, var(--tile-accent) 78%, #fff) 0%,
     var(--tile-accent) 100%
   );
-  box-shadow: 0 6px 14px -6px color-mix(in srgb, var(--tile-accent) 65%, transparent);
+  box-shadow: 0 8px 16px -8px color-mix(in srgb, var(--tile-accent) 70%, transparent);
 }
 
 .tile-icon svg {
@@ -768,18 +774,18 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 22px;
-  border-radius: 22px;
-  border: 0;
+  padding: 24px;
+  border-radius: 24px;
+  border: 0.5px solid var(--apple-separator);
   background: var(--apple-bg-elevated);
   box-shadow: var(--apple-shadow-1);
   transition:
-    transform 0.18s ease,
-    box-shadow 0.18s ease;
+    transform 0.22s var(--apple-ease),
+    box-shadow 0.22s var(--apple-ease);
 }
 
 .card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   box-shadow: var(--apple-shadow-2);
 }
 
@@ -817,17 +823,17 @@ h1 {
 .icon {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
+  width: 50px;
+  height: 50px;
   flex: none;
-  border-radius: 13px;
+  border-radius: 14px;
   color: #fff;
   background: linear-gradient(
     180deg,
     color-mix(in srgb, var(--accent) 78%, #fff) 0%,
     var(--accent) 100%
   );
-  box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--accent) 65%, transparent);
+  box-shadow: 0 8px 18px -8px color-mix(in srgb, var(--accent) 70%, transparent);
 }
 
 .icon svg {

@@ -1,6 +1,6 @@
 <template>
-  <footer class="mt-10 border-t border-line">
-    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+  <footer class="mx-auto mt-12 max-w-6xl px-4 pb-10 sm:px-6">
+    <div class="rounded-[24px] border border-line bg-surface p-6 shadow-card sm:p-8">
       <div class="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
         <div class="max-w-md">
           <SmsAppLogo />

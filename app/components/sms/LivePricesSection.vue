@@ -18,12 +18,12 @@
       <article
         v-for="source in sources"
         :key="source.platformId"
-        class="flex flex-col rounded-2xl bg-surface p-5 shadow-card"
+        class="flex flex-col rounded-[24px] border border-line bg-surface p-5 shadow-card"
       >
         <div class="flex items-start justify-between gap-3">
           <div class="flex items-center gap-3">
             <span
-              class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] bg-linear-to-b from-emerald-400 to-green-600 text-xs font-bold text-white"
+              class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-linear-to-b from-emerald-400 to-green-600 text-xs font-bold text-white shadow-[0_8px_16px_-8px_rgba(52,199,89,0.7)]"
             >
               {{ initialsOf(source.platformName) }}
             </span>
@@ -49,7 +49,7 @@
           </a>
         </div>
 
-        <div class="mt-4 overflow-hidden rounded-xl bg-surface-2">
+        <div class="mt-4 overflow-hidden rounded-2xl bg-surface-2">
           <div
             class="grid gap-2 px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-ink-3"
             :class="sourceHasRate(source) ? 'grid-cols-[1.05fr_1fr_0.85fr_1.1fr]' : 'grid-cols-[1.1fr_1fr_0.9fr]'"
@@ -112,7 +112,7 @@
 
     <div
       v-else
-      class="mt-5 rounded-2xl bg-surface p-8 text-center text-sm text-ink-3 shadow-card"
+      class="mt-5 rounded-[24px] border border-line bg-surface p-8 text-center text-sm text-ink-3 shadow-card"
     >
       <Radio class="mx-auto mb-2 h-5 w-5" />
       今日行情暂未抓取到，下一次自动刷新后会自动出现。

@@ -1,5 +1,5 @@
 <template>
-  <section id="catalog" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6">
+  <section id="catalog" class="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
     <div class="flex flex-wrap items-end justify-between gap-4">
       <div>
         <p class="eyebrow">平台库</p>
@@ -11,7 +11,7 @@
     </div>
 
     <div
-      class="mt-5 rounded-2xl bg-surface/85 p-3 shadow-card backdrop-blur-xl sm:p-4 lg:sticky lg:top-[4.25rem] lg:z-30"
+      class="mt-5 rounded-[20px] border border-line bg-surface/80 p-2.5 shadow-card backdrop-blur-xl sm:p-3 lg:sticky lg:top-[76px] lg:z-30"
     >
       <div class="flex flex-col gap-2.5 sm:flex-row sm:items-center">
         <label class="relative flex-1">
@@ -25,7 +25,7 @@
             autocomplete="off"
             spellcheck="false"
             placeholder="搜索平台 / 服务 / 国家 / 支付方式…"
-            class="h-10 w-full rounded-[10px] border-0 bg-surface-2 pl-9 pr-16 text-sm text-ink placeholder:text-ink-3 transition-shadow focus:bg-surface focus:shadow-[0_0_0_2px_var(--accent)] focus:outline-none"
+            class="h-[38px] w-full rounded-full border-0 bg-surface-2 pl-9 pr-16 text-sm text-ink placeholder:text-ink-3 transition-shadow focus:bg-surface focus:shadow-[0_0_0_2px_var(--accent)] focus:outline-none"
           />
           <span
             class="pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 items-center gap-1 sm:flex"
@@ -50,7 +50,7 @@
             <ArrowUpDown class="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-3" />
             <select
               v-model="sort"
-              class="h-10 w-full appearance-none rounded-[10px] border-0 bg-surface-2 pl-8 pr-8 text-sm font-medium text-ink-2 transition-colors hover:text-ink focus:shadow-[0_0_0_2px_var(--accent)] focus:outline-none sm:w-[168px]"
+              class="h-[38px] w-full appearance-none rounded-full border-0 bg-surface-2 pl-8 pr-8 text-sm font-medium text-ink-2 transition-colors hover:text-ink focus:shadow-[0_0_0_2px_var(--accent)] focus:outline-none sm:w-[168px]"
             >
               <option value="default">默认排序</option>
               <option value="name">名称 A → Z</option>
@@ -63,7 +63,7 @@
 
           <button
             type="button"
-            class="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-[10px] px-3 text-xs font-semibold transition-colors"
+            class="inline-flex h-[38px] shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-semibold transition-colors"
             :class="
               hideDiscontinued
                 ? 'bg-accent-soft text-accent-ink'
@@ -84,7 +84,7 @@
         class="mt-3 flex flex-col gap-2.5 border-t border-line pt-3 lg:flex-row lg:items-center lg:justify-between"
       >
         <div
-          class="no-scrollbar -mx-1 flex items-center gap-0.5 overflow-x-auto rounded-xl bg-surface-2 p-1"
+          class="no-scrollbar -mx-1 flex items-center gap-0.5 overflow-x-auto rounded-full bg-surface-2 p-[3px]"
           role="group"
           aria-label="平台分类"
         >
@@ -92,7 +92,7 @@
             v-for="tab in categoryTabs"
             :key="tab.key"
             type="button"
-            class="inline-flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-1.5 text-[13px] font-medium transition-colors"
+            class="inline-flex h-[30px] shrink-0 items-center gap-1.5 rounded-full px-3 text-[13px] font-medium transition-colors"
             :class="
               category === tab.key
                 ? 'bg-[var(--seg-active)] font-semibold text-ink shadow-sm'
@@ -119,7 +119,7 @@
             v-for="cap in capList"
             :key="cap"
             type="button"
-            class="inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-colors"
+            class="inline-flex h-[30px] shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-medium transition-colors"
             :class="
               caps.includes(cap)
                 ? 'bg-accent-soft font-semibold text-accent-ink'
@@ -157,7 +157,7 @@
       </button>
     </div>
 
-    <div v-if="platforms.length" class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+    <div v-if="platforms.length" class="mt-4 grid grid-cols-1 gap-3.5 md:grid-cols-2 xl:grid-cols-3">
       <SmsPlatformCard
         v-for="platform in visiblePlatforms"
         :key="platform.id"
@@ -169,9 +169,11 @@
 
     <div
       v-else
-      class="mt-4 rounded-2xl bg-surface px-6 py-16 text-center shadow-card"
+      class="mt-4 rounded-[24px] border border-line bg-surface px-6 py-16 text-center shadow-card"
     >
-      <span class="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-surface-2 text-ink-3">
+      <span
+        class="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-linear-to-b from-sky-400 to-blue-600 text-white shadow-[0_10px_20px_-10px_rgba(0,122,255,0.6)]"
+      >
         <SearchX class="h-5 w-5" />
       </span>
       <h3 class="mt-4 text-base font-semibold text-ink">没有匹配的平台</h3>
@@ -190,7 +192,7 @@
       <button
         v-if="remaining > 0"
         type="button"
-        class="inline-flex items-center gap-2 rounded-full bg-surface px-5 py-2.5 text-sm font-medium text-ink-2 shadow-card transition-colors hover:text-ink"
+        class="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-5 py-2.5 text-sm font-medium text-ink-2 shadow-card transition-colors hover:text-ink"
         @click="loadMore"
       >
         加载更多

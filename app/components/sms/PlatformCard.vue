@@ -1,11 +1,11 @@
 <template>
   <article
-    class="card-lift group relative flex flex-col rounded-2xl bg-surface p-5 shadow-card"
+    class="card-lift group relative flex flex-col rounded-[24px] border border-line bg-surface p-[22px] shadow-card"
     :class="isDiscontinued ? 'opacity-75 hover:opacity-100' : 'hover:shadow-card-hover'"
   >
     <div class="flex items-start gap-3">
       <span
-        class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] bg-linear-to-br text-xs font-bold tracking-wide text-white shadow-sm"
+        class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-linear-to-br text-xs font-bold tracking-wide text-white shadow-sm"
         :class="[avatarTone, isDiscontinued ? 'grayscale' : '']"
         aria-hidden="true"
       >
@@ -14,7 +14,7 @@
       <div class="min-w-0 flex-1">
         <div class="flex flex-wrap items-center gap-x-1.5 gap-y-1">
           <h3
-            class="text-[17px] font-semibold leading-tight text-ink"
+            class="text-[17.5px] font-semibold leading-tight tracking-[-0.015em] text-ink"
             v-html="highlightText(platform.name, terms)"
           />
           <span
@@ -75,7 +75,7 @@
           target="_blank"
           rel="noopener noreferrer"
           :title="planTitle(highlight)"
-          class="flex gap-2 rounded-xl bg-surface-2 px-3 py-2 text-[13px] leading-snug text-ink-2 transition-colors hover:bg-surface-3 hover:text-ink"
+          class="flex gap-2 rounded-[14px] bg-surface-2 px-3 py-2 text-[13px] leading-snug text-ink-2 transition-colors hover:bg-surface-3 hover:text-ink"
         >
           <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent/70" aria-hidden="true" />
           <span class="min-w-0 flex-1" v-html="highlightText(highlight.text, terms)" />
@@ -91,7 +91,7 @@
 
     <div
       v-if="activeReferral"
-      class="mt-3.5 flex flex-col gap-2 rounded-2xl bg-accent-soft p-3.5"
+      class="mt-3.5 flex flex-col gap-2 rounded-[16px] bg-accent-soft p-3.5"
     >
       <div class="flex flex-col gap-0.5">
         <span class="inline-flex items-center gap-1 text-xs font-semibold text-accent-ink">

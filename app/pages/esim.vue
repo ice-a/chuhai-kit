@@ -360,7 +360,7 @@ main {
 
 .providers-section {
   padding-top: 36px;
-  scroll-margin-top: 140px;
+  scroll-margin-top: 190px;
 }
 
 .results-head {
@@ -373,9 +373,9 @@ main {
 }
 
 .results-title h2 {
-  font-size: clamp(20px, 2.4vw, 24px);
+  font-size: clamp(22px, 2.8vw, 28px);
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 .results-title p {
@@ -465,7 +465,7 @@ main {
   align-items: center;
   padding: 64px 20px;
   border-radius: var(--radius-lg);
-  border: 0;
+  border: 0.5px solid var(--border);
   background: var(--bg-elevated);
   box-shadow: var(--shadow-sm);
   text-align: center;
@@ -478,9 +478,10 @@ main {
   height: 56px;
   margin-bottom: 14px;
   border-radius: 16px;
-  background: var(--bg-soft);
-  color: var(--text-3);
+  color: #fff;
   font-size: 26px;
+  background: linear-gradient(180deg, #5ac8fa 0%, #007aff 100%);
+  box-shadow: 0 10px 20px -10px rgba(0, 122, 255, 0.6);
 }
 
 .empty-state h3 {
@@ -538,7 +539,7 @@ main {
   }
   .providers-section {
     padding-top: 28px;
-    scroll-margin-top: calc(var(--header-h) + 16px);
+    scroll-margin-top: calc(var(--header-h) + 24px);
   }
 }
 </style>

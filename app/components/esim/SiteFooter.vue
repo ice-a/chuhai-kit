@@ -99,7 +99,7 @@ function scrollToTop() {
 .footer-card {
   padding: clamp(20px, 3vw, 30px);
   border-radius: var(--radius-xl);
-  border: 0;
+  border: 0.5px solid var(--border);
   background: var(--bg-elevated);
   box-shadow: var(--shadow-sm);
 }
@@ -121,26 +121,31 @@ function scrollToTop() {
 }
 
 .col-icon {
+  --icon-accent: var(--accent);
   display: inline-grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   flex: none;
-  border-radius: 8px;
+  border-radius: 9px;
+  color: #fff;
   font-size: 15px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--icon-accent) 78%, #fff) 0%,
+    var(--icon-accent) 100%
+  );
+  box-shadow: 0 6px 12px -6px color-mix(in srgb, var(--icon-accent) 70%, transparent);
 }
 
 .icon-blue {
-  background: var(--accent-soft);
-  color: var(--accent-text);
+  --icon-accent: #007aff;
 }
 .icon-amber {
-  background: var(--amber-soft);
-  color: var(--amber);
+  --icon-accent: #ff9500;
 }
 .icon-teal {
-  background: var(--teal-soft);
-  color: var(--teal);
+  --icon-accent: #34c759;
 }
 
 .footer-col p {

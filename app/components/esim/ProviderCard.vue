@@ -260,38 +260,42 @@ onBeforeUnmount(() => {
 .provider-card {
   --cat: var(--accent);
   --cat-soft: var(--accent-soft);
+  --cat-grad: #007aff;
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 20px;
+  padding: 22px;
   border-radius: var(--radius-lg);
-  border: 0;
+  border: 0.5px solid var(--border);
   background: var(--bg-elevated);
   box-shadow: var(--shadow-sm);
   transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   animation: esim-fade-up 0.4s ease both;
 }
 
 .provider-card.cat-data {
   --cat: var(--sky);
   --cat-soft: var(--sky-soft);
+  --cat-grad: #30b0c7;
 }
 
 .provider-card.cat-real {
   --cat: var(--teal);
   --cat-soft: var(--teal-soft);
+  --cat-grad: #34c759;
 }
 
 .provider-card.cat-virtual {
   --cat: var(--violet);
   --cat-soft: var(--violet-soft);
+  --cat-grad: #af52de;
 }
 
 .provider-card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   box-shadow: var(--shadow-md);
 }
 
@@ -316,12 +320,12 @@ onBeforeUnmount(() => {
   height: 42px;
   flex: none;
   border-radius: 12px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--cat) 82%, #fff), var(--cat));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--cat-grad) 78%, #fff), var(--cat-grad));
   color: #fff;
   font-size: 18px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  box-shadow: 0 4px 12px -6px color-mix(in srgb, var(--cat) 70%, transparent);
+  box-shadow: 0 8px 16px -8px color-mix(in srgb, var(--cat-grad) 70%, transparent);
 }
 
 .title-wrap {
@@ -332,7 +336,7 @@ onBeforeUnmount(() => {
 }
 
 .name {
-  font-size: 17px;
+  font-size: 17.5px;
   font-weight: 600;
   line-height: 1.3;
   letter-spacing: -0.015em;
@@ -667,7 +671,7 @@ onBeforeUnmount(() => {
   gap: 6px;
   height: 36px;
   padding: 0 14px;
-  border-radius: 10px;
+  border-radius: 999px;
   background: var(--amber);
   color: var(--bg-elevated);
   font-size: 13px;

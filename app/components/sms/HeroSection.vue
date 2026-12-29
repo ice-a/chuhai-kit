@@ -1,15 +1,15 @@
 <template>
-  <section id="top" class="hero-bg relative overflow-hidden border-b border-line">
+  <section id="top" class="hero-bg relative overflow-hidden">
     <div
       class="bg-dots pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,black,transparent)]"
       aria-hidden="true"
     />
     <div
-      class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-[1.08fr_0.92fr] lg:pb-24 lg:pt-20"
+      class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 pb-14 pt-10 sm:px-6 lg:grid-cols-[1.08fr_0.92fr] lg:pb-20 lg:pt-14"
     >
       <div>
         <div
-          class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-full bg-surface/85 px-3 py-1.5 text-xs font-medium text-ink-2 shadow-card backdrop-blur"
+          class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-full border border-line bg-surface/85 px-3.5 py-1.5 text-xs font-medium text-ink-2 shadow-card backdrop-blur"
         >
           <span class="live-dot" aria-hidden="true" />
           <span class="font-semibold text-accent-ink">每日自动核查</span>
@@ -18,7 +18,7 @@
         </div>
 
         <h1
-          class="mt-5 text-balance text-4xl font-bold tracking-tight text-ink sm:text-5xl lg:text-[3.5rem] lg:leading-[1.06]"
+          class="mt-5 text-balance text-[40px] font-bold leading-[1.04] tracking-[-0.04em] text-ink sm:text-5xl lg:text-[64px]"
         >
           接码平台<span
             class="bg-linear-to-r from-emerald-500 via-teal-500 to-cyan-500 bg-clip-text text-transparent dark:from-emerald-400 dark:via-teal-300 dark:to-cyan-400"
@@ -47,23 +47,23 @@
           </a>
         </div>
 
-        <div class="mt-8 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+        <div class="mt-8 grid grid-cols-2 gap-2.5">
           <button
             v-for="card in statCards"
             :key="card.key"
             type="button"
-            class="group flex flex-col gap-2 rounded-2xl bg-surface p-3.5 text-left shadow-card transition-all hover:-translate-y-0.5"
-            :class="activeCategory === card.key ? 'ring-2 ring-accent/60' : ''"
+            class="group flex items-center gap-3 rounded-[20px] border border-line bg-surface p-3.5 text-left shadow-card transition-all hover:-translate-y-0.5"
+            :class="activeCategory === card.key ? 'border-transparent ring-2 ring-accent' : ''"
             :aria-pressed="activeCategory === card.key"
             @click="emit('select-category', card.key)"
           >
-            <span class="flex items-center justify-between gap-2">
-              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px]" :class="toneIcon[card.tone]">
-                <component :is="card.icon" class="h-4 w-4" />
-              </span>
-              <span class="tabular text-2xl font-bold leading-none text-ink">{{ card.value }}</span>
+            <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl" :class="toneIcon[card.tone]">
+              <component :is="card.icon" class="h-[18px] w-[18px]" />
             </span>
-            <span class="block text-[11.5px] font-medium leading-tight text-ink-3">{{ card.label }}</span>
+            <span class="flex min-w-0 flex-col leading-tight">
+              <span class="tabular text-[23px] font-bold leading-none tracking-[-0.02em] text-ink">{{ card.value }}</span>
+              <span class="mt-1 block break-keep text-[12px] font-medium leading-tight text-ink-3">{{ card.label }}</span>
+            </span>
           </button>
         </div>
 
@@ -82,8 +82,8 @@
       </div>
 
       <div class="relative hidden h-[420px] items-center justify-center lg:flex" aria-hidden="true">
-        <div class="absolute h-72 w-72 rounded-full bg-accent/15 blur-3xl" />
-        <div class="absolute right-6 top-8 h-40 w-40 rounded-full bg-cyan/15 blur-3xl" />
+        <div class="absolute h-72 w-72 rounded-full bg-[radial-gradient(closest-side,var(--glow-1),transparent)]" />
+        <div class="absolute right-6 top-8 h-40 w-40 rounded-full bg-[radial-gradient(closest-side,var(--glow-2),transparent)]" />
         <div class="absolute h-[340px] w-[340px] rounded-full border border-dashed border-line-strong/70" />
 
         <div class="sms-card relative w-[310px] p-5">
@@ -165,17 +165,19 @@ const emit = defineEmits<{
 }>()
 
 const toneIcon: Record<string, string> = {
-  accent: 'bg-accent-soft text-accent-ink',
-  info: 'bg-info-soft text-info',
-  warn: 'bg-warn-soft text-warn',
-  danger: 'bg-danger-soft text-danger',
+  accent:
+    'bg-linear-to-b from-emerald-400 to-green-600 text-white shadow-[0_8px_16px_-8px_rgba(52,199,89,0.7)]',
+  info: 'bg-linear-to-b from-sky-400 to-blue-600 text-white shadow-[0_8px_16px_-8px_rgba(0,122,255,0.7)]',
+  warn: 'bg-linear-to-b from-amber-400 to-orange-600 text-white shadow-[0_8px_16px_-8px_rgba(255,149,0,0.7)]',
+  violet:
+    'bg-linear-to-b from-violet-400 to-purple-600 text-white shadow-[0_8px_16px_-8px_rgba(175,82,222,0.7)]',
 }
 
 const statCards = computed(() => [
   { key: 'all' as const, label: '全部平台', value: props.stats.total, icon: LayoutGrid, tone: 'accent' },
   { key: 'foreign' as const, label: '国外付费', value: props.stats.foreign, icon: Globe2, tone: 'info' },
   { key: 'domestic' as const, label: '国内平台', value: props.stats.domestic, icon: Flag, tone: 'warn' },
-  { key: 'free' as const, label: '免费 / 长租 / 开发', value: props.stats.free, icon: Gift, tone: 'accent' },
+  { key: 'free' as const, label: '免费 / 长租 / 开发', value: props.stats.free, icon: Gift, tone: 'violet' },
 ])
 
 const telegram = computed(() => props.liveSource?.services?.find((service) => service.key === 'telegram') ?? null)

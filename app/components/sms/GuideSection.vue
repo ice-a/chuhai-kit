@@ -12,13 +12,13 @@
       <article
         v-for="guide in GUIDES"
         :key="guide.key"
-        class="card-lift rounded-2xl bg-surface p-5 shadow-card"
+        class="card-lift rounded-[24px] border border-line bg-surface p-5 shadow-card"
       >
-        <span class="grid h-10 w-10 place-items-center rounded-[11px]" :class="toneClass[guide.tone]">
-          <component :is="iconMap[guide.icon]" class="h-5 w-5" />
+        <span class="grid h-10 w-10 place-items-center rounded-xl" :class="toneClass[guide.tone]">
+          <component :is="iconMap[guide.icon]" class="h-[19px] w-[19px]" />
         </span>
-        <h3 class="mt-4 text-[15px] font-semibold text-ink">{{ guide.title }}</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-ink-2">{{ guide.text }}</p>
+        <h3 class="mt-4 text-[16px] font-semibold tracking-[-0.015em] text-ink">{{ guide.title }}</h3>
+        <p class="mt-1.5 text-[13px] leading-relaxed text-ink-2">{{ guide.text }}</p>
       </article>
     </div>
   </section>
@@ -38,9 +38,10 @@ const iconMap = {
 }
 
 const toneClass: Record<string, string> = {
-  info: 'bg-info-soft text-info',
-  warn: 'bg-warn-soft text-warn',
-  accent: 'bg-accent-soft text-accent-ink',
-  danger: 'bg-danger-soft text-danger',
+  info: 'bg-linear-to-b from-sky-400 to-blue-600 text-white shadow-[0_8px_16px_-8px_rgba(0,122,255,0.7)]',
+  warn: 'bg-linear-to-b from-amber-400 to-orange-600 text-white shadow-[0_8px_16px_-8px_rgba(255,149,0,0.7)]',
+  accent:
+    'bg-linear-to-b from-emerald-400 to-green-600 text-white shadow-[0_8px_16px_-8px_rgba(52,199,89,0.7)]',
+  danger: 'bg-linear-to-b from-rose-400 to-pink-600 text-white shadow-[0_8px_16px_-8px_rgba(255,45,85,0.7)]',
 }
 </script>

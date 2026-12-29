@@ -21,7 +21,7 @@ onMounted(() => {
 
 <template>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="header-inner">
       <NuxtLink class="brand" to="/" aria-label="返回出海补给站首页">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -63,19 +63,27 @@ onMounted(() => {
   position: sticky;
   top: 0;
   z-index: 60;
-  height: var(--header-h);
-  background: var(--material);
-  backdrop-filter: var(--apple-blur, saturate(180%) blur(20px));
-  -webkit-backdrop-filter: var(--apple-blur, saturate(180%) blur(20px));
-  border-bottom: 0.5px solid var(--border);
+  padding: 10px clamp(12px, 3vw, 24px);
+  background: transparent;
+  pointer-events: none;
 }
 
 .header-inner {
-  height: 100%;
+  max-width: var(--max-w);
+  height: var(--header-h);
+  margin: auto;
+  padding: 0 10px 0 14px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
+  border-radius: 999px;
+  background: var(--material);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border: 0.5px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  pointer-events: auto;
 }
 
 .brand {
@@ -90,8 +98,8 @@ onMounted(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
   flex: none;
   border-radius: 9px;
   color: #fff;
@@ -100,8 +108,8 @@ onMounted(() => {
 }
 
 .brand-mark svg {
-  width: 18px;
-  height: 18px;
+  width: 17px;
+  height: 17px;
 }
 
 .brand-text {
@@ -171,6 +179,13 @@ onMounted(() => {
 }
 
 @media (max-width: 640px) {
+  .site-header {
+    padding: 8px 12px;
+  }
+  .header-inner {
+    height: 52px;
+    padding: 0 8px 0 12px;
+  }
   .check-pill {
     display: none;
   }

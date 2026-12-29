@@ -1,12 +1,14 @@
 <template>
-  <header class="glass-header sticky top-0 z-40 border-b border-line">
-    <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
-      <NuxtLink to="/" class="inline-flex items-center gap-2.5 rounded-xl focus-visible:outline-offset-4" aria-label="返回出海补给站首页">
+  <header class="glass-header sticky top-0 z-40 px-3 pt-2 sm:px-6 sm:pt-2.5">
+    <div
+      class="glass-bar mx-auto flex h-[52px] max-w-6xl items-center justify-between gap-3 rounded-full px-2 pl-3 sm:h-14 sm:px-2.5 sm:pl-3.5"
+    >
+      <NuxtLink to="/" class="inline-flex items-center gap-2.5 rounded-full focus-visible:outline-offset-4" aria-label="返回出海补给站首页">
         <span
-          class="grid h-9 w-9 shrink-0 place-items-center rounded-[10px] bg-linear-to-b from-sky-400 via-blue-500 to-indigo-600 shadow-[0_4px_12px_-4px_rgba(88,86,214,0.55)]"
+          class="grid h-8 w-8 shrink-0 place-items-center rounded-[9px] bg-linear-to-b from-sky-400 via-blue-500 to-indigo-600 shadow-[0_4px_12px_-4px_rgba(88,86,214,0.55)]"
           aria-hidden="true"
         >
-          <svg viewBox="0 0 24 24" class="h-[18px] w-[18px]" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" class="h-[17px] w-[17px]" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
             <path d="m3 8 9 5 9-5" />
             <path d="M12 13v8" />
@@ -14,7 +16,7 @@
         </span>
         <span class="flex flex-col leading-none">
           <span class="text-[15px] font-semibold tracking-tight text-ink">出海补给站</span>
-          <span class="mt-1 text-[9.5px] font-semibold uppercase tracking-[0.18em] text-ink-3">CHUHAI SUPPLY</span>
+          <span class="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-ink-3">CHUHAI SUPPLY</span>
         </span>
       </NuxtLink>
 
@@ -23,7 +25,7 @@
           v-for="item in SITE.nav"
           :key="item.href"
           :href="item.href"
-          class="rounded-lg px-3 py-1.5 text-[13px] font-medium text-ink-2 transition-colors hover:bg-surface-2 hover:text-ink"
+          class="rounded-full px-3 py-1.5 text-[13px] font-medium text-ink-2 transition-colors hover:bg-surface-2 hover:text-ink"
         >
           {{ item.label }}
         </a>
@@ -43,7 +45,7 @@
         </span>
         <button
           type="button"
-          class="icon-btn h-9 w-9"
+          class="icon-btn h-[34px] w-[34px]"
           :disabled="refreshing"
           :aria-label="refreshing ? '正在刷新数据' : '刷新数据'"
           :title="refreshing ? '正在刷新…' : '刷新数据'"
@@ -53,7 +55,7 @@
         </button>
         <button
           type="button"
-          class="icon-btn h-9 w-9"
+          class="icon-btn h-[34px] w-[34px]"
           :aria-label="isDark ? '切换到浅色主题' : '切换到深色主题'"
           :title="isDark ? '切换到浅色主题' : '切换到深色主题'"
           @click="toggleTheme"

@@ -11,14 +11,14 @@
     -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue',
     'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
   --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
-  --bg: #f2f2f7;
+  --bg: #f5f5f7;
   --bg-soft: #ffffff;
   --surface: #ffffff;
   --surface-2: rgba(118, 118, 128, 0.12);
   --surface-3: rgba(118, 118, 128, 0.2);
   --line: rgba(60, 60, 67, 0.18);
   --line-strong: rgba(60, 60, 67, 0.32);
-  --ink: #000000;
+  --ink: #1d1d1f;
   --ink-2: rgba(60, 60, 67, 0.68);
   --ink-3: rgba(60, 60, 67, 0.46);
   --accent: #34c759;
@@ -38,9 +38,12 @@
   --dot: rgba(60, 60, 67, 0.12);
   --glow-1: rgba(52, 199, 89, 0.14);
   --glow-2: rgba(48, 176, 199, 0.12);
-  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 20px -12px rgba(0, 0, 0, 0.12);
-  --card-shadow-hover: 0 2px 8px rgba(0, 0, 0, 0.05), 0 20px 44px -20px rgba(0, 0, 0, 0.18);
-  --header-bg: rgba(242, 242, 247, 0.72);
+  --card-shadow: 0 1px 1px rgba(0, 0, 0, 0.03), 0 8px 24px -14px rgba(0, 0, 0, 0.14);
+  --card-shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.05), 0 24px 48px -20px rgba(0, 0, 0, 0.22);
+  --header-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px -16px rgba(0, 0, 0, 0.22);
   --sms-bg: linear-gradient(155deg, #ffffff 0%, #f0fdf4 100%);
   --sms-border: rgba(52, 199, 89, 0.22);
 }
@@ -54,7 +57,7 @@
   --surface-3: rgba(118, 118, 128, 0.36);
   --line: rgba(84, 84, 88, 0.6);
   --line-strong: rgba(120, 120, 128, 0.6);
-  --ink: #ffffff;
+  --ink: #f5f5f7;
   --ink-2: rgba(235, 235, 245, 0.62);
   --ink-3: rgba(235, 235, 245, 0.42);
   --accent: #30d158;
@@ -74,9 +77,12 @@
   --dot: rgba(235, 235, 245, 0.12);
   --glow-1: rgba(48, 209, 88, 0.16);
   --glow-2: rgba(64, 200, 224, 0.12);
-  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
-  --card-shadow-hover: 0 2px 10px rgba(0, 0, 0, 0.5), 0 20px 44px -22px rgba(0, 0, 0, 0.7);
-  --header-bg: rgba(28, 28, 30, 0.72);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -14px rgba(0, 0, 0, 0.6);
+  --card-shadow-hover: 0 2px 10px rgba(0, 0, 0, 0.45), 0 24px 48px -22px rgba(0, 0, 0, 0.7);
+  --header-bg: rgba(28, 28, 30, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 36px -18px rgba(0, 0, 0, 0.7);
   --sms-bg: linear-gradient(155deg, #1c1c1e 0%, #14231a 100%);
   --sms-border: rgba(48, 209, 88, 0.24);
 }
@@ -207,7 +213,7 @@
   }
 
   .site-sms section[id] {
-    scroll-margin-top: 4.5rem;
+    scroll-margin-top: 5.25rem;
   }
 
   .site-sms mark {
@@ -278,9 +284,9 @@
 
   .site-sms .section-title {
     margin-top: 0.5rem;
-    font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+    font-size: clamp(1.4rem, 2.6vw, 1.75rem);
     font-weight: 700;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.03em;
     color: var(--ink);
     text-wrap: balance;
   }
@@ -294,9 +300,15 @@
   }
 
   .site-sms .glass-header {
+    background: transparent;
+  }
+
+  .site-sms .glass-bar {
     background: var(--header-bg);
-    backdrop-filter: saturate(180%) blur(20px);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(24px);
+    -webkit-backdrop-filter: saturate(180%) blur(24px);
+    border: 0.5px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), var(--glass-highlight);
   }
 
   .site-sms .hero-bg {
@@ -307,19 +319,19 @@
 
   .site-sms .card-lift {
     transition:
-      transform 0.2s ease,
-      box-shadow 0.2s ease,
-      background-color 0.2s ease;
+      transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 0.22s ease;
   }
 
   .site-sms .card-lift:hover {
-    transform: translateY(-2px);
+    transform: translateY(-3px);
   }
 
   .site-sms .sms-card {
     position: relative;
     border-radius: 1.5rem;
-    border: 0;
+    border: 0.5px solid var(--line);
     background: var(--surface);
     box-shadow:
       0 1px 2px rgba(0, 0, 0, 0.04),
@@ -332,7 +344,7 @@
     align-items: center;
     gap: 0.4rem;
     border-radius: 999px;
-    border: 0;
+    border: 0.5px solid var(--line);
     background: var(--surface);
     color: var(--ink-2);
     padding: 0.45rem 0.85rem;
