@@ -6,184 +6,133 @@ const props = defineProps<{ current: SiteKey }>()
 const items = [
   {
     key: 'esim',
-    label: 'eSIM',
-    full: 'eSIM 全网汇总',
+    label: 'eSIM 全网汇总',
     desc: '流量 · 短信 · 通话',
     href: '/esim',
     color: '#007aff',
+    text: '#0062cc',
+    textDark: '#409cff',
   },
   {
     key: 'sms',
-    label: '接码',
-    full: '接码雷达',
+    label: '接码雷达',
     desc: '国外付费 · 国内 · 免费公开',
     href: '/sms',
     color: '#34c759',
+    text: '#248a3d',
+    textDark: '#30db5b',
   },
   {
     key: 'vps',
-    label: 'VPS',
-    full: '便宜 VPS 全网汇总',
+    label: '便宜 VPS 全网汇总',
     desc: '国际 · 亚洲优化 · 大厂云',
     href: '/vps',
     color: '#ff9500',
+    text: '#b25000',
+    textDark: '#ffb340',
   },
   {
     key: 'cards',
-    label: '港卡',
-    full: '港卡 / 国际卡汇总',
+    label: '港卡 / 国际卡汇总',
     desc: '港卡 · 虚拟银行 · U 卡',
     href: '/cards',
     color: '#af52de',
+    text: '#8944ab',
+    textDark: '#da8fff',
   },
 ] as const
 
-const currentItem = computed(() => items.find((item) => item.key === props.current) ?? items[0])
+const track = ref<HTMLElement | null>(null)
+const scrollable = ref(false)
+const atStart = ref(true)
+const atEnd = ref(false)
 
-const open = ref(false)
-const root = ref<HTMLElement | null>(null)
-const trigger = ref<HTMLButtonElement | null>(null)
-const route = useRoute()
-
-function onDocumentClick(event: MouseEvent) {
-  if (!open.value) return
-  if (root.value && !root.value.contains(event.target as Node)) open.value = false
+function updateScroll() {
+  const t = track.value
+  if (!t) return
+  scrollable.value = t.scrollWidth > t.clientWidth + 1
+  atStart.value = t.scrollLeft <= 1
+  atEnd.value = t.scrollLeft + t.clientWidth >= t.scrollWidth - 1
 }
-
-function onKeydown(event: KeyboardEvent) {
-  if (event.key === 'Escape' && open.value) {
-    open.value = false
-    trigger.value?.focus()
-  }
-}
-
-watch(
-  () => route.fullPath,
-  () => {
-    open.value = false
-  },
-)
 
 onMounted(() => {
-  document.addEventListener('click', onDocumentClick)
-  document.addEventListener('keydown', onKeydown)
+  const t = track.value
+  if (!t) return
+  updateScroll()
+  const a = t.querySelector<HTMLElement>('.sw-item.on')
+  if (a && scrollable.value) {
+    const tRect = t.getBoundingClientRect()
+    const aRect = a.getBoundingClientRect()
+    t.scrollLeft += aRect.left - tRect.left - (tRect.width - aRect.width) / 2
+    updateScroll()
+  }
+  window.addEventListener('resize', updateScroll)
 })
 
 onBeforeUnmount(() => {
-  document.removeEventListener('click', onDocumentClick)
-  document.removeEventListener('keydown', onKeydown)
+  window.removeEventListener('resize', updateScroll)
 })
 </script>
 
 <template>
-  <nav ref="root" class="site-switcher" aria-label="切换到其他子站">
-    <button
-      ref="trigger"
-      type="button"
-      class="sw-trigger"
-      :aria-expanded="open"
-      aria-haspopup="menu"
-      aria-controls="site-switcher-menu"
-      :title="`切换到其他子站（当前：${currentItem.full}）`"
-      @click="open = !open"
+  <nav class="site-switcher" aria-label="子站导航">
+    <div
+      ref="track"
+      class="sw-track"
+      :class="{ scrollable, 'at-start': atStart, 'at-end': atEnd }"
+      @scroll.passive="updateScroll"
     >
-      <svg
-        class="sw-swap"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.9"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
+      <NuxtLink
+        v-for="item in items"
+        :key="item.key"
+        class="sw-item"
+        :class="{ on: item.key === props.current }"
+        :to="item.href"
+        :style="{
+          '--sw-accent': item.color,
+          '--sw-accent-text': item.text,
+          '--sw-accent-text-dark': item.textDark,
+        }"
+        :title="`${item.label} · ${item.desc}`"
+        :aria-current="item.key === props.current ? 'page' : undefined"
       >
-        <path d="M7 4 3 8l4 4" />
-        <path d="M3 8h14" />
-        <path d="m17 20 4-4-4-4" />
-        <path d="M21 16H7" />
-      </svg>
-      <span class="sw-label">切换到其他</span>
-      <svg
-        class="sw-chevron"
-        :class="{ open }"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <path d="m6 9 6 6 6-6" />
-      </svg>
-    </button>
-
-    <Transition name="sw-pop">
-      <div v-if="open" id="site-switcher-menu" class="sw-menu" role="menu">
-        <span class="sw-menu-title">切换到其他子站</span>
-        <NuxtLink
-          v-for="item in items"
-          :key="item.key"
-          class="sw-menu-item"
-          :class="{ on: item.key === current }"
-          :to="item.href"
-          role="menuitem"
-          :aria-current="item.key === current ? 'page' : undefined"
-          @click="open = false"
+        <span class="sw-dot" aria-hidden="true"></span>
+        <span>{{ item.label }}</span>
+      </NuxtLink>
+      <NuxtLink class="sw-item sw-home" to="/" title="出海补给站首页 · 全部工具入口">
+        <svg
+          class="sw-home-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
         >
-          <span class="sw-dot" :style="{ background: item.color }" aria-hidden="true"></span>
-          <span class="sw-menu-text">
-            <b>{{ item.full }}</b>
-            <small>{{ item.desc }}</small>
-          </span>
-          <svg
-            v-if="item.key === current"
-            class="sw-check"
-            :style="{ color: item.color }"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.4"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m5 12 4.5 4.5L19 7" />
-          </svg>
-        </NuxtLink>
-        <div class="sw-divider" role="separator"></div>
-        <NuxtLink class="sw-menu-item sw-home" to="/" role="menuitem" @click="open = false">
-          <span class="sw-home-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
-              <path d="m3 8 9 5 9-5" />
-              <path d="M12 13v8" />
-            </svg>
-          </span>
-          <span class="sw-menu-text">
-            <b>出海补给站首页</b>
-            <small>全部工具入口</small>
-          </span>
-        </NuxtLink>
-      </div>
-    </Transition>
+          <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
+          <path d="m3 8 9 5 9-5" />
+          <path d="M12 13v8" />
+        </svg>
+        <span>出海补给站首页</span>
+      </NuxtLink>
+    </div>
   </nav>
 </template>
 
 <style scoped>
 .site-switcher {
-  --sw-text: #000000;
+  --sw-text: #1d1d1f;
   --sw-dim: rgba(60, 60, 67, 0.68);
-  --sw-bg: rgba(118, 118, 128, 0.12);
   --sw-hover: rgba(0, 0, 0, 0.05);
-  --sw-active-soft: rgba(0, 122, 255, 0.1);
-  --sw-menu-bg: #ffffff;
-  --sw-menu-border: rgba(60, 60, 67, 0.12);
-  --sw-menu-shadow: 0 2px 8px rgba(0, 0, 0, 0.06), 0 16px 40px -12px rgba(0, 0, 0, 0.22);
-  position: relative;
-  display: inline-flex;
+  --sw-accent: #8e8e93;
+  --sw-accent-text: var(--sw-text);
+  --sw-accent-text-dark: var(--sw-text);
+  display: flex;
   align-items: center;
-  flex: none;
+  justify-content: center;
+  flex: 1 1 auto;
+  min-width: 0;
   font-family:
     -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue',
     'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
@@ -191,14 +140,9 @@ onBeforeUnmount(() => {
 
 [data-theme='dark'] .site-switcher,
 html.dark .site-switcher {
-  --sw-text: #ffffff;
+  --sw-text: #f5f5f7;
   --sw-dim: rgba(235, 235, 245, 0.62);
-  --sw-bg: rgba(118, 118, 128, 0.24);
   --sw-hover: rgba(255, 255, 255, 0.08);
-  --sw-active-soft: rgba(10, 132, 255, 0.18);
-  --sw-menu-bg: #2c2c2e;
-  --sw-menu-border: rgba(84, 84, 88, 0.6);
-  --sw-menu-shadow: 0 2px 10px rgba(0, 0, 0, 0.45), 0 24px 48px -16px rgba(0, 0, 0, 0.7);
 }
 
 .site-switcher *,
@@ -212,102 +156,71 @@ html.dark .site-switcher {
   text-decoration: none;
 }
 
-.site-switcher button {
-  font: inherit;
-  color: inherit;
-  border: 0;
-  background: none;
-  padding: 0;
-  cursor: pointer;
-}
-
-.site-switcher a:focus-visible,
-.site-switcher button:focus-visible {
+.site-switcher a:focus-visible {
   outline: 2px solid #007aff;
   outline-offset: 2px;
 }
 
-.site-switcher .sw-trigger {
+.sw-track {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sw-track.scrollable {
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 16px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 16px), transparent 100%);
+}
+
+.sw-track.scrollable:not(.at-start) {
+  mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0,
+    #000 16px,
+    #000 calc(100% - 16px),
+    transparent 100%
+  );
+}
+
+.sw-track.scrollable.at-end {
+  mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 100%);
+}
+
+.sw-item {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 34px;
-  padding: 0 12px;
+  height: 32px;
+  padding: 0 10px;
   border-radius: 999px;
-  background: var(--sw-bg);
-  color: var(--sw-text);
+  color: var(--sw-dim);
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1;
   white-space: nowrap;
-  transition: background 0.16s ease;
+  transition:
+    color 0.16s ease,
+    background 0.16s ease;
 }
 
-.site-switcher .sw-trigger:hover {
-  background: var(--sw-hover);
-}
-
-.sw-swap {
-  width: 14px;
-  height: 14px;
-  flex: none;
-  color: var(--sw-dim);
-}
-
-.sw-chevron {
-  width: 13px;
-  height: 13px;
-  flex: none;
-  color: var(--sw-dim);
-  transition: transform 0.18s ease;
-}
-
-.sw-chevron.open {
-  transform: rotate(180deg);
-}
-
-.sw-menu {
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 80;
-  width: 248px;
-  max-width: calc(100vw - 24px);
-  padding: 6px;
-  border-radius: 16px;
-  background: var(--sw-menu-bg);
-  border: 0.5px solid var(--sw-menu-border);
-  box-shadow: var(--sw-menu-shadow);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.sw-menu-title {
-  padding: 6px 10px 4px;
-  color: var(--sw-dim);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
-.sw-menu-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 9px 10px;
-  border-radius: 10px;
+.sw-item:hover {
   color: var(--sw-text);
-  transition: background 0.14s ease;
-}
-
-.sw-menu-item:hover {
   background: var(--sw-hover);
 }
 
-.sw-menu-item.on {
-  background: var(--sw-active-soft);
+.sw-item.on {
+  color: var(--sw-accent-text);
+  background: color-mix(in srgb, var(--sw-accent) 14%, transparent);
+  font-weight: 600;
+}
+
+[data-theme='dark'] .sw-item.on,
+html.dark .sw-item.on {
+  color: var(--sw-accent-text-dark);
+  background: color-mix(in srgb, var(--sw-accent) 20%, transparent);
 }
 
 .sw-dot {
@@ -315,77 +228,40 @@ html.dark .site-switcher {
   height: 6px;
   flex: none;
   border-radius: 50%;
-}
-
-.sw-menu-text {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  flex: 1;
-  line-height: 1.25;
-}
-
-.sw-menu-text b {
-  font-size: 13.5px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-.sw-menu-text small {
-  margin-top: 2px;
-  color: var(--sw-dim);
-  font-size: 11.5px;
-}
-
-.sw-check {
-  width: 15px;
-  height: 15px;
-  flex: none;
-}
-
-.sw-divider {
-  height: 0.5px;
-  margin: 4px 6px;
-  background: var(--sw-menu-border);
+  background: var(--sw-accent);
 }
 
 .sw-home-icon {
-  display: grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  flex: none;
-  border-radius: 8px;
-  background: var(--sw-bg);
-  color: var(--sw-dim);
-}
-
-.sw-home-icon svg {
   width: 14px;
   height: 14px;
+  flex: none;
+  color: var(--sw-dim);
+  transition: color 0.16s ease;
 }
 
-.sw-pop-enter-active,
-.sw-pop-leave-active {
-  transition:
-    opacity 0.14s ease,
-    transform 0.14s ease;
+.sw-home:hover .sw-home-icon {
+  color: var(--sw-text);
 }
 
-.sw-pop-enter-from,
-.sw-pop-leave-to {
-  opacity: 0;
-  transform: translateX(-50%) translateY(-4px) scale(0.98);
-}
+@media (max-width: 1023px) {
+  .site-switcher {
+    width: 100%;
+  }
 
-@media (max-width: 639px) {
-  .sw-label {
+  .sw-track {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+  }
+
+  .sw-track::-webkit-scrollbar {
     display: none;
   }
 
-  .site-switcher .sw-trigger {
-    padding: 0 10px;
-    gap: 5px;
+  .sw-item {
+    scroll-snap-align: center;
   }
 }
 

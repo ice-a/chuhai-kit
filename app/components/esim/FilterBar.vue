@@ -502,11 +502,14 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   font-weight: 600;
 }
 
-@media (max-width: 820px) {
+@media (max-width: 1023px) {
   .filter-bar {
     position: static;
-    padding: 0 16px 10px;
+    padding: 0 clamp(16px, 3vw, 28px) 10px;
   }
+}
+
+@media (max-width: 820px) {
   .filter-row-top {
     flex-wrap: wrap;
   }

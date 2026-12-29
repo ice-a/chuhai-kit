@@ -73,9 +73,9 @@ onMounted(() => {
   height: var(--header-h);
   margin: auto;
   padding: 0 10px 0 14px;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
   border-radius: 999px;
   background: var(--material);
@@ -90,8 +90,14 @@ onMounted(() => {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  flex: none;
+  justify-self: start;
   min-width: 0;
   border-radius: 12px;
+}
+
+.header-inner :deep(.site-switcher) {
+  justify-self: center;
 }
 
 .brand-mark {
@@ -140,6 +146,7 @@ onMounted(() => {
   align-items: center;
   gap: 8px;
   flex: none;
+  justify-self: end;
 }
 
 .check-pill {
@@ -178,16 +185,39 @@ onMounted(() => {
   font-size: 16px;
 }
 
+@media (max-width: 1160px) {
+  .check-pill {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 52px;
+    padding: 8px 10px 8px 12px;
+    gap: 6px 10px;
+    border-radius: 24px;
+  }
+  .brand {
+    order: 1;
+  }
+  .header-actions {
+    order: 2;
+    margin-left: auto;
+  }
+  .header-inner :deep(.site-switcher) {
+    order: 3;
+    flex: 1 0 100%;
+    width: 100%;
+  }
+}
+
 @media (max-width: 640px) {
   .site-header {
     padding: 8px 12px;
-  }
-  .header-inner {
-    height: 52px;
-    padding: 0 8px 0 12px;
-  }
-  .check-pill {
-    display: none;
   }
 }
 </style>

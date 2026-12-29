@@ -1,9 +1,7 @@
 <template>
   <header class="glass-header sticky top-0 z-40 px-3 pt-2 sm:px-6 sm:pt-2.5">
-    <div
-      class="glass-bar mx-auto flex h-[52px] max-w-6xl items-center justify-between gap-3 rounded-full px-2 pl-3 sm:h-14 sm:px-2.5 sm:pl-3.5"
-    >
-      <NuxtLink to="/" class="inline-flex items-center gap-2.5 rounded-full focus-visible:outline-offset-4" aria-label="返回出海补给站首页">
+    <div class="glass-bar mx-auto max-w-6xl">
+      <NuxtLink to="/" class="brand inline-flex items-center gap-2.5 rounded-full focus-visible:outline-offset-4" aria-label="返回出海补给站首页">
         <span
           class="grid h-8 w-8 shrink-0 place-items-center rounded-[9px] bg-linear-to-b from-sky-400 via-blue-500 to-indigo-600 shadow-[0_4px_12px_-4px_rgba(88,86,214,0.55)]"
           aria-hidden="true"
@@ -20,20 +18,9 @@
         </span>
       </NuxtLink>
 
-      <nav class="hidden items-center gap-0.5 lg:flex" aria-label="页面导航">
-        <a
-          v-for="item in SITE.nav"
-          :key="item.href"
-          :href="item.href"
-          class="rounded-full px-3 py-1.5 text-[13px] font-medium text-ink-2 transition-colors hover:bg-surface-2 hover:text-ink"
-        >
-          {{ item.label }}
-        </a>
-      </nav>
-
       <SiteSwitcher current="sms" />
 
-      <div class="flex items-center gap-1.5">
+      <div class="header-actions flex items-center gap-1.5">
         <span
           class="mr-1 hidden items-center gap-1.5 text-xs text-ink-3 xl:inline-flex"
           :title="lastUpdated ? `最近更新：${formatDateTime(lastUpdated)}` : '等待更新'"
@@ -71,7 +58,6 @@
 <script setup lang="ts">
 import { Clock3, Moon, RefreshCw, Sun } from 'lucide-vue-next'
 import { formatDateTime, formatShortDate, formatTimeShort } from '~/lib/sms/format'
-import { SITE } from '~/lib/sms/site'
 
 defineProps<{
   lastUpdated: string | null

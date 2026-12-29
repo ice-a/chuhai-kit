@@ -141,9 +141,9 @@ html.dark .site-vps {
   height: 56px;
   margin: auto;
   padding: 0 10px 0 14px;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
   border-radius: 999px;
   background: var(--material);
@@ -158,7 +158,13 @@ html.dark .site-vps {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  flex: none;
+  justify-self: start;
   min-width: 0;
+}
+
+.site-vps .site-switcher {
+  justify-self: center;
 }
 
 .site-vps .brand-mark {
@@ -207,6 +213,7 @@ html.dark .site-vps {
   align-items: center;
   gap: 8px;
   flex: none;
+  justify-self: end;
 }
 
 .site-vps .icon-btn {
@@ -1062,6 +1069,42 @@ html.dark .site-vps {
   }
 }
 
+@media (max-width: 1023px) {
+  .site-vps .bar {
+    position: static;
+    padding: 0 clamp(16px, 3vw, 28px) 10px;
+  }
+
+  .site-vps .nav {
+    padding: 8px 12px;
+  }
+
+  .site-vps .nav-in {
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 52px;
+    padding: 8px 10px 8px 12px;
+    gap: 6px 10px;
+    border-radius: 24px;
+  }
+
+  .site-vps .brand {
+    order: 1;
+  }
+
+  .site-vps .nav-actions {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .site-vps .site-switcher {
+    order: 3;
+    flex: 1 0 100%;
+    width: 100%;
+  }
+}
+
 @media (max-width: 640px) {
   .site-vps .grid {
     grid-template-columns: 1fr;
@@ -1088,19 +1131,6 @@ html.dark .site-vps {
 
   .site-vps .stat b {
     font-size: 20px;
-  }
-
-  .site-vps .bar {
-    position: static;
-    padding: 0 16px 10px;
-  }
-
-  .site-vps .nav {
-    padding: 8px 12px;
-  }
-
-  .site-vps .nav-in {
-    height: 52px;
   }
 
   .site-vps .count {

@@ -533,13 +533,18 @@ main {
   filter: brightness(1.06);
 }
 
+@media (max-width: 1023px) {
+  .providers-section {
+    scroll-margin-top: 124px;
+  }
+}
+
 @media (max-width: 640px) {
   .provider-grid {
     grid-template-columns: 1fr;
   }
   .providers-section {
     padding-top: 28px;
-    scroll-margin-top: calc(var(--header-h) + 24px);
   }
 }
 </style>
