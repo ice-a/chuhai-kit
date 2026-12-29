@@ -1,7 +1,7 @@
 <script setup lang="ts">
 type SiteKey = 'esim' | 'sms' | 'vps' | 'cards'
 
-const props = defineProps<{ current: SiteKey }>()
+const props = defineProps<{ current?: SiteKey }>()
 
 const items = [
   {
@@ -98,23 +98,6 @@ onBeforeUnmount(() => {
       >
         <span class="sw-dot" aria-hidden="true"></span>
         <span>{{ item.label }}</span>
-      </NuxtLink>
-      <NuxtLink class="sw-item sw-home" to="/" title="出海补给站首页 · 全部工具入口">
-        <svg
-          class="sw-home-icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.9"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M21 8 12 3 3 8v8l9 5 9-5V8Z" />
-          <path d="m3 8 9 5 9-5" />
-          <path d="M12 13v8" />
-        </svg>
-        <span>出海补给站首页</span>
       </NuxtLink>
     </div>
   </nav>
@@ -229,18 +212,6 @@ html.dark .sw-item.on {
   flex: none;
   border-radius: 50%;
   background: var(--sw-accent);
-}
-
-.sw-home-icon {
-  width: 14px;
-  height: 14px;
-  flex: none;
-  color: var(--sw-dim);
-  transition: color 0.16s ease;
-}
-
-.sw-home:hover .sw-home-icon {
-  color: var(--sw-text);
 }
 
 @media (max-width: 1023px) {

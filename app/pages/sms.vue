@@ -1,6 +1,6 @@
 <template>
   <div class="site-sms">
-    <SmsSiteHeader :last-updated="lastUpdated" :refreshing="refreshing" @refresh="handleRefresh" />
+    <SmsSiteHeader />
 
     <main>
       <SmsHeroSection
@@ -8,7 +8,6 @@
         :active-category="filters.category"
         :last-updated="lastUpdated"
         :price-checked-at="meta.priceCheckedAt"
-        :live-source="liveSource"
         @select-category="selectCategory"
       />
 
@@ -27,6 +26,8 @@
         :stats="stats"
         :link-status="linkStatus"
         :price-checked-at="meta.priceCheckedAt"
+        :refreshing="refreshing"
+        @refresh="handleRefresh"
       />
 
       <SmsRiskSection :source-note="meta.sourceNote" :price-checked-at="meta.priceCheckedAt" />
@@ -84,10 +85,6 @@ const stats = computed(() => {
 })
 
 const filteredPlatforms = computed(() => filterPlatforms(platforms.value, filters))
-
-const liveSource = computed(
-  () => livePrices.value?.sources?.find((source) => source.platformId === '5sim') ?? null,
-)
 
 function scrollToId(id: string) {
   const target = document.getElementById(id)

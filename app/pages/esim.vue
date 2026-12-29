@@ -247,7 +247,7 @@ onMounted(async () => {
 
 <template>
   <div class="site-esim page">
-    <EsimAppHeader :last-checked="data.meta.lastChecked" :last-refresh-at="data.meta.lastRefreshAt" />
+    <EsimAppHeader />
 
     <main>
       <EsimHeroSection

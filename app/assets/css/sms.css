@@ -368,9 +368,7 @@
   }
 
   .site-sms .hero-bg {
-    background:
-      radial-gradient(760px 420px at 12% -10%, var(--glow-1), transparent 65%),
-      radial-gradient(680px 380px at 88% 0%, var(--glow-2), transparent 65%);
+    background-image: radial-gradient(900px 440px at 50% -220px, var(--accent-soft), transparent 70%);
   }
 
   .site-sms .card-lift {

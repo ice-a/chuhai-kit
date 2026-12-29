@@ -146,15 +146,28 @@
         </span>
         <span class="ml-1 text-xs text-ink-3">· 价格核查于 {{ priceCheckedAt }}</span>
       </p>
-      <button
-        v-if="hasActiveFilters"
-        type="button"
-        class="inline-flex items-center gap-1.5 rounded-full bg-surface-2 px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:text-ink"
-        @click="resetFilters"
-      >
-        <RotateCcw class="h-3.5 w-3.5" />
-        重置筛选<span v-if="activeFilterCount > 1" class="tabular">（{{ activeFilterCount }}）</span>
-      </button>
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          class="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:text-ink disabled:opacity-60"
+          :disabled="refreshing"
+          :aria-label="refreshing ? '正在刷新数据' : '刷新数据'"
+          :title="refreshing ? '正在刷新…' : '刷新数据'"
+          @click="emit('refresh')"
+        >
+          <RefreshCw class="h-3.5 w-3.5" :class="{ 'animate-spin-slow': refreshing }" />
+          {{ refreshing ? '刷新中…' : '刷新数据' }}
+        </button>
+        <button
+          v-if="hasActiveFilters"
+          type="button"
+          class="inline-flex items-center gap-1.5 rounded-full bg-surface-2 px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:text-ink"
+          @click="resetFilters"
+        >
+          <RotateCcw class="h-3.5 w-3.5" />
+          重置筛选<span v-if="activeFilterCount > 1" class="tabular">（{{ activeFilterCount }}）</span>
+        </button>
+      </div>
     </div>
 
     <div v-if="platforms.length" class="mt-4 grid grid-cols-1 gap-3.5 md:grid-cols-2 xl:grid-cols-3">
@@ -217,6 +230,7 @@ import {
   Gift,
   Globe2,
   LayoutGrid,
+  RefreshCw,
   RotateCcw,
   Search,
   SearchX,
@@ -240,6 +254,11 @@ const props = defineProps<{
   }
   linkStatus: LinkStatusFile | null
   priceCheckedAt: string
+  refreshing: boolean
+}>()
+
+const emit = defineEmits<{
+  refresh: []
 }>()
 
 const category = defineModel<CatalogFilters['category']>('category', { required: true })
