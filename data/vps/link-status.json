@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T02:21:16.480Z",
-  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T02:03:13.890Z",
+  "date": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 99,
-    "ok": 83,
-    "restricted": 14,
+    "ok": 84,
+    "restricted": 13,
     "dead": 0,
     "error": 2
   },
@@ -13,607 +13,605 @@
     "RackNerd": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.287Z",
-      "durationMs": 1193
+      "checkedAt": "2026-12-31T02:02:41.591Z",
+      "durationMs": 1090
     },
     "CloudCone": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.314Z",
-      "durationMs": 1125
+      "checkedAt": "2026-12-31T02:02:41.616Z",
+      "durationMs": 815
     },
     "BuyVM": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.315Z",
-      "durationMs": 436
+      "checkedAt": "2026-12-31T02:02:41.616Z",
+      "durationMs": 450
     },
     "Hetzner": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.316Z",
-      "durationMs": 563
+      "checkedAt": "2026-12-31T02:02:41.617Z",
+      "durationMs": 741
     },
     "Contabo": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:03.317Z",
-      "durationMs": 380,
+      "checkedAt": "2026-12-31T02:02:41.618Z",
+      "durationMs": 626,
       "finalUrl": "https://contabo.com/en-us/pricing/"
     },
     "OVHcloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.317Z",
-      "durationMs": 296
+      "checkedAt": "2026-12-31T02:02:41.619Z",
+      "durationMs": 622
     },
     "IONOS": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.318Z",
-      "durationMs": 716
+      "checkedAt": "2026-12-31T02:02:41.620Z",
+      "durationMs": 1273
     },
     "Netcup": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.319Z",
-      "durationMs": 781
+      "checkedAt": "2026-12-31T02:02:41.620Z",
+      "durationMs": 1349
     },
     "Scaleway": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.613Z",
-      "durationMs": 1438
+      "checkedAt": "2026-12-31T02:02:42.067Z",
+      "durationMs": 1211
     },
     "Webdock": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.697Z",
-      "durationMs": 627
+      "checkedAt": "2026-12-31T02:02:42.241Z",
+      "durationMs": 552
     },
     "GreenCloud 绿云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.751Z",
-      "durationMs": 230
+      "checkedAt": "2026-12-31T02:02:42.244Z",
+      "durationMs": 347
     },
     "HostHatch": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:03.879Z",
-      "durationMs": 144
+      "checkedAt": "2026-12-31T02:02:42.358Z",
+      "durationMs": 264
     },
     "AlphaVPS": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:03.981Z",
+      "checkedAt": "2026-12-31T02:02:42.431Z",
       "durationMs": 112
     },
     "ServaRica": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.023Z",
-      "durationMs": 136
+      "checkedAt": "2026-12-31T02:02:42.543Z",
+      "durationMs": 402
     },
     "Vultr": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.034Z",
-      "durationMs": 397
+      "checkedAt": "2026-12-31T02:02:42.591Z",
+      "durationMs": 456
     },
     "DigitalOcean": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.093Z",
-      "durationMs": 326
+      "checkedAt": "2026-12-31T02:02:42.622Z",
+      "durationMs": 105
     },
     "Akamai Linode": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.100Z",
-      "durationMs": 117
+      "checkedAt": "2026-12-31T02:02:42.682Z",
+      "durationMs": 616
     },
     "Hostinger": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.160Z",
-      "durationMs": 155
+      "checkedAt": "2026-12-31T02:02:42.727Z",
+      "durationMs": 268
     },
     "Namecheap VPS": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.217Z",
-      "durationMs": 285
+      "checkedAt": "2026-12-31T02:02:42.793Z",
+      "durationMs": 246
     },
     "Aeza": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.315Z",
-      "durationMs": 1601
+      "checkedAt": "2026-12-31T02:02:42.893Z",
+      "durationMs": 1419
     },
     "VMISS": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.324Z",
-      "durationMs": 1119
+      "checkedAt": "2026-12-31T02:02:42.945Z",
+      "durationMs": 1201
     },
     "ZoroCloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.419Z",
-      "durationMs": 1616
+      "checkedAt": "2026-12-31T02:02:42.969Z",
+      "durationMs": 1575
     },
     "DMIT": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:04.431Z",
-      "durationMs": 176
+      "checkedAt": "2026-12-31T02:02:42.995Z",
+      "durationMs": 292
     },
     "HostDare": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:04.439Z",
-      "durationMs": 131
+      "checkedAt": "2026-12-31T02:02:43.039Z",
+      "durationMs": 320
     },
     "LisaHost 丽萨": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.480Z",
-      "durationMs": 660
+      "checkedAt": "2026-12-31T02:02:43.047Z",
+      "durationMs": 628
     },
     "AkileCloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.503Z",
-      "durationMs": 209
+      "checkedAt": "2026-12-31T02:02:43.278Z",
+      "durationMs": 246
     },
     "GigsGigsCloud": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:04.571Z",
-      "durationMs": 85
+      "checkedAt": "2026-12-31T02:02:43.287Z",
+      "durationMs": 145
     },
     "BandwagonHost 搬瓦工": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.607Z",
-      "durationMs": 184
+      "checkedAt": "2026-12-31T02:02:43.298Z",
+      "durationMs": 259
     },
     "ByteVirt": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.656Z",
-      "durationMs": 2270,
+      "checkedAt": "2026-12-31T02:02:43.359Z",
+      "durationMs": 2135,
       "finalUrl": "https://bytevirt.com/vps-hosting?language=chinese-as&cmsid=159&"
     },
     "ISIF Cloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.712Z",
-      "durationMs": 150
+      "checkedAt": "2026-12-31T02:02:43.432Z",
+      "durationMs": 228
     },
     "JustHost": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.791Z",
-      "durationMs": 2622
+      "checkedAt": "2026-12-31T02:02:43.525Z",
+      "durationMs": 1647
     },
     "PacificRack": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:04.862Z",
-      "durationMs": 374
+      "checkedAt": "2026-12-31T02:02:43.557Z",
+      "durationMs": 299
     },
     "Oracle Cloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.051Z",
-      "durationMs": 106
+      "checkedAt": "2026-12-31T02:02:43.660Z",
+      "durationMs": 100
     },
     "AWS Lightsail": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.140Z",
-      "durationMs": 152,
+      "checkedAt": "2026-12-31T02:02:43.675Z",
+      "durationMs": 199,
       "finalUrl": "https://aws.amazon.com/cn/lightsail/pricing/?utm_source=accsly&utm_medium=referral&utm_campaign=vps"
     },
     "Google Cloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.157Z",
-      "durationMs": 1655,
+      "checkedAt": "2026-12-31T02:02:43.760Z",
+      "durationMs": 874,
       "finalUrl": "https://docs.cloud.google.com/free/docs/free-cloud-features?hl=zh-cn"
     },
     "Azure": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.236Z",
-      "durationMs": 8571
+      "checkedAt": "2026-12-31T02:02:43.856Z",
+      "durationMs": 10281
     },
     "阿里云轻量": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.292Z",
-      "durationMs": 882
+      "checkedAt": "2026-12-31T02:02:43.874Z",
+      "durationMs": 1093
     },
     "腾讯云轻量": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.443Z",
-      "durationMs": 2048
+      "checkedAt": "2026-12-31T02:02:44.146Z",
+      "durationMs": 1417
     },
     "华为云 Flexus L": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:05.916Z",
-      "durationMs": 749
+      "checkedAt": "2026-12-31T02:02:44.312Z",
+      "durationMs": 513
     },
     "百度智能云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:06.035Z",
-      "durationMs": 3443
+      "checkedAt": "2026-12-31T02:02:44.544Z",
+      "durationMs": 1872
     },
     "火山引擎": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:06.174Z",
-      "durationMs": 1577
+      "checkedAt": "2026-12-31T02:02:44.634Z",
+      "durationMs": 1353
     },
     "UCloud 优刻得": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:06.665Z",
-      "durationMs": 2418
+      "checkedAt": "2026-12-31T02:02:44.825Z",
+      "durationMs": 2428
     },
     "京东云轻量": {
-      "state": "error",
-      "status": 0,
-      "error": "ETIMEDOUT",
-      "checkedAt": "2026-12-30T02:21:06.812Z"
+      "state": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-31T02:02:44.967Z",
+      "durationMs": 2576
     },
     "天翼云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:06.926Z",
-      "durationMs": 4962
+      "checkedAt": "2026-12-31T02:02:45.172Z",
+      "durationMs": 3086
     },
     "移动云": {
       "state": "error",
       "status": 0,
       "error": "UND_ERR_SOCKET",
-      "checkedAt": "2026-12-30T02:21:07.414Z"
+      "checkedAt": "2026-12-31T02:02:45.494Z"
     },
     "WebHorizon": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:07.491Z",
-      "durationMs": 1817
+      "checkedAt": "2026-12-31T02:02:45.563Z",
+      "durationMs": 1886
     },
     "CrownCloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:07.753Z",
-      "durationMs": 1655
+      "checkedAt": "2026-12-31T02:02:45.987Z",
+      "durationMs": 1616
     },
     "Melbicom": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.083Z",
-      "durationMs": 1266
+      "checkedAt": "2026-12-31T02:02:46.416Z",
+      "durationMs": 2139
     },
     "OneProvider": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.308Z",
-      "durationMs": 377
+      "checkedAt": "2026-12-31T02:02:47.253Z",
+      "durationMs": 735
     },
     "Kimsufi / OVH Eco": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.408Z",
-      "durationMs": 239
+      "checkedAt": "2026-12-31T02:02:47.449Z",
+      "durationMs": 588
     },
     "UpCloud": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:09.478Z",
-      "durationMs": 175
+      "checkedAt": "2026-12-31T02:02:47.543Z",
+      "durationMs": 283
     },
     "Gcore": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.647Z",
-      "durationMs": 343
+      "checkedAt": "2026-12-31T02:02:47.603Z",
+      "durationMs": 781
     },
     "Kamatera": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:09.653Z",
-      "durationMs": 131
+      "checkedAt": "2026-12-31T02:02:47.826Z",
+      "durationMs": 132
     },
     "Hostwinds": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.685Z",
-      "durationMs": 103
+      "checkedAt": "2026-12-31T02:02:47.958Z",
+      "durationMs": 195
     },
     "HostSailor": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.697Z",
-      "durationMs": 493
+      "checkedAt": "2026-12-31T02:02:47.988Z",
+      "durationMs": 662
     },
     "VDSina": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.784Z",
-      "durationMs": 418
+      "checkedAt": "2026-12-31T02:02:48.037Z",
+      "durationMs": 689
     },
     "AdminVPS": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.788Z",
-      "durationMs": 207
+      "checkedAt": "2026-12-31T02:02:48.154Z",
+      "durationMs": 304
     },
     "Clouvider（原Inception）": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.990Z",
-      "durationMs": 854
+      "checkedAt": "2026-12-31T02:02:48.258Z",
+      "durationMs": 1200
     },
     "Synteq（原Crunchbits）": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:09.995Z",
-      "durationMs": 277
+      "checkedAt": "2026-12-31T02:02:48.384Z",
+      "durationMs": 514
     },
     "THE.Hosting（原PQ）": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.190Z",
-      "durationMs": 466
+      "checkedAt": "2026-12-31T02:02:48.458Z",
+      "durationMs": 595
     },
     "DediRock": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.202Z",
-      "durationMs": 1423
+      "checkedAt": "2026-12-31T02:02:48.555Z",
+      "durationMs": 1227
     },
     "LittleCreek": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.272Z",
-      "durationMs": 556
+      "checkedAt": "2026-12-31T02:02:48.650Z",
+      "durationMs": 974
     },
     "Terrahost": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.349Z",
-      "durationMs": 121
+      "checkedAt": "2026-12-31T02:02:48.726Z",
+      "durationMs": 197
     },
     "SpartanHost 斯巴达": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.471Z",
-      "durationMs": 67,
+      "checkedAt": "2026-12-31T02:02:48.898Z",
+      "durationMs": 324,
       "finalUrl": "https://spartanhost.org/"
     },
     "雨云 RainYun": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.538Z",
-      "durationMs": 992
+      "checkedAt": "2026-12-31T02:02:48.923Z",
+      "durationMs": 814
     },
     "萤光云 YgCloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.656Z",
-      "durationMs": 873
+      "checkedAt": "2026-12-31T02:02:49.053Z",
+      "durationMs": 833
     },
     "野草云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.828Z",
-      "durationMs": 388
+      "checkedAt": "2026-12-31T02:02:49.222Z",
+      "durationMs": 1509
     },
     "梦云互联": {
-      "state": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-30T02:21:10.844Z",
-      "durationMs": 5191,
-      "finalUrl": "https://idc.3vps.cn/"
+      "state": "error",
+      "status": 0,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "checkedAt": "2026-12-31T02:02:49.242Z"
     },
     "云悠 YUNYOO": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:11.216Z",
-      "durationMs": 93,
+      "checkedAt": "2026-12-31T02:02:49.458Z",
+      "durationMs": 238,
       "finalUrl": "https://yunyoo.cc/"
     },
     "速维云": {
-      "state": "restricted",
-      "status": 403,
-      "checkedAt": "2026-12-30T02:21:11.309Z",
-      "durationMs": 2587,
-      "finalUrl": "https://www.svyun.com/FL/CC/VALIDATOR?key=58a8bd7f2f87c4d242bb45c2d2ed88e7.3539c559683f6cf402cdb64d133077a2.1798597272&url=https%3A%2F%2Fwww.svyun.com%2F"
+      "state": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-31T02:02:49.624Z",
+      "durationMs": 3451
     },
     "狗云 DogYun": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:11.529Z",
-      "durationMs": 1426,
+      "checkedAt": "2026-12-31T02:02:49.696Z",
+      "durationMs": 592,
       "finalUrl": "https://www.dogyun.com/"
     },
     "DediOne": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:11.530Z",
-      "durationMs": 2161
+      "checkedAt": "2026-12-31T02:02:49.737Z",
+      "durationMs": 1183
     },
     "SaltyFish 咸鱼云": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:11.575Z",
-      "durationMs": 920
+      "checkedAt": "2026-12-31T02:02:49.782Z",
+      "durationMs": 222
     },
     "Psychz": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:11.625Z",
-      "durationMs": 1587
+      "checkedAt": "2026-12-31T02:02:49.886Z",
+      "durationMs": 803
     },
     "Nube.sh": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:11.888Z",
-      "durationMs": 1881,
+      "checkedAt": "2026-12-31T02:02:50.005Z",
+      "durationMs": 1343,
       "finalUrl": "https://nube.sh/en-us"
     },
     "林枫云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:12.496Z",
-      "durationMs": 1625
+      "checkedAt": "2026-12-31T02:02:50.288Z",
+      "durationMs": 1469
     },
     "HostHK": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:12.955Z",
-      "durationMs": 1162
+      "checkedAt": "2026-12-31T02:02:50.689Z",
+      "durationMs": 996
     },
     "Cloudie": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:13.212Z",
-      "durationMs": 358,
+      "checkedAt": "2026-12-31T02:02:50.731Z",
+      "durationMs": 385,
       "finalUrl": "https://cloudie.hk/"
     },
     "FlowVPS": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:13.571Z",
-      "durationMs": 436
+      "checkedAt": "2026-12-31T02:02:50.920Z",
+      "durationMs": 349
     },
     "樱花云 SAKURA": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:13.691Z",
-      "durationMs": 610
+      "checkedAt": "2026-12-31T02:02:51.116Z",
+      "durationMs": 938
     },
     "QuadraNet": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:13.769Z",
-      "durationMs": 283
+      "checkedAt": "2026-12-31T02:02:51.269Z",
+      "durationMs": 178
     },
     "青云 QingCloud": {
       "state": "restricted",
       "status": 429,
-      "checkedAt": "2026-12-30T02:21:13.807Z",
-      "durationMs": 251
+      "checkedAt": "2026-12-31T02:02:51.348Z",
+      "durationMs": 297
     },
     "金山云 KEC": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:13.896Z",
-      "durationMs": 2584
+      "checkedAt": "2026-12-31T02:02:51.447Z",
+      "durationMs": 2193
     },
     "联通云": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:14.007Z",
-      "durationMs": 292
+      "checkedAt": "2026-12-31T02:02:51.645Z",
+      "durationMs": 49
     },
     "浪潮/紫光/曙光云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.052Z",
-      "durationMs": 967
+      "checkedAt": "2026-12-31T02:02:51.685Z",
+      "durationMs": 597
     },
     "网易云": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.058Z",
-      "durationMs": 881
+      "checkedAt": "2026-12-31T02:02:51.695Z",
+      "durationMs": 705
     },
     "七牛云（无VPS）": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.117Z",
-      "durationMs": 645
+      "checkedAt": "2026-12-31T02:02:51.757Z",
+      "durationMs": 461
     },
     "又拍云（无VPS）": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.122Z",
-      "durationMs": 828
+      "checkedAt": "2026-12-31T02:02:52.054Z",
+      "durationMs": 225
     },
     "IBM Cloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.299Z",
-      "durationMs": 1222
+      "checkedAt": "2026-12-31T02:02:52.218Z",
+      "durationMs": 913
     },
     "Fly.io": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.301Z",
-      "durationMs": 579
+      "checkedAt": "2026-12-31T02:02:52.279Z",
+      "durationMs": 440
     },
     "Koyeb": {
       "state": "restricted",
       "status": 403,
-      "checkedAt": "2026-12-30T02:21:14.762Z",
-      "durationMs": 180
+      "checkedAt": "2026-12-31T02:02:52.282Z",
+      "durationMs": 222
     },
     "Render": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.880Z",
-      "durationMs": 327
+      "checkedAt": "2026-12-31T02:02:52.400Z",
+      "durationMs": 211
     },
     "Railway": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.939Z",
-      "durationMs": 141
+      "checkedAt": "2026-12-31T02:02:52.504Z",
+      "durationMs": 128
     },
     "Northflank": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.942Z",
-      "durationMs": 190
+      "checkedAt": "2026-12-31T02:02:52.611Z",
+      "durationMs": 254
     },
     "Vast.ai GPU": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:14.950Z",
-      "durationMs": 228
+      "checkedAt": "2026-12-31T02:02:52.632Z",
+      "durationMs": 138
     },
     "RunPod GPU": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:15.019Z",
-      "durationMs": 153
+      "checkedAt": "2026-12-31T02:02:52.719Z",
+      "durationMs": 117
     },
     "Lambda GPU": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:15.080Z",
-      "durationMs": 200
+      "checkedAt": "2026-12-31T02:02:52.770Z",
+      "durationMs": 286
     },
     "AMD Developer Cloud": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:15.132Z",
-      "durationMs": 89
+      "checkedAt": "2026-12-31T02:02:52.836Z",
+      "durationMs": 151
     },
     "Kaggle / Colab": {
       "state": "ok",
       "status": 200,
-      "checkedAt": "2026-12-30T02:21:15.172Z",
-      "durationMs": 106
+      "checkedAt": "2026-12-31T02:02:52.865Z",
+      "durationMs": 168
     }
   }
 }

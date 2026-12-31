@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:21:03.122Z",
+  "generatedAt": "2026-12-31T02:02:41.440Z",
   "sources": [
     {
       "platformId": "5sim",
@@ -8,16 +8,16 @@
       "sourceUrl": "https://5sim.net/prices",
       "country": "usa",
       "countryLabel": "美国",
-      "fetchedAt": "2026-12-30T02:21:02.671Z",
+      "fetchedAt": "2026-12-31T02:02:41.002Z",
       "services": [
         {
           "key": "telegram",
           "label": "Telegram",
           "cost": 0.75,
           "operator": "virtual8",
-          "stock": 10943,
-          "rate24": 6.23,
-          "totalStock": 155880,
+          "stock": 11228,
+          "rate24": 1.49,
+          "totalStock": 89964,
           "minCost": 0.75,
           "inStock": true
         },
@@ -26,9 +26,9 @@
           "label": "WhatsApp",
           "cost": 1.8,
           "operator": "virtual8",
-          "stock": 57804,
-          "rate24": 25.86,
-          "totalStock": 70352,
+          "stock": 54381,
+          "rate24": 28.65,
+          "totalStock": 67099,
           "minCost": 0.8974,
           "inStock": true
         },
@@ -37,9 +37,9 @@
           "label": "Google",
           "cost": 0.4487,
           "operator": "virtual8",
-          "stock": 64902,
-          "rate24": 10.48,
-          "totalStock": 209372,
+          "stock": 60042,
+          "rate24": 16.36,
+          "totalStock": 204994,
           "minCost": 0.3846,
           "inStock": true
         }
@@ -52,7 +52,7 @@
       "sourceUrl": "https://onlinesim.io/price-list",
       "country": "usa",
       "countryLabel": "美国",
-      "fetchedAt": "2026-12-30T02:21:03.122Z",
+      "fetchedAt": "2026-12-31T02:02:41.440Z",
       "services": [
         {
           "key": "telegram",
