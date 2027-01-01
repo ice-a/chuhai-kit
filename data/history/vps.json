@@ -1800,6 +1800,606 @@
           "status": "active"
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "capturedAt": "2027-01-01T02:20:51.197Z",
+      "items": {
+        "RackNerd": {
+          "name": "RackNerd",
+          "price": 21.99,
+          "priceText": "$21.99/年",
+          "status": "active"
+        },
+        "CloudCone": {
+          "name": "CloudCone",
+          "price": 28,
+          "priceText": "$28/年",
+          "status": "active"
+        },
+        "BuyVM": {
+          "name": "BuyVM",
+          "price": 3.5,
+          "priceText": "$3.50/月",
+          "status": "active"
+        },
+        "Hetzner": {
+          "name": "Hetzner",
+          "price": 6.47,
+          "priceText": "€5.99/月",
+          "status": "active"
+        },
+        "Contabo": {
+          "name": "Contabo",
+          "price": 6.22,
+          "priceText": "€5.76/月",
+          "status": "active"
+        },
+        "OVHcloud": {
+          "name": "OVHcloud",
+          "price": 4.54,
+          "priceText": "$4.54/月",
+          "status": "active"
+        },
+        "IONOS": {
+          "name": "IONOS",
+          "price": 6,
+          "priceText": "$6/月",
+          "status": "active"
+        },
+        "Netcup": {
+          "name": "Netcup",
+          "price": 2.39,
+          "priceText": "€2.21/月",
+          "status": "active"
+        },
+        "Scaleway": {
+          "name": "Scaleway",
+          "price": 0.48,
+          "priceText": "€0.44/月",
+          "status": "active"
+        },
+        "Webdock": {
+          "name": "Webdock",
+          "price": 2.32,
+          "priceText": "€2.15/月",
+          "status": "active"
+        },
+        "GreenCloud 绿云": {
+          "name": "GreenCloud 绿云",
+          "price": 6,
+          "priceText": "$6/月",
+          "status": "active"
+        },
+        "HostHatch": {
+          "name": "HostHatch",
+          "price": 4,
+          "priceText": "$4/月",
+          "status": "active"
+        },
+        "AlphaVPS": {
+          "name": "AlphaVPS",
+          "price": 3.23,
+          "priceText": "€2.99/月",
+          "status": "active"
+        },
+        "ServaRica": {
+          "name": "ServaRica",
+          "price": 36,
+          "priceText": "$36/年",
+          "status": "active"
+        },
+        "Vultr": {
+          "name": "Vultr",
+          "price": 2.5,
+          "priceText": "$2.50/月",
+          "status": "active"
+        },
+        "DigitalOcean": {
+          "name": "DigitalOcean",
+          "price": 4,
+          "priceText": "$4/月",
+          "status": "active"
+        },
+        "Akamai Linode": {
+          "name": "Akamai Linode",
+          "price": 5,
+          "priceText": "$5/月",
+          "status": "active"
+        },
+        "Hostinger": {
+          "name": "Hostinger",
+          "price": 6.49,
+          "priceText": "$6.49/月",
+          "status": "active"
+        },
+        "Namecheap VPS": {
+          "name": "Namecheap VPS",
+          "price": 46.56,
+          "priceText": "$46.56/年",
+          "status": "active"
+        },
+        "Aeza": {
+          "name": "Aeza",
+          "price": null,
+          "priceText": null,
+          "status": "warn"
+        },
+        "VMISS": {
+          "name": "VMISS",
+          "price": 5,
+          "priceText": "$5/月",
+          "status": "active"
+        },
+        "ZoroCloud": {
+          "name": "ZoroCloud",
+          "price": 4.16,
+          "priceText": "¥29.9/月",
+          "status": "active"
+        },
+        "DMIT": {
+          "name": "DMIT",
+          "price": 11.9,
+          "priceText": "$11.90/月",
+          "status": "active"
+        },
+        "HostDare": {
+          "name": "HostDare",
+          "price": 55.99,
+          "priceText": "$55.99/年",
+          "status": "active"
+        },
+        "LisaHost 丽萨": {
+          "name": "LisaHost 丽萨",
+          "price": 4.87,
+          "priceText": "¥35/月",
+          "status": "active"
+        },
+        "AkileCloud": {
+          "name": "AkileCloud",
+          "price": 5.19,
+          "priceText": "¥37.35/月",
+          "status": "active"
+        },
+        "GigsGigsCloud": {
+          "name": "GigsGigsCloud",
+          "price": 10,
+          "priceText": "$10/月",
+          "status": "active"
+        },
+        "BandwagonHost 搬瓦工": {
+          "name": "BandwagonHost 搬瓦工",
+          "price": 89.99,
+          "priceText": "$89.99/月",
+          "status": "active"
+        },
+        "ByteVirt": {
+          "name": "ByteVirt",
+          "price": 12,
+          "priceText": "$12/年",
+          "status": "active"
+        },
+        "ISIF Cloud": {
+          "name": "ISIF Cloud",
+          "price": 3.78,
+          "priceText": "€3.50/月",
+          "status": "active"
+        },
+        "JustHost": {
+          "name": "JustHost",
+          "price": 1.99,
+          "priceText": "$1.99/月",
+          "status": "active"
+        },
+        "PacificRack": {
+          "name": "PacificRack",
+          "price": null,
+          "priceText": null,
+          "status": "dead"
+        },
+        "Oracle Cloud": {
+          "name": "Oracle Cloud",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "AWS Lightsail": {
+          "name": "AWS Lightsail",
+          "price": 5,
+          "priceText": "$5/月",
+          "status": "active"
+        },
+        "Google Cloud": {
+          "name": "Google Cloud",
+          "price": 12.23,
+          "priceText": "$12.23/月",
+          "status": "active"
+        },
+        "Azure": {
+          "name": "Azure",
+          "price": 6.13,
+          "priceText": "$6.132/月",
+          "status": "active"
+        },
+        "阿里云轻量": {
+          "name": "阿里云轻量",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "腾讯云轻量": {
+          "name": "腾讯云轻量",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "华为云 Flexus L": {
+          "name": "华为云 Flexus L",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "百度智能云": {
+          "name": "百度智能云",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "火山引擎": {
+          "name": "火山引擎",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "UCloud 优刻得": {
+          "name": "UCloud 优刻得",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "京东云轻量": {
+          "name": "京东云轻量",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "天翼云": {
+          "name": "天翼云",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "移动云": {
+          "name": "移动云",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "WebHorizon": {
+          "name": "WebHorizon",
+          "price": 3,
+          "priceText": "$3/月",
+          "status": "active"
+        },
+        "CrownCloud": {
+          "name": "CrownCloud",
+          "price": 5,
+          "priceText": "$5/月",
+          "status": "active"
+        },
+        "Melbicom": {
+          "name": "Melbicom",
+          "price": 4.21,
+          "priceText": "€3.90/月",
+          "status": "active"
+        },
+        "OneProvider": {
+          "name": "OneProvider",
+          "price": 4,
+          "priceText": "$4/月",
+          "status": "active"
+        },
+        "Kimsufi / OVH Eco": {
+          "name": "Kimsufi / OVH Eco",
+          "price": 11.1,
+          "priceText": "$11.10/月",
+          "status": "active"
+        },
+        "UpCloud": {
+          "name": "UpCloud",
+          "price": 3.5,
+          "priceText": "$3.5/月",
+          "status": "active"
+        },
+        "Gcore": {
+          "name": "Gcore",
+          "price": 0.77,
+          "priceText": "€0.71/月",
+          "status": "active"
+        },
+        "Kamatera": {
+          "name": "Kamatera",
+          "price": 4,
+          "priceText": "$4/月",
+          "status": "active"
+        },
+        "Hostwinds": {
+          "name": "Hostwinds",
+          "price": 4.99,
+          "priceText": "$4.99/月",
+          "status": "active"
+        },
+        "HostSailor": {
+          "name": "HostSailor",
+          "price": 4.99,
+          "priceText": "$4.99/月",
+          "status": "active"
+        },
+        "VDSina": {
+          "name": "VDSina",
+          "price": 2.1,
+          "priceText": "$2.10/月",
+          "status": "active"
+        },
+        "AdminVPS": {
+          "name": "AdminVPS",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "Clouvider（原Inception）": {
+          "name": "Clouvider（原Inception）",
+          "price": 4.45,
+          "priceText": "£3.50/月",
+          "status": "active"
+        },
+        "Synteq（原Crunchbits）": {
+          "name": "Synteq（原Crunchbits）",
+          "price": 4.2,
+          "priceText": "$4.20/月",
+          "status": "active"
+        },
+        "THE.Hosting（原PQ）": {
+          "name": "THE.Hosting（原PQ）",
+          "price": 6.4,
+          "priceText": "$6.40/月",
+          "status": "active"
+        },
+        "DediRock": {
+          "name": "DediRock",
+          "price": 5.99,
+          "priceText": "$5.99/月",
+          "status": "warn"
+        },
+        "LittleCreek": {
+          "name": "LittleCreek",
+          "price": 7.95,
+          "priceText": "$7.95/月",
+          "status": "warn"
+        },
+        "Terrahost": {
+          "name": "Terrahost",
+          "price": null,
+          "priceText": null,
+          "status": "dead"
+        },
+        "SpartanHost 斯巴达": {
+          "name": "SpartanHost 斯巴达",
+          "price": 7.5,
+          "priceText": "$7.50/月",
+          "status": "active"
+        },
+        "雨云 RainYun": {
+          "name": "雨云 RainYun",
+          "price": 3.48,
+          "priceText": "¥25/月",
+          "status": "active"
+        },
+        "萤光云 YgCloud": {
+          "name": "萤光云 YgCloud",
+          "price": 5.7,
+          "priceText": "¥41/月",
+          "status": "active"
+        },
+        "野草云": {
+          "name": "野草云",
+          "price": 3.48,
+          "priceText": "¥25/月",
+          "status": "active"
+        },
+        "梦云互联": {
+          "name": "梦云互联",
+          "price": 1.38,
+          "priceText": "¥9.9/月",
+          "status": "active"
+        },
+        "云悠 YUNYOO": {
+          "name": "云悠 YUNYOO",
+          "price": 1.39,
+          "priceText": "¥9.99/月",
+          "status": "active"
+        },
+        "速维云": {
+          "name": "速维云",
+          "price": 1.95,
+          "priceText": "¥14/月",
+          "status": "active"
+        },
+        "狗云 DogYun": {
+          "name": "狗云 DogYun",
+          "price": 3.48,
+          "priceText": "¥25/月",
+          "status": "active"
+        },
+        "DediOne": {
+          "name": "DediOne",
+          "price": 25.99,
+          "priceText": "$25.99/年",
+          "status": "active"
+        },
+        "SaltyFish 咸鱼云": {
+          "name": "SaltyFish 咸鱼云",
+          "price": 6.8,
+          "priceText": "$6.80/月",
+          "status": "active"
+        },
+        "Psychz": {
+          "name": "Psychz",
+          "price": 4,
+          "priceText": "$4/月",
+          "status": "active"
+        },
+        "Nube.sh": {
+          "name": "Nube.sh",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "林枫云": {
+          "name": "林枫云",
+          "price": 5.28,
+          "priceText": "¥38/月",
+          "status": "active"
+        },
+        "HostHK": {
+          "name": "HostHK",
+          "price": 35.64,
+          "priceText": "€33/月",
+          "status": "active"
+        },
+        "Cloudie": {
+          "name": "Cloudie",
+          "price": 19,
+          "priceText": "$19/月",
+          "status": "active"
+        },
+        "FlowVPS": {
+          "name": "FlowVPS",
+          "price": 11,
+          "priceText": "$11/月",
+          "status": "active"
+        },
+        "樱花云 SAKURA": {
+          "name": "樱花云 SAKURA",
+          "price": 89.38,
+          "priceText": "¥643/月",
+          "status": "active"
+        },
+        "QuadraNet": {
+          "name": "QuadraNet",
+          "price": null,
+          "priceText": null,
+          "status": "dead"
+        },
+        "青云 QingCloud": {
+          "name": "青云 QingCloud",
+          "price": 9.45,
+          "priceText": "¥68/月",
+          "status": "active"
+        },
+        "金山云 KEC": {
+          "name": "金山云 KEC",
+          "price": 7.92,
+          "priceText": "¥57/月",
+          "status": "active"
+        },
+        "联通云": {
+          "name": "联通云",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "浪潮/紫光/曙光云": {
+          "name": "浪潮/紫光/曙光云",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "网易云": {
+          "name": "网易云",
+          "price": null,
+          "priceText": null,
+          "status": "dead"
+        },
+        "七牛云（无VPS）": {
+          "name": "七牛云（无VPS）",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "又拍云（无VPS）": {
+          "name": "又拍云（无VPS）",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "IBM Cloud": {
+          "name": "IBM Cloud",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "Fly.io": {
+          "name": "Fly.io",
+          "price": 2.19,
+          "priceText": "$2.19/月",
+          "status": "active"
+        },
+        "Koyeb": {
+          "name": "Koyeb",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "Render": {
+          "name": "Render",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "Railway": {
+          "name": "Railway",
+          "price": 5,
+          "priceText": "$5/月",
+          "status": "active"
+        },
+        "Northflank": {
+          "name": "Northflank",
+          "price": 12,
+          "priceText": "$12/月",
+          "status": "active"
+        },
+        "Vast.ai GPU": {
+          "name": "Vast.ai GPU",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "RunPod GPU": {
+          "name": "RunPod GPU",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "Lambda GPU": {
+          "name": "Lambda GPU",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "AMD Developer Cloud": {
+          "name": "AMD Developer Cloud",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        },
+        "Kaggle / Colab": {
+          "name": "Kaggle / Colab",
+          "price": null,
+          "priceText": null,
+          "status": "active"
+        }
+      }
     }
   ]
 }
